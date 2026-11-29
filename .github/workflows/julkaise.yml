@@ -54,7 +54,7 @@ jobs:
       # ei kaada ajoa, vaan julkaisu yritetään hetken päästä uudelleen.
       - name: Julkaise
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         continue-on-error: true
 
       - name: Odota hetki (pakettilistaus laahaa)
@@ -64,4 +64,4 @@ jobs:
       - name: Julkaise (toinen yritys)
         id: deployment2
         if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
