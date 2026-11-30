@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-11-30T03:40:23.329273+00:00",
+  "paivitetty": "2026-11-30T08:54:43.563556+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -55,7 +55,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -68,7 +68,7 @@
           "paiva": "Maanantai",
           "ruoat": [
             "Kievin kanaa & valkosipuli-jogurttikastike (suomalaista broileria)",
-            "Pulled pork Louisianaa (suomalaista possua)",
+            "Pulled pork -Louisiana style (suomalaista possua)",
             "Perunamuusia",
             "Salaattibuffet",
             "Halloum burger ja Yrttibroileri poke"
@@ -78,7 +78,7 @@
               "nimi": "Lounasbuffet",
               "ruoat": [
                 "Kievin kanaa & valkosipuli-jogurttikastike (suomalaista broileria)",
-                "Pulled pork Louisianaa (suomalaista possua)",
+                "Pulled pork -Louisiana style (suomalaista possua)",
                 "Perunamuusia",
                 "Salaattibuffet"
               ]
@@ -94,46 +94,18 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Mausteista curry-kanaa (suomalaista broileria)",
-            "Kassleria viherpippuri-kermakastikkeessa (suomalaista possua)",
-            "Yrttiperunaa & riisiä",
-            "Salaattibuffet",
-            "Paneroitu broileri burger ja Vuohenjuusto salaatti"
-          ],
-          "osastot": [
-            {
-              "nimi": "Lounasbuffet",
-              "ruoat": [
-                "Mausteista curry-kanaa (suomalaista broileria)",
-                "Kassleria viherpippuri-kermakastikkeessa (suomalaista possua)",
-                "Yrttiperunaa & riisiä",
-                "Salaattibuffet"
-              ]
-            },
-            {
-              "nimi": "Annosruoat (ei sis. buffettiin)",
-              "ruoat": [
-                "Paneroitu broileri burger ja Vuohenjuusto salaatti"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Keskiviikko",
-          "ruoat": [
             "Karamellisoitua ylikypsää possua (suomalaista possua)",
-            "Crispy chicken & savuinen fetadippi (suomalaista broileria)",
+            "Crispy chicken & kurkkumajoneesi (suomalaista broileria)",
             "Lohkoperunoita",
             "Salaattibuffet",
-            "Tofu burger",
-            "Juusto burger"
+            "Paneroitu broileriburger ja Vuohenjuustosalaatti"
           ],
           "osastot": [
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
                 "Karamellisoitua ylikypsää possua (suomalaista possua)",
-                "Crispy chicken & savuinen fetadippi (suomalaista broileria)",
+                "Crispy chicken & kurkkumajoneesi (suomalaista broileria)",
                 "Lohkoperunoita",
                 "Salaattibuffet"
               ]
@@ -141,8 +113,36 @@
             {
               "nimi": "Annosruoat (ei sis. buffettiin)",
               "ruoat": [
-                "Tofu burger",
-                "Juusto burger"
+                "Paneroitu broileriburger ja Vuohenjuustosalaatti"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Keskiviikko",
+          "ruoat": [
+            "Jauhelihamureketta pippurikastikkeessa (suomalaista nautaa ja possua)",
+            "Mantelikalaa",
+            "Perunamuusia",
+            "Salaattibuffet",
+            "Tofuburger",
+            "Juustoburger"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounasbuffet",
+              "ruoat": [
+                "Jauhelihamureketta pippurikastikkeessa (suomalaista nautaa ja possua)",
+                "Mantelikalaa",
+                "Perunamuusia",
+                "Salaattibuffet"
+              ]
+            },
+            {
+              "nimi": "Annosruoat (ei sis. buffettiin)",
+              "ruoat": [
+                "Tofuburger",
+                "Juustoburger"
               ]
             }
           ]
@@ -150,24 +150,7 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Joululounas",
-            "Broilerisalaatti",
-            "Halloum poke"
-          ],
-          "osastot": [
-            {
-              "nimi": "Lounasbuffet",
-              "ruoat": [
-                "Joululounas"
-              ]
-            },
-            {
-              "nimi": "Annosruoat (ei sis. buffettiin)",
-              "ruoat": [
-                "Broilerisalaatti",
-                "Halloum poke"
-              ]
-            }
+            "Jouluinen juhlalounas"
           ]
         },
         {
@@ -201,14 +184,13 @@
           "paiva": "Lauantai",
           "ruoat": [
             "Jauhelihapyöryköitä ruskeassa kermakastikkeessa (suomalaista nautaa ja possua)",
-            "Wings + savupaprika-aioli (suomalaista broileria)",
+            "Wingsejä + aurajuustomajoneesia (suomalaista broileria)",
             "Kermaperunaa",
-            "Salaattibuffet",
-            "VKO 49"
+            "Salaattibuffet"
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Farmi",
@@ -559,9 +541,34 @@
             "Rapeaa kananpojan koipireittä",
             "– Sour cream & onion-dippi",
             "Burgundin pata possun poskella",
-            "– Timjamilla paahdettuja perunoita",
-            "– Paahdetut satokauden kasvikset",
-            "Härkäpapupihviä"
+            "– Paahdettuja perunoita",
+            "– Paahdetut uunikasvikset",
+            "Härkäpapupihviä",
+            "Halloumia",
+            "Marinoitua broileria",
+            "Herneproteiini"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Juustoinen kasvissosekeitto",
+                "Rapeaa kananpojan koipireittä",
+                "– Sour cream & onion-dippi",
+                "Burgundin pata possun poskella",
+                "– Paahdettuja perunoita",
+                "– Paahdetut uunikasvikset",
+                "Härkäpapupihviä"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Marinoitua broileria",
+                "Herneproteiini"
+              ]
+            }
           ]
         },
         {
@@ -630,7 +637,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -642,16 +649,16 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Pollo limonello ja jasmineriisiä",
-            "Pinaatti-munakoisolasagnea, mausteisia uunijuureksia",
+            "Pollo limonello L,G ja jasmineriisiä",
+            "Pinaatti-munakoisolasagnea M, mausteisia kasviksia",
             "Fried chicken burger, ranut ja talon dippiä"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Pollo limonello ja jasmineriisiä",
-                "Pinaatti-munakoisolasagnea, mausteisia uunijuureksia"
+                "Pollo limonello L,G ja jasmineriisiä",
+                "Pinaatti-munakoisolasagnea M, mausteisia kasviksia"
               ]
             },
             {
@@ -664,27 +671,6 @@
         },
         {
           "paiva": "Tiistai",
-          "ruoat": [
-            "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista.",
-            "Hapankorpulla kuorrutettua sinappista kirjolohta, porkkana-bataattimuusia ja paistettua parsakaalia"
-          ],
-          "osastot": [
-            {
-              "nimi": "Buffet",
-              "ruoat": [
-                "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista."
-              ]
-            },
-            {
-              "nimi": "Grilli",
-              "ruoat": [
-                "Hapankorpulla kuorrutettua sinappista kirjolohta, porkkana-bataattimuusia ja paistettua parsakaalia"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Keskiviikko",
           "ruoat": [
             "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista.",
             "Neilikalla ja tähtianiksella maustettua pitkään haudutettua härkäpataa, vuolukermaa sekä paahdettuja pikkuperunoita"
@@ -705,10 +691,10 @@
           ]
         },
         {
-          "paiva": "Torstai",
+          "paiva": "Keskiviikko",
           "ruoat": [
             "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista.",
-            "Aurajuustokuorrutteista kirjolohta, paahdettuja balsamicopunajuuria ja rucola-päärynäsalaattia"
+            "Hapankorpulla kuorrutettua sinappista kirjolohta, porkkana-bataattimuusia ja paistettua parsakaalia"
           ],
           "osastot": [
             {
@@ -720,13 +706,13 @@
             {
               "nimi": "Grilli",
               "ruoat": [
-                "Aurajuustokuorrutteista kirjolohta, paahdettuja balsamicopunajuuria ja rucola-päärynäsalaattia"
+                "Hapankorpulla kuorrutettua sinappista kirjolohta, porkkana-bataattimuusia ja paistettua parsakaalia"
               ]
             }
           ]
         },
         {
-          "paiva": "Perjantai",
+          "paiva": "Torstai",
           "ruoat": [
             "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista.",
             "Possun lehtipihvi jouluisella maustevoilla, maalaislohkoperunoita ja haricot-papuja"
@@ -745,9 +731,30 @@
               ]
             }
           ]
+        },
+        {
+          "paiva": "Perjantai",
+          "ruoat": [
+            "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista.",
+            "Aurajuustokuorrutteista kirjolohta, paahdettuja balsamicopunajuuria ja rucola-päärynäsalaattia"
+          ],
+          "osastot": [
+            {
+              "nimi": "Buffet",
+              "ruoat": [
+                "Runsas alkupalapöytä ja herkullinen joulubuffet odottavat sinua! Kokoa oma jouluinen makumatkasi raikkaista alkupaloista, perinteisistä jouluherkuista ja sesongin parhaista mauista."
+              ]
+            },
+            {
+              "nimi": "Grilli",
+              "ruoat": [
+                "Aurajuustokuorrutteista kirjolohta, paahdettuja balsamicopunajuuria ja rucola-päärynäsalaattia"
+              ]
+            }
+          ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -759,40 +766,40 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Italialaista naudanlihapataa, paahdettuja rosmariiniperunoita",
-            "Kievinkanaa ja currykastiketta",
-            "Kasvispyöryköitä, tomaattikastiketta ja couscous-kasvissalaattia",
+            "Italialaista naudanlihapataa M,G, paahdettuja yrttiperunoita",
+            "Kievinkanaa L,G ja bearneisekastiketta",
+            "Kasvispyöryköitä tomaattikastikkeessa M,G ja kasviksia",
             "Floridanleike ja maalaisranskalaisia",
-            "Kanacaesar hunajamelonilla ja rapealla yrttileivällä",
-            "Sweet and sour possua, leivitettyjä tofupihvejä, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
-            "Bataattisosekeittoa"
+            "Kanasalaattia hunajamelonilla ja rapealla yrttileivällä",
+            "Sweet and sour possua M,G, leivitettyjä tofupihvejä M, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Porkkana-kurpitsasosekeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Italialaista naudanlihapataa, paahdettuja rosmariiniperunoita",
-                "Kievinkanaa ja currykastiketta",
-                "Kasvispyöryköitä, tomaattikastiketta ja couscous-kasvissalaattia"
+                "Italialaista naudanlihapataa M,G, paahdettuja yrttiperunoita",
+                "Kievinkanaa L,G ja bearneisekastiketta",
+                "Kasvispyöryköitä tomaattikastikkeessa M,G ja kasviksia"
               ]
             },
             {
               "nimi": "Special Grilli",
               "ruoat": [
                 "Floridanleike ja maalaisranskalaisia",
-                "Kanacaesar hunajamelonilla ja rapealla yrttileivällä"
+                "Kanasalaattia hunajamelonilla ja rapealla yrttileivällä"
               ]
             },
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "Sweet and sour possua, leivitettyjä tofupihvejä, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "Sweet and sour possua M,G, leivitettyjä tofupihvejä M, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
               "nimi": "Päivän keitto",
               "ruoat": [
-                "Bataattisosekeittoa"
+                "Porkkana-kurpitsasosekeittoa"
               ]
             }
           ]
@@ -951,7 +958,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1068,7 +1075,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1234,7 +1241,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1286,7 +1293,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1301,7 +1308,7 @@
             "Linkosuon klassikko Puerto Ricon pannu",
             "Tomaatti-mozzarella gnocchivuoka",
             "Mausteinen curry-kikhernekeitto",
-            "Broileri gyros rulla ranskanperunoilla"
+            "Kana gyros pitaleipä ranskanperunoilla"
           ],
           "osastot": [
             {
@@ -1315,7 +1322,7 @@
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Broileri gyros rulla ranskanperunoilla"
+                "Kana gyros pitaleipä ranskanperunoilla"
               ]
             }
           ]
@@ -1325,9 +1332,9 @@
           "ruoat": [
             "Linkosuon klassikko Ranskalainen kanapata broilerin fileestä",
             "Mausteinen chili con vege",
-            "Linkosuon klassikko: hirvenhiihtäjän keitto",
+            "Linkosuon klassikko: Hirvenhiihtäjän keitto",
             "Lempeän chilinen katkarapu tagliatelle",
-            "Linkosuon 90 vuotis kakku kahvit"
+            "Linkosuon 90- vuotis kakkukahvit"
           ],
           "osastot": [
             {
@@ -1335,7 +1342,7 @@
               "ruoat": [
                 "Linkosuon klassikko Ranskalainen kanapata broilerin fileestä",
                 "Mausteinen chili con vege",
-                "Linkosuon klassikko: hirvenhiihtäjän keitto"
+                "Linkosuon klassikko: Hirvenhiihtäjän keitto"
               ]
             },
             {
@@ -1347,7 +1354,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Linkosuon 90 vuotis kakku kahvit"
+                "Linkosuon 90- vuotis kakkukahvit"
               ]
             }
           ]
@@ -1356,30 +1363,30 @@
           "paiva": "Keskiviikko",
           "ruoat": [
             "Intialainen broileri kadai curry",
-            "Yrtti maustettuja meheviä possun fileepihvejä M;G",
-            "inkivääri-jogurtti dippi",
-            "samettista mustajuuri keittoa rakuunalla hyöstettynä",
-            "Pariloitua lohta Thai tyyliin kookos riisillä M;G"
+            "Yrttimaustettuja meheviä possun fileepihvejä",
+            "– inkivääri-jogurtti dippi",
+            "Samettista mustajuuri keittoa rakuunalla hyöstettynä",
+            "Pariloitua lohta Thai tyyliin kookos riisillä"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
                 "Intialainen broileri kadai curry",
-                "Yrtti maustettuja meheviä possun fileepihvejä M;G",
-                "inkivääri-jogurtti dippi"
+                "Yrttimaustettuja meheviä possun fileepihvejä",
+                "– inkivääri-jogurtti dippi"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "samettista mustajuuri keittoa rakuunalla hyöstettynä"
+                "Samettista mustajuuri keittoa rakuunalla hyöstettynä"
               ]
             },
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Pariloitua lohta Thai tyyliin kookos riisillä M;G"
+                "Pariloitua lohta Thai tyyliin kookos riisillä"
               ]
             }
           ]
@@ -1417,7 +1424,7 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "pitkään haudutettua possun kaslerpaistia",
+            "Pitkään haudutettua possun kaslerpaistia",
             "Korealaiset kasvispannukakut eli Yachaejeon",
             "kermaista kukkakaalikeittoa",
             "Chefs lasagne"
@@ -1426,7 +1433,7 @@
             {
               "nimi": "Buffet",
               "ruoat": [
-                "pitkään haudutettua possun kaslerpaistia",
+                "Pitkään haudutettua possun kaslerpaistia",
                 "Korealaiset kasvispannukakut eli Yachaejeon"
               ]
             },
@@ -1445,7 +1452,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1570,7 +1577,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1607,7 +1614,7 @@
           "paiva": "Maanantai",
           "ruoat": [
             "Provencen broileria",
-            "– aurinkokuivattu tomaatti-fetadippi",
+            "– aurinkokuivattu tomaatti-fetadippi L,G ja paahdettuja dijon-perunoita",
             "Italialaiset kasvispyörykät",
             "Kermainen kurpitsakeitto",
             "– paahdettuja kurpitsansiemeniä"
@@ -1616,8 +1623,8 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Rapeat porsaanleikkeet",
-            "– pippuridippi L,G ja kermaperunat",
+            "Rapeat porsaanleikkeet M (possua saa myös M,G)",
+            "– pippuridippi L,G ja Creme fraiche-perunat",
             "Pitkään haudutettu kasviskaalilaatikko",
             "– puolukkasurvos",
             "Koskenlaskijan kesäkeitto",
@@ -1654,7 +1661,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2125,7 +2132,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2194,7 +2201,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T03:40:23.329273+00:00"
+      "paivitetty": "2026-11-30T08:54:43.563556+00:00"
     }
   ]
 }
