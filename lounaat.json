@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-11-30T12:09:49.156407+00:00",
+  "paivitetty": "2026-12-01T11:09:06.895449+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -55,7 +55,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -190,7 +190,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Farmi",
@@ -574,12 +574,38 @@
           "ruoat": [
             "Linkosuo 90-vuotta! Lounaan ostajille tarjolla täytekakkua, huomioitu myös gluteeniton sekä vegaaninen vaihtoehto 🙂",
             "Paahdettu kukkakaalikeitto",
-            "Lihamureketta kermaisella tomaattikastikkeella",
-            "– Maalaisperunamuusia",
+            "Lihamureketta tomaattikastikkeella",
+            "– Perinteistä perunamuusia",
             "– Paahdetut juurekset",
             "Kauraleivitettyä silakkapihviä",
-            "– Sitruksinen kevätsipulidippi",
-            "Soija-makaronilaatikkoa"
+            "– Sitruksinen ruohosipulisipulidippi",
+            "Soija-makaronilaatikkoa",
+            "Halloumia",
+            "Keitettyä kananmunaa",
+            "Marinoitua broileria"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Linkosuo 90-vuotta! Lounaan ostajille tarjolla täytekakkua, huomioitu myös gluteeniton sekä vegaaninen vaihtoehto 🙂",
+                "Paahdettu kukkakaalikeitto",
+                "Lihamureketta tomaattikastikkeella",
+                "– Perinteistä perunamuusia",
+                "– Paahdetut juurekset",
+                "Kauraleivitettyä silakkapihviä",
+                "– Sitruksinen ruohosipulisipulidippi",
+                "Soija-makaronilaatikkoa"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Keitettyä kananmunaa",
+                "Marinoitua broileria"
+              ]
+            }
           ]
         },
         {
@@ -635,7 +661,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -752,7 +778,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -803,20 +829,20 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Uunipaahdettua possua sinappikastikkeella, haricot-papuja ja kesäkurpitsaa",
-            "Rapu-hollandaisella kuorrutettua uunikalaa, paahdettuja perunoita",
-            "Mifuchiliä ja jasmineriisiä",
+            "Uunipaahdettua possua sinappikastikkeella L,G, lämpimiä kasviksia",
+            "Tillikermakastikkeella kuorrutettua uunikalaa L,G, paahdettuja perunoita",
+            "Mifuchiliä L,G ja basmatiriisiä",
             "Pinsa Pop up: Pinsa pepperoni, Pinsa lohella ja smetanalla sekä pikkelöityä punasipulia, Pinsa tomaatilla ja mozzarellalla",
-            "mausteista kanaa, kookos-härkistä, nuudelia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
-            "Purjo-perunasosekeittoa"
+            "mausteista kanaa M, kookos-härkistä M,G, nuudelia M, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Vuohenjuusto-tomaattikeitto"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Uunipaahdettua possua sinappikastikkeella, haricot-papuja ja kesäkurpitsaa",
-                "Rapu-hollandaisella kuorrutettua uunikalaa, paahdettuja perunoita",
-                "Mifuchiliä ja jasmineriisiä"
+                "Uunipaahdettua possua sinappikastikkeella L,G, lämpimiä kasviksia",
+                "Tillikermakastikkeella kuorrutettua uunikalaa L,G, paahdettuja perunoita",
+                "Mifuchiliä L,G ja basmatiriisiä"
               ]
             },
             {
@@ -828,13 +854,13 @@
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "mausteista kanaa, kookos-härkistä, nuudelia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "mausteista kanaa M, kookos-härkistä M,G, nuudelia M, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
               "nimi": "Päivän keitto",
               "ruoat": [
-                "Purjo-perunasosekeittoa"
+                "Vuohenjuusto-tomaattikeitto"
               ]
             }
           ]
@@ -954,7 +980,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1071,7 +1097,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1237,7 +1263,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1289,7 +1315,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1329,7 +1355,7 @@
             "Linkosuon klassikko Ranskalainen kanapata broilerin fileestä",
             "Mausteinen chili con vege",
             "Linkosuon klassikko: Hirvenhiihtäjän keitto",
-            "Lempeän chilinen katkarapu tagliatelle",
+            "Lempeän chilinen katkarapu-lohi tagliatelle",
             "Linkosuon 90- vuotis kakkukahvit"
           ],
           "osastot": [
@@ -1344,7 +1370,7 @@
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Lempeän chilinen katkarapu tagliatelle"
+                "Lempeän chilinen katkarapu-lohi tagliatelle"
               ]
             },
             {
@@ -1448,7 +1474,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1573,7 +1599,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1624,7 +1650,7 @@
             "Pitkään haudutettu kasviskaalilaatikko",
             "– puolukkasurvos",
             "Koskenlaskijan kesäkeitto",
-            "Kahvin kanssa Linkosuon 90v- syntymäpäiväkakkua L, saa myös"
+            "Kahvin kanssa Linkosuon 90v- syntymäpäiväkakkua L, kakkua saa myös"
           ]
         },
         {
@@ -1657,7 +1683,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2107,7 +2133,7 @@
           "ruoat": [
             "Pizzaa",
             "Pariloitua maksaa",
-            "Li9hamureke"
+            "Palapaistia"
           ]
         },
         {
@@ -2128,7 +2154,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2197,7 +2223,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-11-30T12:09:49.156407+00:00"
+      "paivitetty": "2026-12-01T11:09:06.895449+00:00"
     }
   ]
 }
