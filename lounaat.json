@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-01T19:49:13.443719+00:00",
+  "paivitetty": "2026-12-02T17:47:35.203326+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -55,7 +55,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -190,7 +190,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Farmi",
@@ -202,57 +202,57 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Butter chicken – kanaa intialaisittain",
-            "Uunimakkaroita kermaisella sipulikastikkeella",
-            "Artisokka-valkosipulipastaa",
-            "Kermaperunoita",
-            "Paahdettua porkkanaa ja punajuurta",
-            "Sitruuna-lakritsirahkaa",
+            "Maissipaneroitua kanaa",
+            "Polpette al sugo – Lihapyöryköitä tomaattikastikkeessa",
+            "Punajuuririsottoa",
+            "Yrttiperunaa",
+            "Paahdettua porkkanaa",
+            "Mango-chilimajoneesia",
+            "Banaanismoothieta",
             "Kahvi",
-            "Klubileipä",
+            "Burgeri kuubalaisittain",
             "Maalaisranskalaisia",
-            "Pinaattikeittoa ja kananmunia",
-            "Feta-pinaattimunakasta",
-            "Teriyaki-maustettua kalkkunaa",
-            "Nizzansalaatti"
+            "Kermaista lohikeittoa",
+            "Papu-kasvistacoja",
+            "Lehtikaali-pesto-pastasalaattia"
           ],
           "osastot": [
             {
               "nimi": "Pääruoaksi",
               "ruoat": [
-                "Butter chicken – kanaa intialaisittain",
-                "Uunimakkaroita kermaisella sipulikastikkeella",
-                "Artisokka-valkosipulipastaa"
+                "Maissipaneroitua kanaa",
+                "Polpette al sugo – Lihapyöryköitä tomaattikastikkeessa",
+                "Punajuuririsottoa"
               ]
             },
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Kermaperunoita",
-                "Paahdettua porkkanaa ja punajuurta"
+                "Yrttiperunaa",
+                "Paahdettua porkkanaa",
+                "Mango-chilimajoneesia"
               ]
             },
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Sitruuna-lakritsirahkaa",
+                "Banaanismoothieta",
                 "Kahvi"
               ]
             },
             {
               "nimi": "Grilliannos",
               "ruoat": [
-                "Klubileipä",
+                "Burgeri kuubalaisittain",
                 "Maalaisranskalaisia"
               ]
             },
             {
               "nimi": "Delilounas",
               "ruoat": [
-                "Pinaattikeittoa ja kananmunia",
-                "Feta-pinaattimunakasta",
-                "Teriyaki-maustettua kalkkunaa",
-                "Nizzansalaatti"
+                "Kermaista lohikeittoa",
+                "Papu-kasvistacoja",
+                "Lehtikaali-pesto-pastasalaattia"
               ]
             }
           ]
@@ -260,71 +260,63 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Pork piazzola – Porsaanniskaa tomaattikastikkeessa",
-            "Rapeita chilikalafileitä",
-            "Juusto-pinaattilasagnea",
-            "Grilliperunoita",
-            "Kukka- ja parsakaalia",
-            "Sitruuna-jogurttikastiketta",
-            "Suklaavanukasta",
+            "Koskenlaskija-uunimakkaraa",
+            "Antellin lasagnea",
+            "Linssidahl – linssimuhennosta",
+            "Maalaislohkoperunoita",
+            "Paahdettuja juureksia",
+            "Mustikka-kardemummapiirakkaa",
             "Kahvi",
-            "Naudan lehtipihvi",
-            "Valkosipulivoita",
-            "Maalaisranskalaisia",
-            "Tandoorikasviksia",
-            "Savuporokeitto",
-            "Papu-kasvis-nachopeltiä",
-            "Inkivääri-korianterikanaa",
-            "Insalata caprese – tomaatti-mozzarellasalaattia",
-            "Pepperoni-jalapeno-rucolapizzaa",
+            "Lehtipihvi ranskalaisilla",
+            "Kanakeittoa thaimaalaisittain",
+            "Feta-pinaattimunakasta",
+            "Chimichurri-maustettua possua",
+            "Tomaatti-couscoussalaattia",
+            "Paholaisen kanapizzaa",
             "Vihreää salaattia"
           ],
           "osastot": [
             {
               "nimi": "Pääruoaksi",
               "ruoat": [
-                "Pork piazzola – Porsaanniskaa tomaattikastikkeessa",
-                "Rapeita chilikalafileitä",
-                "Juusto-pinaattilasagnea"
+                "Koskenlaskija-uunimakkaraa",
+                "Antellin lasagnea",
+                "Linssidahl – linssimuhennosta"
               ]
             },
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Grilliperunoita",
-                "Kukka- ja parsakaalia",
-                "Sitruuna-jogurttikastiketta"
+                "Maalaislohkoperunoita",
+                "Paahdettuja juureksia"
               ]
             },
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Suklaavanukasta",
+                "Mustikka-kardemummapiirakkaa",
                 "Kahvi"
               ]
             },
             {
               "nimi": "Grilliannos",
               "ruoat": [
-                "Naudan lehtipihvi",
-                "Valkosipulivoita",
-                "Maalaisranskalaisia",
-                "Tandoorikasviksia"
+                "Lehtipihvi ranskalaisilla"
               ]
             },
             {
               "nimi": "Delilounas",
               "ruoat": [
-                "Savuporokeitto",
-                "Papu-kasvis-nachopeltiä",
-                "Inkivääri-korianterikanaa",
-                "Insalata caprese – tomaatti-mozzarellasalaattia"
+                "Kanakeittoa thaimaalaisittain",
+                "Feta-pinaattimunakasta",
+                "Chimichurri-maustettua possua",
+                "Tomaatti-couscoussalaattia"
               ]
             },
             {
               "nimi": "Pizzalounas",
               "ruoat": [
-                "Pepperoni-jalapeno-rucolapizzaa",
+                "Paholaisen kanapizzaa",
                 "Vihreää salaattia"
               ]
             }
@@ -333,65 +325,67 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Tilli-smetanakirjolohta",
-            "Nachopelti cheddarkastikkeella",
-            "Vegaanista lehtikaalimoussakaa",
-            "Perunoita",
-            "Kukka- ja lehtikaalia",
-            "Hedelmäsalaattia",
+            "Dijon-bearnaisekalaa",
+            "Ylikypsää possua ramenliemessä",
+            "Itte tehtyjä punajuuri-halloumipihvejä",
+            "Maalaisperunat",
+            "Pinaattiriisiä",
+            "Yrttisiä neulapapuja",
+            "Kuningatarrahkaa",
             "Kahvi",
-            "Metsästäjänleipä",
-            "Maalaisranskalaisia",
-            "Kermaista lohikeittoa",
-            "Tomaatti-basilikamunakasta",
-            "Porsaanpaisti",
-            "Tofu-kukkakaali-avokadosalaattia",
-            "Pepperoni-jalapeno-rucolapizzaa",
+            "Crispy chicken tostada",
+            "Maalaislohkoperunoita",
+            "Basilika-tomaattikeittoa",
+            "Chipotle-ananas-kanatacoja",
+            "Aioli-kananmunakatkarapuja",
+            "Garam masala -maustettua bulgursalaattia",
+            "Paholaisen kanapizzaa",
             "Vihreää salaattia"
           ],
           "osastot": [
             {
               "nimi": "Pääruoaksi",
               "ruoat": [
-                "Tilli-smetanakirjolohta",
-                "Nachopelti cheddarkastikkeella",
-                "Vegaanista lehtikaalimoussakaa"
+                "Dijon-bearnaisekalaa",
+                "Ylikypsää possua ramenliemessä",
+                "Itte tehtyjä punajuuri-halloumipihvejä"
               ]
             },
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Perunoita",
-                "Kukka- ja lehtikaalia"
+                "Maalaisperunat",
+                "Pinaattiriisiä",
+                "Yrttisiä neulapapuja"
               ]
             },
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Hedelmäsalaattia",
+                "Kuningatarrahkaa",
                 "Kahvi"
               ]
             },
             {
               "nimi": "Grilliannos",
               "ruoat": [
-                "Metsästäjänleipä",
-                "Maalaisranskalaisia"
+                "Crispy chicken tostada",
+                "Maalaislohkoperunoita"
               ]
             },
             {
               "nimi": "Delilounas",
               "ruoat": [
-                "Kermaista lohikeittoa",
-                "Tomaatti-basilikamunakasta",
-                "Porsaanpaisti",
-                "Tofu-kukkakaali-avokadosalaattia"
+                "Basilika-tomaattikeittoa",
+                "Chipotle-ananas-kanatacoja",
+                "Aioli-kananmunakatkarapuja",
+                "Garam masala -maustettua bulgursalaattia"
               ]
             },
             {
               "nimi": "Pizzalounas",
               "ruoat": [
-                "Pepperoni-jalapeno-rucolapizzaa",
+                "Paholaisen kanapizzaa",
                 "Vihreää salaattia"
               ]
             }
@@ -400,74 +394,71 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Makkaramix",
-            "Kievin kanaa",
-            "Itte tehtyjä punajuuriohukaisia",
-            "Paistettuja perunoita",
-            "Höyrytettyä porkkanaa, parsakaalia ja papuja",
-            "Valkosipulijogurttia",
-            "Puolukkalisäkettä",
-            "Omenakiisseliä ja fariinikermaa",
+            "Kanaa kirsikka-mallaskastikkeessa",
+            "Porsaanleikkeitä",
+            "Caponata – Sisialaista munakoisopataa",
+            "Valkosipuliperunoita",
+            "Timjamipunajuuria",
+            "Metsäsienikastiketta",
+            "Mansikkakiisseliä",
             "Kahvi",
-            "Paahdettua kirjolohta",
-            "Hollandaise-kastike",
-            "Uuniperunoita",
-            "Hunajaisia rakuunaporkkanoita",
-            "Kasvissosekeittoa",
-            "Metsäsienikääryleitä",
-            "Puolukkalisäkettä",
-            "Kana-caesarsalaattia",
-            "Pepperoni-jalapeno-rucolapizzaa",
-            "Vihreää salaattia"
+            "Grillattu kirjolohi",
+            "Punajuuririsottoa",
+            "Sitruuna-timjami beurre blanc",
+            "Uunijuureksia",
+            "JOULULOUNAS",
+            "Porkkanalaatikkoa",
+            "Maa-artisokka-palsternakkalaatikkoa",
+            "Lihapyöryköitä",
+            "Tummaa mustaherukka-ryytisinappikastiketta",
+            "Perunoita",
+            "Joulukinkkua",
+            "Seitankunkku – vegaanista kinkkua"
           ],
           "osastot": [
             {
               "nimi": "Pääruoaksi",
               "ruoat": [
-                "Makkaramix",
-                "Kievin kanaa",
-                "Itte tehtyjä punajuuriohukaisia"
+                "Kanaa kirsikka-mallaskastikkeessa",
+                "Porsaanleikkeitä",
+                "Caponata – Sisialaista munakoisopataa"
               ]
             },
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Paistettuja perunoita",
-                "Höyrytettyä porkkanaa, parsakaalia ja papuja",
-                "Valkosipulijogurttia",
-                "Puolukkalisäkettä"
+                "Valkosipuliperunoita",
+                "Timjamipunajuuria",
+                "Metsäsienikastiketta"
               ]
             },
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Omenakiisseliä ja fariinikermaa",
+                "Mansikkakiisseliä",
                 "Kahvi"
               ]
             },
             {
               "nimi": "Grilliannos",
               "ruoat": [
-                "Paahdettua kirjolohta",
-                "Hollandaise-kastike",
-                "Uuniperunoita",
-                "Hunajaisia rakuunaporkkanoita"
+                "Grillattu kirjolohi",
+                "Punajuuririsottoa",
+                "Sitruuna-timjami beurre blanc",
+                "Uunijuureksia"
               ]
             },
             {
               "nimi": "Delilounas",
               "ruoat": [
-                "Kasvissosekeittoa",
-                "Metsäsienikääryleitä",
-                "Puolukkalisäkettä",
-                "Kana-caesarsalaattia"
-              ]
-            },
-            {
-              "nimi": "Pizzalounas",
-              "ruoat": [
-                "Pepperoni-jalapeno-rucolapizzaa",
-                "Vihreää salaattia"
+                "JOULULOUNAS",
+                "Porkkanalaatikkoa",
+                "Maa-artisokka-palsternakkalaatikkoa",
+                "Lihapyöryköitä",
+                "Tummaa mustaherukka-ryytisinappikastiketta",
+                "Perunoita",
+                "Joulukinkkua",
+                "Seitankunkku – vegaanista kinkkua"
               ]
             }
           ]
@@ -475,38 +466,40 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Cheddar-burgereita",
-            "Kanaa kermaisessa aurajuustokastikkeessa",
-            "Itte tehtyjä Härkis-kasvispihvejä",
-            "Maalaisranskalaisia",
-            "Hunajapaahdettua punajuurta",
-            "Kurkkumajoneesia",
-            "Itte tehtyjä mokkapaloja",
+            "Lamminpään lumous – possua mausteisessa kastikkeessa",
+            "Kievin kanaa",
+            "Itte tehtyjä porkkanaohukaisia",
+            "Grilliperunoita",
+            "Paahdettua paprikaa ja sipulia",
+            "Aiolia",
+            "Puolukkasurvosta",
+            "Churroja",
             "Kahvi",
             "Smash-burger",
-            "Lankkuperuna"
+            "Maalaisranskalaisia"
           ],
           "osastot": [
             {
               "nimi": "Pääruoaksi",
               "ruoat": [
-                "Cheddar-burgereita",
-                "Kanaa kermaisessa aurajuustokastikkeessa",
-                "Itte tehtyjä Härkis-kasvispihvejä"
+                "Lamminpään lumous – possua mausteisessa kastikkeessa",
+                "Kievin kanaa",
+                "Itte tehtyjä porkkanaohukaisia"
               ]
             },
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Maalaisranskalaisia",
-                "Hunajapaahdettua punajuurta",
-                "Kurkkumajoneesia"
+                "Grilliperunoita",
+                "Paahdettua paprikaa ja sipulia",
+                "Aiolia",
+                "Puolukkasurvosta"
               ]
             },
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Itte tehtyjä mokkapaloja",
+                "Churroja",
                 "Kahvi"
               ]
             },
@@ -514,18 +507,13 @@
               "nimi": "Grilliannos",
               "ruoat": [
                 "Smash-burger",
-                "Lankkuperuna"
+                "Maalaisranskalaisia"
               ]
             }
           ]
         }
       ],
-      "ongelmat": [
-        "yhdellä päivällä 22 riviä (yli 20)"
-      ],
-      "rikki_alkaen": "2026-11-30T03:40:23.329273+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-11-29T10:54:19.777720+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -613,10 +601,34 @@
           "ruoat": [
             "Juustoinen tomaattikeitto",
             "Possun ulkofilettä kermaisella sinappikastikkeella",
-            "– Paahdetut yrttiperunat",
+            "– Riisiä",
             "– Paahdetut satokauden kasvikset",
             "Juustoista broiler-pestovuokaa",
-            "Mausteinen quornpata"
+            "Mausteinen quornpata",
+            "Halloumia",
+            "Salaattijuustoa",
+            "Marinoitua broileria"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Juustoinen tomaattikeitto",
+                "Possun ulkofilettä kermaisella sinappikastikkeella",
+                "– Riisiä",
+                "– Paahdetut satokauden kasvikset",
+                "Juustoista broiler-pestovuokaa",
+                "Mausteinen quornpata"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Salaattijuustoa",
+                "Marinoitua broileria"
+              ]
+            }
           ]
         },
         {
@@ -628,7 +640,10 @@
             "Stroganoff artesaanimakkarasta",
             "– Paahdetut satokauden kasvikset",
             "Kasviswokkia herneproteiinisuikaleilla",
-            "pannukakkua, kermavaahtoa ja hilloa"
+            "pannukakkua, kermavaahtoa ja hilloa",
+            "Halloumia",
+            "Salaattijuustoa",
+            "Marinoitua broileria"
           ],
           "osastot": [
             {
@@ -647,6 +662,14 @@
               "ruoat": [
                 "pannukakkua, kermavaahtoa ja hilloa"
               ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Salaattijuustoa",
+                "Marinoitua broileria"
+              ]
             }
           ]
         },
@@ -661,7 +684,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -778,7 +801,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -868,32 +891,32 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Lihapullia ja Johanneksen herkkukastiketta, perunamuusia",
-            "Uunikalaa tomaatti-yrttikastikkeessa, lämmintä kasvissalaattia",
-            "Kesäkurpitsa-halloumipihvejä, tzatzikia",
-            "Pinsa Pop up: Pinsa pepperoni, Pinsa lohella ja smetanalla sekä pikkelöityä punasipulia, Pinsa tomaatilla ja mozzarellalla",
-            "Sweet and sour possua, leivitettyjä tofupihvejä, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Lihapullia ja Johanneksen herkkukastiketta L, perunamuusia",
+            "Uunikalaa tomaatti-yrttikastikkeessa L,G, lämmintä kasvista",
+            "Kesäkurpitsa-halloumipihvejä L, tzatzikia",
+            "Pinsa Pop up: Pinsa pepperoni L, Pinsa lohella ja smetanalla sekä pikkelöityä punasipulia L, Pinsa tomaatilla ja mozzarellalla",
+            "Sweet and sour possua M,G, leivitettyjä tofupihvejä M, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
             "Mustajuurisosekeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Lihapullia ja Johanneksen herkkukastiketta, perunamuusia",
-                "Uunikalaa tomaatti-yrttikastikkeessa, lämmintä kasvissalaattia",
-                "Kesäkurpitsa-halloumipihvejä, tzatzikia"
+                "Lihapullia ja Johanneksen herkkukastiketta L, perunamuusia",
+                "Uunikalaa tomaatti-yrttikastikkeessa L,G, lämmintä kasvista",
+                "Kesäkurpitsa-halloumipihvejä L, tzatzikia"
               ]
             },
             {
               "nimi": "Pop Up Lunch",
               "ruoat": [
-                "Pinsa Pop up: Pinsa pepperoni, Pinsa lohella ja smetanalla sekä pikkelöityä punasipulia, Pinsa tomaatilla ja mozzarellalla"
+                "Pinsa Pop up: Pinsa pepperoni L, Pinsa lohella ja smetanalla sekä pikkelöityä punasipulia L, Pinsa tomaatilla ja mozzarellalla"
               ]
             },
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "Sweet and sour possua, leivitettyjä tofupihvejä, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "Sweet and sour possua M,G, leivitettyjä tofupihvejä M, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
@@ -980,7 +1003,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1097,7 +1120,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1263,7 +1286,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1315,7 +1338,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1474,7 +1497,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1599,7 +1622,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1659,6 +1682,7 @@
             "Paneroitua kalaa",
             "– piparjuuri-omenadippiä",
             "Broileria Diavola – sitruunalla ja chilillä maustettua mehevää broilerin paistileikettä",
+            "– täysjyväriisiä",
             "Punajuurisosekeittoa vuohenjuustolla",
             "Kahvin kanssa lakritsirahkaa"
           ]
@@ -1684,7 +1708,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1696,350 +1720,53 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Porkkanaohukaisia",
+            "Italialaisia kasvispyöryköitä",
+            "Pestorossojogurttia (vegaaninen kastike saatavilla)",
+            "Perunamuusia (vegaaninen vaihtoehto riisi)",
+            "Pinaattikeittoa",
+            "Keitetty kananmuna 1kpl/keittolounas",
+            "Tonnikalaa",
             "Tummaa riisiä",
-            "Savujuustokeittoa",
-            "Paahdettua kirjolohta",
-            "Kinkkukiusausta",
-            "Broileripyöryköitä ja omenalla maustettua currykastiketta",
-            "Tummaa riisiä",
-            "Vaahtokarkkirahkaa & kinuskia",
-            "Voissa paistettuja muikkuja",
-            "Sitruuna-aiolia",
-            "Yrteillä maustettua perunamuusia",
-            "Satokauden kasviksia",
-            "Makean tulista broilersalaattia",
-            "Kylmäsavuhärkä ciabatta ja kipparijuustoa"
-          ],
-          "osastot": [
-            {
-              "nimi": "So Green",
-              "ruoat": [
-                "Porkkanaohukaisia",
-                "Tummaa riisiä"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Savujuustokeittoa"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Paahdettua kirjolohta"
-              ]
-            },
-            {
-              "nimi": "So Good",
-              "ruoat": [
-                "Kinkkukiusausta"
-              ]
-            },
-            {
-              "nimi": "So Tasty",
-              "ruoat": [
-                "Broileripyöryköitä ja omenalla maustettua currykastiketta",
-                "Tummaa riisiä"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Vaahtokarkkirahkaa & kinuskia"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill",
-              "ruoat": [
-                "Voissa paistettuja muikkuja",
-                "Sitruuna-aiolia",
-                "Yrteillä maustettua perunamuusia",
-                "Satokauden kasviksia"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill salaatti",
-              "ruoat": [
-                "Makean tulista broilersalaattia"
-              ]
-            },
-            {
-              "nimi": "Leipälounas (Break Cafe)",
-              "ruoat": [
-                "Kylmäsavuhärkä ciabatta ja kipparijuustoa"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Tiistai",
-          "ruoat": [
-            "Linssi-tandooricurrya ja Gold&Green®-suikaleita (gluteeniton vaihtoehto falafelpihvit)",
-            "Tummaa riisiä",
-            "Juustoista kasvissosekeittoa",
-            "Paahdettua kirjolohta",
-            "Kebab-pastavuokaa",
-            "Rapeaa siemenpaneroitua kalaa",
-            "Tillijogurttia",
-            "Paahdettua perunaa",
-            "Passionpannacottaa",
-            "Voissa paistettuja muikkuja",
-            "Sitruuna-aiolia",
-            "Yrteillä maustettua perunamuusia",
-            "Satokauden kasviksia",
-            "Makean tulista broilersalaattia",
-            "Kylmäsavuhärkä ciabatta ja kipparijuustoa"
-          ],
-          "osastot": [
-            {
-              "nimi": "So Green",
-              "ruoat": [
-                "Linssi-tandooricurrya ja Gold&Green®-suikaleita (gluteeniton vaihtoehto falafelpihvit)",
-                "Tummaa riisiä"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Juustoista kasvissosekeittoa"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Paahdettua kirjolohta"
-              ]
-            },
-            {
-              "nimi": "So Good",
-              "ruoat": [
-                "Kebab-pastavuokaa"
-              ]
-            },
-            {
-              "nimi": "So Tasty",
-              "ruoat": [
-                "Rapeaa siemenpaneroitua kalaa",
-                "Tillijogurttia",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Passionpannacottaa"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill",
-              "ruoat": [
-                "Voissa paistettuja muikkuja",
-                "Sitruuna-aiolia",
-                "Yrteillä maustettua perunamuusia",
-                "Satokauden kasviksia"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill salaatti",
-              "ruoat": [
-                "Makean tulista broilersalaattia"
-              ]
-            },
-            {
-              "nimi": "Leipälounas (Break Cafe)",
-              "ruoat": [
-                "Kylmäsavuhärkä ciabatta ja kipparijuustoa"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Keskiviikko",
-          "ruoat": [
-            "Linssi-tandooricurrya ja Gold&Green®-suikaleita",
-            "Paahdettua perunaa",
-            "Tandoorilla ja juustolla maustettua porkkanakeittoa",
-            "Paahdettua kirjolohta",
-            "Broileria juusto-paprikakastikkeessa",
-            "Paahdettua perunaa",
-            "Jauhelihakebakoita",
-            "Harissajogurttia",
-            "Paahdettua perunaa",
-            "Suklaamoussea, kinuskia ja pähkinää",
-            "Pannupizza BBQ-broilerilla ja fetalla",
-            "Nizzan tonnikalasalaattia",
-            "Pannuleipä Guacamolea & vönerpekonia"
-          ],
-          "osastot": [
-            {
-              "nimi": "So Green",
-              "ruoat": [
-                "Linssi-tandooricurrya ja Gold&Green®-suikaleita",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Tandoorilla ja juustolla maustettua porkkanakeittoa"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Paahdettua kirjolohta"
-              ]
-            },
-            {
-              "nimi": "So Hungry",
-              "ruoat": [
-                "Broileria juusto-paprikakastikkeessa",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "So Tasty",
-              "ruoat": [
-                "Jauhelihakebakoita",
-                "Harissajogurttia",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Suklaamoussea, kinuskia ja pähkinää"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill",
-              "ruoat": [
-                "Pannupizza BBQ-broilerilla ja fetalla"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill salaatti",
-              "ruoat": [
-                "Nizzan tonnikalasalaattia"
-              ]
-            },
-            {
-              "nimi": "Leipälounas (Break Cafe)",
-              "ruoat": [
-                "Pannuleipä Guacamolea & vönerpekonia"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Torstai",
-          "ruoat": [
-            "Halloumia mausteisessa tomaatti-jogurttikastikkeessa - Shahi Paneer (vegaaninen mausteinen tofukastike saatavilla)",
-            "Tummaa riisiä",
-            "Vegaanista hernesosekeittoa",
-            "Paahdettua kirjolohta",
-            "Tulista ja aromaattista kanacurrya - Madras Chicken",
-            "Tummaa riisiä",
-            "Liha-makaronilaatikkoa",
-            "Mariannetrifle ja kiiviä",
-            "Pannupizza BBQ-broilerilla ja fetalla",
-            "Nizzan tonnikalasalaattia",
-            "Pannuleipä Guacamolea & vönerpekonia"
-          ],
-          "osastot": [
-            {
-              "nimi": "So Green",
-              "ruoat": [
-                "Halloumia mausteisessa tomaatti-jogurttikastikkeessa - Shahi Paneer (vegaaninen mausteinen tofukastike saatavilla)",
-                "Tummaa riisiä"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Vegaanista hernesosekeittoa"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Paahdettua kirjolohta"
-              ]
-            },
-            {
-              "nimi": "So Good",
-              "ruoat": [
-                "Tulista ja aromaattista kanacurrya - Madras Chicken",
-                "Tummaa riisiä"
-              ]
-            },
-            {
-              "nimi": "So Hungry",
-              "ruoat": [
-                "Liha-makaronilaatikkoa"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Mariannetrifle ja kiiviä"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill",
-              "ruoat": [
-                "Pannupizza BBQ-broilerilla ja fetalla"
-              ]
-            },
-            {
-              "nimi": "Pop Up Grill salaatti",
-              "ruoat": [
-                "Nizzan tonnikalasalaattia"
-              ]
-            },
-            {
-              "nimi": "Leipälounas (Break Cafe)",
-              "ruoat": [
-                "Pannuleipä Guacamolea & vönerpekonia"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Perjantai",
-          "ruoat": [
-            "Porkkana-kvinoapyöryköitä",
-            "Paahdettua perunaa",
-            "Harissajogurttia (vegaaninen kastike saatavilla)",
-            "Metsäsienikeittoa",
-            "Salaattijuustoa",
+            "Täyteläisen maustettua broileria - Broileria Tikka Masala",
             "Tonnikala-lehtipinaattilasagnettea",
-            "Banaanirahkaa",
-            "Pannupizza BBQ-broilerilla ja fetalla",
-            "Nizzan tonnikalasalaattia",
-            "Pannuleipä Guacamolea & vönerpekonia"
+            "Rapeita kalapuikkoja",
+            "Tartarjogurttia",
+            "Perunamuusia",
+            "Banoffee-juustokakkumousse",
+            "Kanaa Kiovan tapaan",
+            "Pestorossojogurttia",
+            "Lämmintä perunasalaattia ja pikkelöityä punasipulia",
+            "Satokauden kasviksia",
+            "Vuohenjuustosalaatti",
+            "Juustopannupizzaa, päärynää & cashewpähkinää"
           ],
           "osastot": [
             {
               "nimi": "So Green",
               "ruoat": [
-                "Porkkana-kvinoapyöryköitä",
-                "Paahdettua perunaa",
-                "Harissajogurttia (vegaaninen kastike saatavilla)"
+                "Italialaisia kasvispyöryköitä",
+                "Pestorossojogurttia (vegaaninen kastike saatavilla)",
+                "Perunamuusia (vegaaninen vaihtoehto riisi)"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Metsäsienikeittoa"
+                "Pinaattikeittoa",
+                "Keitetty kananmuna 1kpl/keittolounas"
               ]
             },
             {
               "nimi": "Salaattilounaan proteiini",
               "ruoat": [
-                "Salaattijuustoa"
+                "Tonnikalaa"
+              ]
+            },
+            {
+              "nimi": "So Good",
+              "ruoat": [
+                "Tummaa riisiä",
+                "Täyteläisen maustettua broileria - Broileria Tikka Masala"
               ]
             },
             {
@@ -2049,63 +1776,365 @@
               ]
             },
             {
+              "nimi": "So Tasty",
+              "ruoat": [
+                "Rapeita kalapuikkoja",
+                "Tartarjogurttia",
+                "Perunamuusia"
+              ]
+            },
+            {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Banaanirahkaa"
+                "Banoffee-juustokakkumousse"
               ]
             },
             {
               "nimi": "Pop Up Grill",
               "ruoat": [
-                "Pannupizza BBQ-broilerilla ja fetalla"
+                "Kanaa Kiovan tapaan",
+                "Pestorossojogurttia",
+                "Lämmintä perunasalaattia ja pikkelöityä punasipulia",
+                "Satokauden kasviksia"
               ]
             },
             {
               "nimi": "Pop Up Grill salaatti",
               "ruoat": [
-                "Nizzan tonnikalasalaattia"
+                "Vuohenjuustosalaatti"
               ]
             },
             {
               "nimi": "Leipälounas (Break Cafe)",
               "ruoat": [
-                "Pannuleipä Guacamolea & vönerpekonia"
+                "Juustopannupizzaa, päärynää & cashewpähkinää"
               ]
             }
           ]
         },
         {
-          "paiva": "Lauantai",
+          "paiva": "Tiistai",
           "ruoat": [
-            "Falafelpihvejä",
-            "Tzatsikia",
-            "Paahdettua perunaa",
-            "Kylmäsavulohipastaa ja tilliä, kysy gluteeniton vaihtoehto"
+            "Kanaton kukkakaali-punajuurigratiini ja paahdettuja siemeniä",
+            "Tummaa riisiä",
+            "Tomaattikeittoa",
+            "Tonnikalaa",
+            "Savupalvi-pekonipastaa",
+            "Mausteista broileripataa - Broileripataa Mexicali (gluteeniton versio saatavilla)",
+            "Tummaa riisiä",
+            "Suklaakakkua ja vaniljavaahtoa",
+            "Kanaa Kiovan tapaan",
+            "Pestorossojogurttia",
+            "Lämmintä perunasalaattia ja pikkelöityä punasipulia",
+            "Satokauden kasviksia",
+            "Vuohenjuustosalaatti",
+            "Juustopannupizzaa, päärynää & cashewpähkinää"
           ],
           "osastot": [
             {
               "nimi": "So Vegan",
               "ruoat": [
-                "Falafelpihvejä",
-                "Tzatsikia",
+                "Kanaton kukkakaali-punajuurigratiini ja paahdettuja siemeniä",
+                "Tummaa riisiä"
+              ]
+            },
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Tomaattikeittoa"
+              ]
+            },
+            {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Tonnikalaa"
+              ]
+            },
+            {
+              "nimi": "So Good",
+              "ruoat": [
+                "Savupalvi-pekonipastaa"
+              ]
+            },
+            {
+              "nimi": "So Hungry",
+              "ruoat": [
+                "Mausteista broileripataa - Broileripataa Mexicali (gluteeniton versio saatavilla)",
+                "Tummaa riisiä"
+              ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "Suklaakakkua ja vaniljavaahtoa"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill",
+              "ruoat": [
+                "Kanaa Kiovan tapaan",
+                "Pestorossojogurttia",
+                "Lämmintä perunasalaattia ja pikkelöityä punasipulia",
+                "Satokauden kasviksia"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill salaatti",
+              "ruoat": [
+                "Vuohenjuustosalaatti"
+              ]
+            },
+            {
+              "nimi": "Leipälounas (Break Cafe)",
+              "ruoat": [
+                "Juustopannupizzaa, päärynää & cashewpähkinää"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Keskiviikko",
+          "ruoat": [
+            "Tofua, kasviksia ja pähkinää -Tahu goreng Indonesia",
+            "Tummaa riisiä",
+            "Linssi-kikhernekeitto Berkoukeh",
+            "Tonnikalaa",
+            "Seitiä smetanakastikkeessa",
+            "Paahdettua perunaa",
+            "Broilerinugetteja",
+            "Currymajoneesia",
+            "Paahdettua perunaa",
+            "Lakritsirahkaa",
+            "Briossi BRG Spicy Pulled Pork",
+            "Maalaisranskalaisia",
+            "BBQ -majoneesia",
+            "Seesampaahdettua lohisalaattia",
+            "Kana Banh Mi"
+          ],
+          "osastot": [
+            {
+              "nimi": "So Vegan",
+              "ruoat": [
+                "Tofua, kasviksia ja pähkinää -Tahu goreng Indonesia",
+                "Tummaa riisiä"
+              ]
+            },
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Linssi-kikhernekeitto Berkoukeh"
+              ]
+            },
+            {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Tonnikalaa"
+              ]
+            },
+            {
+              "nimi": "So Hungry",
+              "ruoat": [
+                "Seitiä smetanakastikkeessa",
+                "Paahdettua perunaa"
+              ]
+            },
+            {
+              "nimi": "So Tasty",
+              "ruoat": [
+                "Broilerinugetteja",
+                "Currymajoneesia",
+                "Paahdettua perunaa"
+              ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "Lakritsirahkaa"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill",
+              "ruoat": [
+                "Briossi BRG Spicy Pulled Pork",
+                "Maalaisranskalaisia",
+                "BBQ -majoneesia"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill salaatti",
+              "ruoat": [
+                "Seesampaahdettua lohisalaattia"
+              ]
+            },
+            {
+              "nimi": "Leipälounas (Break Cafe)",
+              "ruoat": [
+                "Kana Banh Mi"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Torstai",
+          "ruoat": [
+            "Bataatti-kookoscurrya",
+            "Tummaa riisiä",
+            "Kukkakaalisosekeittoa",
+            "Lämminsavukirjolohta",
+            "Kalacurrya ja maapähkinää",
+            "Paahdettua perunaa",
+            "Italialaista jauheliha-cappelipastaa",
+            "Miljonäärileivos karamellimoussella",
+            "Maalaisranskalaisia",
+            "BBQ -majoneesia",
+            "Briossi BRG Spicy Pulled Pork",
+            "Seesampaahdettua lohisalaattia",
+            "Kana Banh Mi"
+          ],
+          "osastot": [
+            {
+              "nimi": "So Green",
+              "ruoat": [
+                "Bataatti-kookoscurrya",
+                "Tummaa riisiä"
+              ]
+            },
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Kukkakaalisosekeittoa"
+              ]
+            },
+            {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Lämminsavukirjolohta"
+              ]
+            },
+            {
+              "nimi": "So Good",
+              "ruoat": [
+                "Kalacurrya ja maapähkinää",
                 "Paahdettua perunaa"
               ]
             },
             {
               "nimi": "So Hungry",
               "ruoat": [
-                "Kylmäsavulohipastaa ja tilliä, kysy gluteeniton vaihtoehto"
+                "Italialaista jauheliha-cappelipastaa"
+              ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "Miljonäärileivos karamellimoussella"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill",
+              "ruoat": [
+                "Maalaisranskalaisia",
+                "BBQ -majoneesia",
+                "Briossi BRG Spicy Pulled Pork"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill salaatti",
+              "ruoat": [
+                "Seesampaahdettua lohisalaattia"
+              ]
+            },
+            {
+              "nimi": "Leipälounas (Break Cafe)",
+              "ruoat": [
+                "Kana Banh Mi"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Perjantai",
+          "ruoat": [
+            "Lanttulaatikkoa",
+            "Imellettyä perunalaatikkoa",
+            "Porkkanalaatikkoa",
+            "Joulukinkkua",
+            "Luumu-piparirahkaa",
+            "Rapeita kasvispuikkoja",
+            "Harissajogurttia",
+            "Yrttistä porkkanasosekeittoa",
+            "Lämminsavukirjolohta",
+            "Kalapyöryköitä",
+            "Tillijogurttia",
+            "Keitettyjä perunoita",
+            "Maalaisranskalaisia",
+            "BBQ -majoneesia",
+            "Briossi BRG Spicy Pulled Pork",
+            "Seesampaahdettua lohisalaattia",
+            "Kana Banh Mi"
+          ],
+          "osastot": [
+            {
+              "nimi": "So Hungry",
+              "ruoat": [
+                "Lanttulaatikkoa",
+                "Imellettyä perunalaatikkoa",
+                "Porkkanalaatikkoa",
+                "Joulukinkkua",
+                "Luumu-piparirahkaa"
+              ]
+            },
+            {
+              "nimi": "So Green",
+              "ruoat": [
+                "Rapeita kasvispuikkoja",
+                "Harissajogurttia"
+              ]
+            },
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Yrttistä porkkanasosekeittoa"
+              ]
+            },
+            {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Lämminsavukirjolohta"
+              ]
+            },
+            {
+              "nimi": "So Tasty",
+              "ruoat": [
+                "Kalapyöryköitä",
+                "Tillijogurttia",
+                "Keitettyjä perunoita"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill",
+              "ruoat": [
+                "Maalaisranskalaisia",
+                "BBQ -majoneesia",
+                "Briossi BRG Spicy Pulled Pork"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill salaatti",
+              "ruoat": [
+                "Seesampaahdettua lohisalaattia"
+              ]
+            },
+            {
+              "nimi": "Leipälounas (Break Cafe)",
+              "ruoat": [
+                "Kana Banh Mi"
               ]
             }
           ]
         }
       ],
-      "ongelmat": [
-        "yhdellä päivällä 30 riviä (yli 20)"
-      ],
-      "rikki_alkaen": "2026-11-30T03:40:23.329273+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-11-29T10:54:19.777720+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2155,7 +2184,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2224,7 +2253,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-01T19:49:13.443719+00:00"
+      "paivitetty": "2026-12-02T17:47:35.203326+00:00"
     }
   ]
 }
