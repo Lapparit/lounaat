@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-03T00:59:51.721478+00:00",
+  "paivitetty": "2026-12-03T21:48:18.709100+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -55,7 +55,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -190,7 +190,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Farmi",
@@ -328,6 +328,7 @@
             "Dijon-bearnaisekalaa",
             "Ylikypsää possua ramenliemessä",
             "Itte tehtyjä punajuuri-halloumipihvejä",
+            "Antellin lasagnea",
             "Maalaisperunat",
             "Pinaattiriisiä",
             "Yrttisiä neulapapuja",
@@ -348,7 +349,8 @@
               "ruoat": [
                 "Dijon-bearnaisekalaa",
                 "Ylikypsää possua ramenliemessä",
-                "Itte tehtyjä punajuuri-halloumipihvejä"
+                "Itte tehtyjä punajuuri-halloumipihvejä",
+                "Antellin lasagnea"
               ]
             },
             {
@@ -513,7 +515,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -636,7 +638,6 @@
           "ruoat": [
             "Perinteistä hernekeittoa palvikinkulla",
             "Tandooribroileria",
-            "– Keitettyä riisiä",
             "Stroganoff artesaanimakkarasta",
             "– Paahdetut satokauden kasvikset",
             "Kasviswokkia herneproteiinisuikaleilla",
@@ -651,7 +652,6 @@
               "ruoat": [
                 "Perinteistä hernekeittoa palvikinkulla",
                 "Tandooribroileria",
-                "– Keitettyä riisiä",
                 "Stroganoff artesaanimakkarasta",
                 "– Paahdetut satokauden kasvikset",
                 "Kasviswokkia herneproteiinisuikaleilla"
@@ -684,7 +684,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -801,7 +801,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -930,20 +930,20 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Yrttikanaa ja pilahviriisiä, päärynä-rucolasalaattia",
-            "Kylmäsavulohipiirakkaa ja pikkelikurkkuja",
-            "Kasviscaponata ja pikkuperunoita",
+            "Aurinkokanaa M,G ja pilahviriisiä M,G, oliivi-rucolasalaattia",
+            "Pinsa lohella",
+            "Kasviscaponata L,G ja pikkuperunoita",
             "Paahdettua kirjolohta, ranskalaisia, kasvissalaattia ja kurkkujogurttia",
-            "Mausteista kanaa, kookos-härkistä, nuudelia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
-            "Kukkakaali-parsakaalisosekeittoa"
+            "Mausteista kanaa M,G, kookos-härkistä M,G, nuudelia M, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Kukkakaalisosekeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Yrttikanaa ja pilahviriisiä, päärynä-rucolasalaattia",
-                "Kylmäsavulohipiirakkaa ja pikkelikurkkuja",
-                "Kasviscaponata ja pikkuperunoita"
+                "Aurinkokanaa M,G ja pilahviriisiä M,G, oliivi-rucolasalaattia",
+                "Pinsa lohella",
+                "Kasviscaponata L,G ja pikkuperunoita"
               ]
             },
             {
@@ -955,13 +955,13 @@
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "Mausteista kanaa, kookos-härkistä, nuudelia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "Mausteista kanaa M,G, kookos-härkistä M,G, nuudelia M, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
               "nimi": "Päivän keitto",
               "ruoat": [
-                "Kukkakaali-parsakaalisosekeittoa"
+                "Kukkakaalisosekeittoa"
               ]
             }
           ]
@@ -1003,7 +1003,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1120,7 +1120,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1286,7 +1286,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1338,7 +1338,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1497,7 +1497,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1622,7 +1622,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1690,11 +1690,10 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Tapolan mustamakkaraa ja puolukkahilloa",
+            "Tapolan mustamakkaraa M ja puolukkahilloa",
             "– perunamuusia",
-            "Harissaranskankermalla gratinoitu kana-kasvispannu",
-            "Tomaattinen puna-ahvenkeitto",
-            "Kahvin kanssa paljon toivotut letut mansikkahillon ja kermavaahdon kera"
+            "Harissa-ranskankermalla gratinoitu kana-kasvispannu",
+            "Tomaattinen puna-ahvenkeitto"
           ]
         },
         {
@@ -1708,7 +1707,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1977,17 +1976,17 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Bataatti-kookoscurrya",
+            "Bataatti-kookoscurrya (gluteeniton vaihtoehto saatavilla)",
             "Tummaa riisiä",
             "Kukkakaalisosekeittoa",
-            "Lämminsavukirjolohta",
+            "Salaattijuustoa",
             "Kalacurrya ja maapähkinää",
             "Paahdettua perunaa",
             "Italialaista jauheliha-cappelipastaa",
             "Miljonäärileivos karamellimoussella",
+            "Briossi BRG Spicy Pulled Pork",
             "Maalaisranskalaisia",
             "BBQ -majoneesia",
-            "Briossi BRG Spicy Pulled Pork",
             "Seesampaahdettua lohisalaattia",
             "Kana Banh Mi"
           ],
@@ -1995,7 +1994,7 @@
             {
               "nimi": "So Green",
               "ruoat": [
-                "Bataatti-kookoscurrya",
+                "Bataatti-kookoscurrya (gluteeniton vaihtoehto saatavilla)",
                 "Tummaa riisiä"
               ]
             },
@@ -2008,7 +2007,7 @@
             {
               "nimi": "Salaattilounaan proteiini",
               "ruoat": [
-                "Lämminsavukirjolohta"
+                "Salaattijuustoa"
               ]
             },
             {
@@ -2033,9 +2032,9 @@
             {
               "nimi": "Pop Up Grill",
               "ruoat": [
+                "Briossi BRG Spicy Pulled Pork",
                 "Maalaisranskalaisia",
-                "BBQ -majoneesia",
-                "Briossi BRG Spicy Pulled Pork"
+                "BBQ -majoneesia"
               ]
             },
             {
@@ -2064,12 +2063,9 @@
             "Harissajogurttia",
             "Yrttistä porkkanasosekeittoa",
             "Lämminsavukirjolohta",
-            "Kalapyöryköitä",
-            "Tillijogurttia",
-            "Keitettyjä perunoita",
+            "Briossi BRG Spicy Pulled Pork",
             "Maalaisranskalaisia",
             "BBQ -majoneesia",
-            "Briossi BRG Spicy Pulled Pork",
             "Seesampaahdettua lohisalaattia",
             "Kana Banh Mi"
           ],
@@ -2104,19 +2100,11 @@
               ]
             },
             {
-              "nimi": "So Tasty",
-              "ruoat": [
-                "Kalapyöryköitä",
-                "Tillijogurttia",
-                "Keitettyjä perunoita"
-              ]
-            },
-            {
               "nimi": "Pop Up Grill",
               "ruoat": [
+                "Briossi BRG Spicy Pulled Pork",
                 "Maalaisranskalaisia",
-                "BBQ -majoneesia",
-                "Briossi BRG Spicy Pulled Pork"
+                "BBQ -majoneesia"
               ]
             },
             {
@@ -2134,7 +2122,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2184,7 +2172,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2253,7 +2241,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-03T00:59:51.721478+00:00"
+      "paivitetty": "2026-12-03T21:48:18.709100+00:00"
     }
   ]
 }
