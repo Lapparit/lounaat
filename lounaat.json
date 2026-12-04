@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-04T03:30:54.079903+00:00",
+  "paivitetty": "2026-12-04T11:13:32.970942+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -55,7 +55,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -190,7 +190,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Farmi",
@@ -515,6 +515,11 @@
           ]
         }
       ],
+      "ongelmat": [
+        "yhdellä päivällä 21 riviä (yli 20)"
+      ],
+      "rikki_alkaen": "2026-12-04T11:13:32.970942+00:00",
+      "vanhentunut": true,
       "paivitetty": "2026-12-04T03:30:54.079903+00:00"
     },
     {
@@ -676,15 +681,38 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Kermainen lohikeitto",
+            "Kermainen kalakeitto",
             "Luuttomat ribsit bbq-kastikkeella",
-            "– Paahdetut lohkoperunat",
+            "– Paahdetut perunat",
             "– Paahdetut satokauden kasvikset",
-            "Fastellen porkkanaletut"
+            "Fastellen porkkanaletut",
+            "Halloumia",
+            "Salaattijuustoa",
+            "Marinoitua broileria"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Kermainen kalakeitto",
+                "Luuttomat ribsit bbq-kastikkeella",
+                "– Paahdetut perunat",
+                "– Paahdetut satokauden kasvikset",
+                "Fastellen porkkanaletut"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Salaattijuustoa",
+                "Marinoitua broileria"
+              ]
+            }
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -801,7 +829,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -969,29 +997,29 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Pannupihvejä, paistettua sipulia ja herkkusienikastiketta, juures-perunamuusia",
-            "Sitruunaruoholla maustettua turskaa ja persiljaa",
-            "Uunifetapastaa, rucolaa, paahdettua porkkanaa ja paprikaa",
-            "Pizzaperjantai: Pizza mexicana -pepperoni, ananas ja jalapeno",
+            "Pannupihvejä, paistettua sipulia L ja herkkusienikastiketta L,G, juures-perunamuusia",
+            "Uunikalaa yrttikermakastikkeessa",
+            "Uunifetapastaa, paahdettua kasviksia",
+            "Pizzaperjantai: Kinkku-ananas-aurajuustopizzaa",
             "Pizza melanzane -munakoiso ja paprika",
-            "Maalaissalaattia grillatulla kanalla tai vuohenjuustolla",
+            "Maalaissalaattia grillatulla kanalla M,G tai vuohenjuustolla",
             "Inkivääri-porkkanasosekeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Pannupihvejä, paistettua sipulia ja herkkusienikastiketta, juures-perunamuusia",
-                "Sitruunaruoholla maustettua turskaa ja persiljaa",
-                "Uunifetapastaa, rucolaa, paahdettua porkkanaa ja paprikaa"
+                "Pannupihvejä, paistettua sipulia L ja herkkusienikastiketta L,G, juures-perunamuusia",
+                "Uunikalaa yrttikermakastikkeessa",
+                "Uunifetapastaa, paahdettua kasviksia"
               ]
             },
             {
               "nimi": "Special Grilli",
               "ruoat": [
-                "Pizzaperjantai: Pizza mexicana -pepperoni, ananas ja jalapeno",
+                "Pizzaperjantai: Kinkku-ananas-aurajuustopizzaa",
                 "Pizza melanzane -munakoiso ja paprika",
-                "Maalaissalaattia grillatulla kanalla tai vuohenjuustolla"
+                "Maalaissalaattia grillatulla kanalla M,G tai vuohenjuustolla"
               ]
             },
             {
@@ -1003,7 +1031,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1120,7 +1148,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1132,29 +1160,29 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Kreikkalainen yrttikana, sitruunaperunat, dippi & lämmin kasvis",
-            "Kasvis samosa, sriracha creme fraiche, lohkoperunat",
-            "Delisalaatti (sinihomejuusto), kasvis-borssi & smetana",
-            "Jouluinen smoothie tai hedelmä"
+            "Makkarastroganoff, perunasose, punajuurta & suolakurkkua",
+            "Kevätkääryleet, sweet chilikastike, basmati",
+            "Delisalaatti & paahdettu paprika-tomaattikeitto",
+            "Puolukka-kookosrahka tai hedelmä"
           ],
           "osastot": [
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Kreikkalainen yrttikana, sitruunaperunat, dippi & lämmin kasvis",
-                "Kasvis samosa, sriracha creme fraiche, lohkoperunat"
+                "Makkarastroganoff, perunasose, punajuurta & suolakurkkua",
+                "Kevätkääryleet, sweet chilikastike, basmati"
               ]
             },
             {
               "nimi": "Delisalaatti & keitto",
               "ruoat": [
-                "Delisalaatti (sinihomejuusto), kasvis-borssi & smetana"
+                "Delisalaatti & paahdettu paprika-tomaattikeitto"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Jouluinen smoothie tai hedelmä"
+                "Puolukka-kookosrahka tai hedelmä"
               ]
             }
           ]
@@ -1162,31 +1190,31 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Pyttipannu & paistettu kananmuna",
-            "Koskenlaskijan kalakeitto",
-            "Loaded Sweet Potatoes",
-            "Delisalaatti (Tikka masala kana) & kasvis-kookoskeitto",
-            "Vadelmarahka tai hedelmä"
+            "Päivän kala, sitrus-fetaperunat, yrtti-valkosipulidippi, kasviksia",
+            "Kana-biryani & mangoraita",
+            "Pinaattipihvit, sitrus-fetaperunat, yrtti-valkosipulidippi, kasviksia & pähkinöitä",
+            "Delisalaatti (Välimeren kana), Ranskalainen sipulikeitto & paahdettu juustoleipä",
+            "Suklaa-appelsiinikiisseli tai hedelmä"
           ],
           "osastot": [
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Pyttipannu & paistettu kananmuna",
-                "Koskenlaskijan kalakeitto",
-                "Loaded Sweet Potatoes"
+                "Päivän kala, sitrus-fetaperunat, yrtti-valkosipulidippi, kasviksia",
+                "Kana-biryani & mangoraita",
+                "Pinaattipihvit, sitrus-fetaperunat, yrtti-valkosipulidippi, kasviksia & pähkinöitä"
               ]
             },
             {
               "nimi": "Delisalaatti & keitto",
               "ruoat": [
-                "Delisalaatti (Tikka masala kana) & kasvis-kookoskeitto"
+                "Delisalaatti (Välimeren kana), Ranskalainen sipulikeitto & paahdettu juustoleipä"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Vadelmarahka tai hedelmä"
+                "Suklaa-appelsiinikiisseli tai hedelmä"
               ]
             }
           ]
@@ -1194,31 +1222,31 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Kaalilaatikko & puolukkaa",
-            "Tonnikala-kapris-oliivi-tomaattikastike & spagetti, parmesan",
-            "Pestoinen mifu-kasvislasagnette",
-            "Delisalaatti (kirjolohipyörykkä) & parsakaalikeitto",
-            "Kookos-limekiisseli tai hedelmä"
+            "Thai curry kana, riisi & korianteri",
+            "Savulohikiusaus",
+            "Oumph-pinaattikorma & basmati, naanleipä",
+            "Delisalaatti (chorizopyörykät) & minestronekeitto",
+            "Trooppinen smoothie tai hedelmä"
           ],
           "osastot": [
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Kaalilaatikko & puolukkaa",
-                "Tonnikala-kapris-oliivi-tomaattikastike & spagetti, parmesan",
-                "Pestoinen mifu-kasvislasagnette"
+                "Thai curry kana, riisi & korianteri",
+                "Savulohikiusaus",
+                "Oumph-pinaattikorma & basmati, naanleipä"
               ]
             },
             {
               "nimi": "Delisalaatti & keitto",
               "ruoat": [
-                "Delisalaatti (kirjolohipyörykkä) & parsakaalikeitto"
+                "Delisalaatti (chorizopyörykät) & minestronekeitto"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Kookos-limekiisseli tai hedelmä"
+                "Trooppinen smoothie tai hedelmä"
               ]
             }
           ]
@@ -1226,31 +1254,31 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Teriyakilohi, seesaminuudelit & paistetut inkivääri kasvikset",
-            "Juustoinen kalkkunakiusaus",
-            "Punajuuri-sinihomejuustopiirakka",
-            "Delisalaatti (tapas pöytä) & valkosipulinen perunakeitto",
-            "Suklaa-banaani helmivanukas tai hedelmä"
+            "Stifado, Välimerellinen riisi oliiveilla & yrteillä, sitruunaiset kasvikset",
+            "Hernekeitto",
+            "Välimeren kasvis-mifu-tortelliinivuoka",
+            "Delisalaatti (savulohicaesar) & mustajuurikeitto",
+            "Pannukakku & hillo tai hedelmä"
           ],
           "osastot": [
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Teriyakilohi, seesaminuudelit & paistetut inkivääri kasvikset",
-                "Juustoinen kalkkunakiusaus",
-                "Punajuuri-sinihomejuustopiirakka"
+                "Stifado, Välimerellinen riisi oliiveilla & yrteillä, sitruunaiset kasvikset",
+                "Hernekeitto",
+                "Välimeren kasvis-mifu-tortelliinivuoka"
               ]
             },
             {
               "nimi": "Delisalaatti & keitto",
               "ruoat": [
-                "Delisalaatti (tapas pöytä) & valkosipulinen perunakeitto"
+                "Delisalaatti (savulohicaesar) & mustajuurikeitto"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Suklaa-banaani helmivanukas tai hedelmä"
+                "Pannukakku & hillo tai hedelmä"
               ]
             }
           ]
@@ -1258,35 +1286,35 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Kebab mezelisukkeilla",
-            "Kasvis meze (falafel,viininlehtikääryle,lämmin grillattu halloumi-munakoiso-kukkakaalisalatti,dippejä jne)",
-            "Delisalaatti , juustokeitto & paahdetut sipulit",
-            "Makea herkku tai hedelmä"
+            "Burger päivä, punakaalicoleslaw, sinihomejuusto, bbq-majoneesi, ranskalaiset",
+            "Mustapapu-burger, punakaalicoleslaw, sinihomejuusto, bbq-majoneesi, ranskalaiset",
+            "Delisalaatti (tonnikala) & Hawaijin kasviskeitto",
+            "Jouluinen kerrosherkku tai hedelmä"
           ],
           "osastot": [
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Kebab mezelisukkeilla",
-                "Kasvis meze (falafel,viininlehtikääryle,lämmin grillattu halloumi-munakoiso-kukkakaalisalatti,dippejä jne)"
+                "Burger päivä, punakaalicoleslaw, sinihomejuusto, bbq-majoneesi, ranskalaiset",
+                "Mustapapu-burger, punakaalicoleslaw, sinihomejuusto, bbq-majoneesi, ranskalaiset"
               ]
             },
             {
               "nimi": "Delisalaatti & keitto",
               "ruoat": [
-                "Delisalaatti , juustokeitto & paahdetut sipulit"
+                "Delisalaatti (tonnikala) & Hawaijin kasviskeitto"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Makea herkku tai hedelmä"
+                "Jouluinen kerrosherkku tai hedelmä"
               ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1338,7 +1366,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1469,23 +1497,24 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Pitkään haudutettua possun kaslerpaistia",
+            "Pitkään haudutettua possun kasslerpaistia",
             "Korealaiset kasvispannukakut eli Yachaejeon",
-            "kermaista kukkakaalikeittoa",
-            "Chefs lasagne"
+            "Kermaista kukkakaalikeittoa",
+            "Chefs lasagne",
+            "suklaavanukasta"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Pitkään haudutettua possun kaslerpaistia",
+                "Pitkään haudutettua possun kasslerpaistia",
                 "Korealaiset kasvispannukakut eli Yachaejeon"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "kermaista kukkakaalikeittoa"
+                "Kermaista kukkakaalikeittoa"
               ]
             },
             {
@@ -1493,11 +1522,17 @@
               "ruoat": [
                 "Chefs lasagne"
               ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "suklaavanukasta"
+              ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1622,7 +1657,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1701,13 +1736,13 @@
           "ruoat": [
             "Kievin kana",
             "– sweet chili mayo",
-            "Miilunpolttajanpasta Amerikan pekonilla ja parmesanilla",
+            "Miilunpolttajan spagettia Amerikan pekonilla ja parmesanilla",
             "Paahdettu palsternakkasosekeitto",
             "Kahvin kanssa suklaapiirakkaa"
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2054,15 +2089,19 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Lanttulaatikkoa",
-            "Imellettyä perunalaatikkoa",
-            "Porkkanalaatikkoa",
-            "Joulukinkkua",
-            "Luumu-piparirahkaa",
             "Rapeita kasvispuikkoja",
-            "Harissajogurttia",
+            "Keitettyjä perunoita",
+            "Lanttulaatikkoa",
+            "Porkkanalaatikkoa",
+            "Luumu-piparirahkaa (kuuluu joululounaaseen)",
             "Yrttistä porkkanasosekeittoa",
-            "Lämminsavukirjolohta",
+            "Salaattijuusto",
+            "Joulukinkkua 1pino/annos",
+            "Keitettyjä perunoita",
+            "Lanttulaatikkoa",
+            "Porkkanalaatikkoa",
+            "Luumu-piparirahkaa (kuuluu joululounaaseen)",
+            "Italialaista jauheliha-cappelipastaa",
             "Briossi BRG Spicy Pulled Pork",
             "Maalaisranskalaisia",
             "BBQ -majoneesia",
@@ -2071,20 +2110,13 @@
           ],
           "osastot": [
             {
-              "nimi": "So Hungry",
-              "ruoat": [
-                "Lanttulaatikkoa",
-                "Imellettyä perunalaatikkoa",
-                "Porkkanalaatikkoa",
-                "Joulukinkkua",
-                "Luumu-piparirahkaa"
-              ]
-            },
-            {
               "nimi": "So Green",
               "ruoat": [
                 "Rapeita kasvispuikkoja",
-                "Harissajogurttia"
+                "Keitettyjä perunoita",
+                "Lanttulaatikkoa",
+                "Porkkanalaatikkoa",
+                "Luumu-piparirahkaa (kuuluu joululounaaseen)"
               ]
             },
             {
@@ -2096,7 +2128,23 @@
             {
               "nimi": "Salaattilounaan proteiini",
               "ruoat": [
-                "Lämminsavukirjolohta"
+                "Salaattijuusto"
+              ]
+            },
+            {
+              "nimi": "So Hungry",
+              "ruoat": [
+                "Joulukinkkua 1pino/annos",
+                "Keitettyjä perunoita",
+                "Lanttulaatikkoa",
+                "Porkkanalaatikkoa",
+                "Luumu-piparirahkaa (kuuluu joululounaaseen)"
+              ]
+            },
+            {
+              "nimi": "So Good",
+              "ruoat": [
+                "Italialaista jauheliha-cappelipastaa"
               ]
             },
             {
@@ -2122,7 +2170,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2172,7 +2220,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2241,7 +2289,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-04T03:30:54.079903+00:00"
+      "paivitetty": "2026-12-04T11:13:32.970942+00:00"
     }
   ]
 }
