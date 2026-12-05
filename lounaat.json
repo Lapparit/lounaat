@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-05T08:18:47.010689+00:00",
+  "paivitetty": "2026-12-05T11:05:06.736268+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -57,7 +57,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -192,7 +192,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Farmi",
@@ -609,7 +609,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -726,7 +726,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -928,7 +928,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -940,20 +940,20 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Jauhelihakeitto",
-            "Uunimakkara"
+            "Makkarakeitto",
+            "Broilerin fileet"
           ],
           "osastot": [
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Jauhelihakeitto"
+                "Makkarakeitto"
               ]
             },
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Uunimakkara"
+                "Broilerin fileet"
               ]
             }
           ]
@@ -961,29 +961,8 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Nakkikeitto",
-            "Broilerin reisileikkeet"
-          ],
-          "osastot": [
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Nakkikeitto"
-              ]
-            },
-            {
-              "nimi": "Lounas",
-              "ruoat": [
-                "Broilerin reisileikkeet"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Keskiviikko",
-          "ruoat": [
             "Lihakeitto",
-            "Jauhelihakiusaus"
+            "Jauhelihakastike"
           ],
           "osastot": [
             {
@@ -995,7 +974,28 @@
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Jauhelihakiusaus"
+                "Jauhelihakastike"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Keskiviikko",
+          "ruoat": [
+            "Jauhelihakeitto",
+            "Läskisoosi"
+          ],
+          "osastot": [
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Jauhelihakeitto"
+              ]
+            },
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Läskisoosi"
               ]
             }
           ]
@@ -1004,7 +1004,7 @@
           "paiva": "Torstai",
           "ruoat": [
             "Hernekeitto",
-            "Porsaan posket"
+            "Kinkku-pekonipasta |"
           ],
           "osastot": [
             {
@@ -1016,7 +1016,7 @@
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Porsaan posket"
+                "Kinkku-pekonipasta |"
               ]
             }
           ]
@@ -1024,28 +1024,26 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Lohikeitto",
-            "Siivet + ristikkoperunat",
-            "Lihaperunasoselaatikko"
+            "Kanakeitto",
+            "Porsaan sisäfile"
           ],
           "osastot": [
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Lohikeitto"
+                "Kanakeitto"
               ]
             },
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Siivet + ristikkoperunat",
-                "Lihaperunasoselaatikko"
+                "Porsaan sisäfile"
               ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1211,7 +1209,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1263,7 +1261,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1437,7 +1435,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1553,7 +1551,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1647,7 +1645,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2070,7 +2068,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2120,7 +2118,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2189,7 +2187,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-05T08:18:47.010689+00:00"
+      "paivitetty": "2026-12-05T11:05:06.736268+00:00"
     }
   ]
 }
