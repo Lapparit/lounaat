@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-06T03:27:25.305438+00:00",
+  "paivitetty": "2026-12-06T08:02:33.886052+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -57,7 +57,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -69,26 +69,28 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Kievin kanaa & valkosipuli-jogurttikastike (suomalaista broileria)",
-            "Pulled pork -Louisiana style (suomalaista possua)",
-            "Perunamuusia",
+            "Jauhelihapyöryköitä cheddar-pekonikastikkeessa (suomalaista nautaa ja possua)",
+            "BBQ-broileria (suomalaista broileria)",
+            "Kermaperunaa",
             "Salaattibuffet",
-            "Halloum burger ja Yrttibroileri poke"
+            "Chicken & fries",
+            "Burger salaatti"
           ],
           "osastot": [
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
-                "Kievin kanaa & valkosipuli-jogurttikastike (suomalaista broileria)",
-                "Pulled pork -Louisiana style (suomalaista possua)",
-                "Perunamuusia",
+                "Jauhelihapyöryköitä cheddar-pekonikastikkeessa (suomalaista nautaa ja possua)",
+                "BBQ-broileria (suomalaista broileria)",
+                "Kermaperunaa",
                 "Salaattibuffet"
               ]
             },
             {
               "nimi": "Annosruoat (ei sis. buffettiin)",
               "ruoat": [
-                "Halloum burger ja Yrttibroileri poke"
+                "Chicken & fries",
+                "Burger salaatti"
               ]
             }
           ]
@@ -96,26 +98,28 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Karamellisoitua ylikypsää possua (suomalaista possua)",
-            "Crispy chicken & kurkkumajoneesi (suomalaista broileria)",
-            "Lohkoperunoita",
+            "Cheddar-broileria (suomalaista broileria)",
+            "Paneroitua possua & valkosipulimajoneesi (suomalaista possua)",
+            "Mausteista grilliperunaa",
             "Salaattibuffet",
-            "Paneroitu broileriburger ja Vuohenjuustosalaatti"
+            "Vuohenjuusto burger",
+            "Teriyaki poke"
           ],
           "osastot": [
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
-                "Karamellisoitua ylikypsää possua (suomalaista possua)",
-                "Crispy chicken & kurkkumajoneesi (suomalaista broileria)",
-                "Lohkoperunoita",
+                "Cheddar-broileria (suomalaista broileria)",
+                "Paneroitua possua & valkosipulimajoneesi (suomalaista possua)",
+                "Mausteista grilliperunaa",
                 "Salaattibuffet"
               ]
             },
             {
               "nimi": "Annosruoat (ei sis. buffettiin)",
               "ruoat": [
-                "Paneroitu broileriburger ja Vuohenjuustosalaatti"
+                "Vuohenjuusto burger",
+                "Teriyaki poke"
               ]
             }
           ]
@@ -123,28 +127,28 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Jauhelihamureketta pippurikastikkeessa (suomalaista nautaa ja possua)",
-            "Mantelikalaa",
-            "Perunamuusia",
+            "Possun sisäfilettä tuorejuustokastikkeessa (suomalaista possua)",
+            "Broilerin paistileikettä chimichurri-kastikkeella (suomalaista broileria)",
+            "Paahdettua perunaa & riisiä",
             "Salaattibuffet",
-            "Tofuburger",
-            "Juustoburger"
+            "Chili burger",
+            "Paneroitu broileri poke"
           ],
           "osastot": [
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
-                "Jauhelihamureketta pippurikastikkeessa (suomalaista nautaa ja possua)",
-                "Mantelikalaa",
-                "Perunamuusia",
+                "Possun sisäfilettä tuorejuustokastikkeessa (suomalaista possua)",
+                "Broilerin paistileikettä chimichurri-kastikkeella (suomalaista broileria)",
+                "Paahdettua perunaa & riisiä",
                 "Salaattibuffet"
               ]
             },
             {
               "nimi": "Annosruoat (ei sis. buffettiin)",
               "ruoat": [
-                "Tofuburger",
-                "Juustoburger"
+                "Chili burger",
+                "Paneroitu broileri poke"
               ]
             }
           ]
@@ -152,23 +156,44 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Jouluinen juhlalounas"
-          ]
-        },
-        {
-          "paiva": "Perjantai",
-          "ruoat": [
-            "Paneroitua kanaa & hunaja-sinappidippi (suomalaista broileria)",
-            "Juustoista uunimakkaraa (suomalaista possua)",
+            "Crispy chicken & curry-jogurttikastike (suomalaista broileria)",
+            "Kaalikääryleet & puolukkahillo (suomalaista nautaa ja possua)",
             "Perunamuusia",
             "Salaattibuffet",
-            "Smash burger"
+            "Juusto burger ja Broilerisalaatti"
           ],
           "osastot": [
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
-                "Paneroitua kanaa & hunaja-sinappidippi (suomalaista broileria)",
+                "Crispy chicken & curry-jogurttikastike (suomalaista broileria)",
+                "Kaalikääryleet & puolukkahillo (suomalaista nautaa ja possua)",
+                "Perunamuusia",
+                "Salaattibuffet"
+              ]
+            },
+            {
+              "nimi": "Annosruoat (ei sis. buffettiin)",
+              "ruoat": [
+                "Juusto burger ja Broilerisalaatti"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Perjantai",
+          "ruoat": [
+            "Smetanainen uunilohi",
+            "Juustoista uunimakkaraa (suomalaista possua)",
+            "Perunamuusia",
+            "Salaattibuffet",
+            "Halloum burger"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounasbuffet",
+              "ruoat": [
+                "Smetanainen uunilohi",
                 "Juustoista uunimakkaraa (suomalaista possua)",
                 "Perunamuusia",
                 "Salaattibuffet"
@@ -177,7 +202,7 @@
             {
               "nimi": "Annosruoat (ei sis. buffettiin)",
               "ruoat": [
-                "Smash burger"
+                "Halloum burger"
               ]
             }
           ]
@@ -185,14 +210,15 @@
         {
           "paiva": "Lauantai",
           "ruoat": [
-            "Jauhelihapyöryköitä ruskeassa kermakastikkeessa (suomalaista nautaa ja possua)",
-            "Wingsejä + aurajuustomajoneesia (suomalaista broileria)",
+            "Smoky BBQ -jauhelihapihvejä (suomalaista nautaa ja possua)",
+            "Paneroitu kalaleike & remouladekastike",
             "Kermaperunaa",
-            "Salaattibuffet"
+            "Salaattibuffet",
+            "VKO 50"
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Farmi",
@@ -714,7 +740,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -831,7 +857,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1033,7 +1059,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1148,7 +1174,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1314,7 +1340,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1364,7 +1390,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1530,7 +1556,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1646,7 +1672,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1731,7 +1757,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2154,7 +2180,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2204,7 +2230,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2273,7 +2299,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-06T03:27:25.305438+00:00"
+      "paivitetty": "2026-12-06T08:02:33.886052+00:00"
     }
   ]
 }
