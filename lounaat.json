@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-07T11:59:25.432541+00:00",
+  "paivitetty": "2026-12-08T07:50:57.824908+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -57,7 +57,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -218,7 +218,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Farmi",
@@ -536,7 +536,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -590,7 +590,35 @@
             "– Puolukkahilloa",
             "Rapeaa kalaa feta-pinaattitäytteellä",
             "– Lime-jogurttikastiketta",
-            "Stickytofua"
+            "*Kysy keittiöstä gluteenitonta vaihtoehtoa!",
+            "Stickytofua",
+            "Halloumia",
+            "Salaattijuustoa",
+            "Keitettyä kananmunaa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Pinaattikeittoa",
+                "– Keitettyä kananmunaa",
+                "Mustaa makkaraa",
+                "– Maalaisperunamuusia",
+                "– Puolukkahilloa",
+                "Rapeaa kalaa feta-pinaattitäytteellä",
+                "– Lime-jogurttikastiketta",
+                "*Kysy keittiöstä gluteenitonta vaihtoehtoa!",
+                "Stickytofua"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Halloumia",
+                "Salaattijuustoa",
+                "Keitettyä kananmunaa"
+              ]
+            }
           ]
         },
         {
@@ -647,7 +675,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -762,7 +790,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -962,7 +990,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -1077,7 +1105,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1243,7 +1271,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1293,7 +1321,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1346,7 +1374,7 @@
             "Mausteinen kasvis rogan josh curry",
             "Kookos-linssikeittoa",
             "Mehevää broilerin rintafilettä, risottoa & salsa verdeä",
-            "Biscoff-marenkirahkaa"
+            "Talon räiskäleitä ja kermavaahtoa"
           ],
           "osastot": [
             {
@@ -1371,7 +1399,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Biscoff-marenkirahkaa"
+                "Talon räiskäleitä ja kermavaahtoa"
               ]
             }
           ]
@@ -1474,7 +1502,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1590,7 +1618,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1685,7 +1713,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1779,42 +1807,42 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Vehnätortillat",
-            "Mausteista paputäytettä",
-            "Bataattisosekeittoa",
-            "Katkarapuja",
-            "Perinteistä jauhelihakastiketta",
+            "Vehnätortillat mausteisella paputäytteellä",
+            "Mustajuurisosekeitto",
+            "Salaattijuustoa",
+            "Perinteistä jauhelihakastiketta (gluteeniton vaihtoehto saatavilla)",
             "Keitettyjä perunoita",
             "BBQ maustettua broileripastaa ja soijapapuja",
+            "Mangomousse",
             "Mureaa possua omenakuorrutettuna",
             "Paahdettua juustoperunaa chilimajoneesilla ja korianterilla",
             "Satokauden kasviksia",
+            "Kreikkalainen salaatti",
             "Ciabatta tonnikalatäytteellä"
           ],
           "osastot": [
             {
               "nimi": "So Vegan",
               "ruoat": [
-                "Vehnätortillat",
-                "Mausteista paputäytettä"
+                "Vehnätortillat mausteisella paputäytteellä"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Bataattisosekeittoa"
+                "Mustajuurisosekeitto"
               ]
             },
             {
               "nimi": "Salaattilounaan proteiini",
               "ruoat": [
-                "Katkarapuja"
+                "Salaattijuustoa"
               ]
             },
             {
               "nimi": "So Good",
               "ruoat": [
-                "Perinteistä jauhelihakastiketta",
+                "Perinteistä jauhelihakastiketta (gluteeniton vaihtoehto saatavilla)",
                 "Keitettyjä perunoita"
               ]
             },
@@ -1825,11 +1853,23 @@
               ]
             },
             {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "Mangomousse"
+              ]
+            },
+            {
               "nimi": "Pop Up Grill",
               "ruoat": [
                 "Mureaa possua omenakuorrutettuna",
                 "Paahdettua juustoperunaa chilimajoneesilla ja korianterilla",
                 "Satokauden kasviksia"
+              ]
+            },
+            {
+              "nimi": "Pop Up Grill salaatti",
+              "ruoat": [
+                "Kreikkalainen salaatti"
               ]
             },
             {
@@ -2099,7 +2139,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2129,7 +2169,7 @@
           "ruoat": [
             "Pizzaa",
             "Pariloitua maksaa",
-            "Kebablihaa"
+            "Kebablihaa/broilerileike"
           ]
         },
         {
@@ -2147,7 +2187,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2216,7 +2256,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-07T11:59:25.432541+00:00"
+      "paivitetty": "2026-12-08T07:50:57.824908+00:00"
     }
   ]
 }
