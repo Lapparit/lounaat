@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-08T13:37:30.308094+00:00",
+  "paivitetty": "2026-12-09T07:03:40.272552+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -57,7 +57,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -218,7 +218,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Farmi",
@@ -536,7 +536,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -675,7 +675,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -790,7 +790,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1110,7 +1110,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1276,7 +1276,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1326,7 +1326,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1507,7 +1507,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1623,7 +1623,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1718,7 +1718,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1888,81 +1888,27 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Juurespyöryköitä",
-            "Tzatsiki-jogurttia",
-            "Paahdettua perunaa",
-            "Peruna-purjososekeittoa ja persiljaa",
-            "Katkarapuja",
-            "Chilimaustettua possupataa",
-            "Paahdettua perunaa",
-            "Rapeaa yrttikalaa",
-            "Tzatsiki-jogurttia",
-            "Perunamuusia",
-            "Suklaamoussea ja paahdettua valkosuklaata",
             "Paahdettua kirjolohta",
             "Sitruunamajoneesia",
-            "Dijon-perunamuusia",
             "Satokauden kasviksia",
-            "Rosmariinilla maustettua broileria",
-            "Caesarsalaattia",
+            "Dijon-perunamuusia",
+            "Caesarsalaattia rosmariinibroilerilla",
             "Vuohenjuustopannupizzaa ja punajuurihummusta"
           ],
           "osastot": [
-            {
-              "nimi": "So Green",
-              "ruoat": [
-                "Juurespyöryköitä",
-                "Tzatsiki-jogurttia",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Peruna-purjososekeittoa ja persiljaa"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Katkarapuja"
-              ]
-            },
-            {
-              "nimi": "So Good",
-              "ruoat": [
-                "Chilimaustettua possupataa",
-                "Paahdettua perunaa"
-              ]
-            },
-            {
-              "nimi": "So Tasty",
-              "ruoat": [
-                "Rapeaa yrttikalaa",
-                "Tzatsiki-jogurttia",
-                "Perunamuusia"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Suklaamoussea ja paahdettua valkosuklaata"
-              ]
-            },
             {
               "nimi": "Pop Up Grill",
               "ruoat": [
                 "Paahdettua kirjolohta",
                 "Sitruunamajoneesia",
-                "Dijon-perunamuusia",
-                "Satokauden kasviksia"
+                "Satokauden kasviksia",
+                "Dijon-perunamuusia"
               ]
             },
             {
               "nimi": "Pop Up Grill salaatti",
               "ruoat": [
-                "Rosmariinilla maustettua broileria",
-                "Caesarsalaattia"
+                "Caesarsalaattia rosmariinibroilerilla"
               ]
             },
             {
@@ -2144,7 +2090,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2192,7 +2138,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2261,7 +2207,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-08T13:37:30.308094+00:00"
+      "paivitetty": "2026-12-09T07:03:40.272552+00:00"
     }
   ]
 }
