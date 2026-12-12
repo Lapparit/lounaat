@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-12T15:01:20.426091+00:00",
+  "paivitetty": "2026-12-12T17:14:54.466047+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -57,7 +57,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -218,7 +218,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Farmi",
@@ -546,7 +546,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -654,7 +654,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -769,7 +769,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1089,7 +1089,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1253,7 +1253,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1304,7 +1304,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1316,36 +1316,29 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Cornflakes-parmesaani paneroituja broilerin sisäfileitä",
-            "Tuhti uunijuures- bratwurst pannu",
-            "Aromikas minestrone keitto",
-            "Puna-ahventa, fenkoli perunaa sekä sitruuna- tillikastiketta",
-            "uunijuurespannu"
+            "Pangasius filettä",
+            "Chimichurri paahdettua broileria",
+            "Kasvissosekeitto",
+            "Kermainen pasta carbonara pekonilla"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Cornflakes-parmesaani paneroituja broilerin sisäfileitä",
-                "Tuhti uunijuures- bratwurst pannu"
+                "Pangasius filettä",
+                "Chimichurri paahdettua broileria"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Aromikas minestrone keitto"
+                "Kasvissosekeitto"
               ]
             },
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Puna-ahventa, fenkoli perunaa sekä sitruuna- tillikastiketta"
-              ]
-            },
-            {
-              "nimi": "Vegaaninen keittiöstä",
-              "ruoat": [
-                "uunijuurespannu"
+                "Kermainen pasta carbonara pekonilla"
               ]
             }
           ]
@@ -1353,66 +1346,45 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Mallas glaseerattua possunniskaa",
-            "Mausteinen kasvis rogan josh curry",
-            "Kookos-linssikeittoa",
-            "Mehevää broilerin rintafilettä, risottoa & salsa verdeä",
-            "Talon räiskäleitä ja kermavaahtoa"
-          ],
-          "osastot": [
-            {
-              "nimi": "Buffet",
-              "ruoat": [
-                "Mallas glaseerattua possunniskaa",
-                "Mausteinen kasvis rogan josh curry"
-              ]
-            },
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Kookos-linssikeittoa"
-              ]
-            },
-            {
-              "nimi": "Chef-annos",
-              "ruoat": [
-                "Mehevää broilerin rintafilettä, risottoa & salsa verdeä"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "Talon räiskäleitä ja kermavaahtoa"
-              ]
-            }
+            "JOULULOUNAS (ei cardu alennusta eikä ilmais lounaita!)",
+            "Leipäjuustosalaattia",
+            "Perunasalaattia",
+            "Savulohimoussea ja ruisnappeja",
+            "Paahdettuja punajuuria ja porkkanoita",
+            "Linkosuon peruna-ja lanttulaatikkoa",
+            "Bataattigratiini karamellisoidulla sipulilla",
+            "Joulukinkkua, herneitä, luumuja",
+            "Lihapyöryköitä ja perunoita",
+            "Kahvin kanssa taatelikakkua ja piparkakkuja",
+            "TERVETULOA!"
           ]
         },
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Maapähkinäistä Satay broileria",
-            "Lohimurekepihvit M, G, tilli- kermaviilikastike",
-            "Basilika-tomaattikeitto",
-            "Sticky bbq ribs ja lämmin perunasalaatti"
+            "Korealaista gochujang possua",
+            "Kasvis-härkäpapu kaalipaistos",
+            "Punajuurikeitto",
+            "Pariloitua lohta, paahdettua perunaa tillillä, kermaviikastiketta"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Maapähkinäistä Satay broileria",
-                "Lohimurekepihvit M, G, tilli- kermaviilikastike"
+                "Korealaista gochujang possua",
+                "Kasvis-härkäpapu kaalipaistos"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Basilika-tomaattikeitto"
+                "Punajuurikeitto"
               ]
             },
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Sticky bbq ribs ja lämmin perunasalaatti"
+                "Pariloitua lohta, paahdettua perunaa tillillä, kermaviikastiketta"
               ]
             }
           ]
@@ -1420,36 +1392,29 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Maukkaita Hertan pannulla paistettuja jauhelihapihvejä",
-            "Yrtti-smetana gratinoitua alaskan seitiä",
-            "Umaminen nuudelikeitto",
-            "Teriyaki-seesami chicken bowl",
-            "Meksikon kasvispihvit & vegemajoneesi"
+            "Paholaisen broileria",
+            "Peruna-kukkakaali Tikka masala",
+            "Kalakeitto",
+            "Häränrintaa rosmariinikastikkeella & kermaperunoilla"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Maukkaita Hertan pannulla paistettuja jauhelihapihvejä",
-                "Yrtti-smetana gratinoitua alaskan seitiä"
+                "Paholaisen broileria",
+                "Peruna-kukkakaali Tikka masala"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Umaminen nuudelikeitto"
+                "Kalakeitto"
               ]
             },
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Teriyaki-seesami chicken bowl"
-              ]
-            },
-            {
-              "nimi": "Vegaaninen keittiöstä",
-              "ruoat": [
-                "Meksikon kasvispihvit & vegemajoneesi"
+                "Häränrintaa rosmariinikastikkeella & kermaperunoilla"
               ]
             }
           ]
@@ -1457,51 +1422,35 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Mausteinen kanakebab ranskalaisilla",
-            "– kermaviilikastike",
-            "Kermaista lohipastaa",
-            "(VEG burgeri keittiöstä)",
-            "Myskikurpitsa-sellerikeitto",
-            "Hot honey halloumi burgeri bataatti ranskalaisilla & mango-majoneesilla",
-            "kaura-omenapaistosta ja vaniljavaahtoa"
+            "Paneroitua hietakampelaa",
+            "Juustoinen jauheliha-kesäkurpitsa melanzane",
+            "Porkkana-myskikurpitsakeitto",
+            "BBQ kanaburgeri ranskalaisilla perunoilla"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Mausteinen kanakebab ranskalaisilla",
-                "– kermaviilikastike",
-                "Kermaista lohipastaa",
-                "(VEG burgeri keittiöstä)"
+                "Paneroitua hietakampelaa",
+                "Juustoinen jauheliha-kesäkurpitsa melanzane"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Myskikurpitsa-sellerikeitto"
+                "Porkkana-myskikurpitsakeitto"
               ]
             },
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Hot honey halloumi burgeri bataatti ranskalaisilla & mango-majoneesilla"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "kaura-omenapaistosta ja vaniljavaahtoa"
+                "BBQ kanaburgeri ranskalaisilla perunoilla"
               ]
             }
           ]
         }
       ],
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-12T11:57:21.824231+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-12-11T18:35:50.025698+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1626,7 +1575,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1709,7 +1658,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2125,7 +2074,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2173,7 +2122,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2242,7 +2191,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-12T15:01:20.426091+00:00"
+      "paivitetty": "2026-12-12T17:14:54.466047+00:00"
     }
   ]
 }
