@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-13T09:45:09.905388+00:00",
+  "paivitetty": "2026-12-13T13:46:36.090020+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Farmi",
@@ -545,7 +545,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -743,7 +743,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -858,7 +858,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1075,20 +1075,20 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Makkarakeitto",
-            "Broilerin fileet"
+            "Siskonmakkarakeitto",
+            "Kaalikääryleet"
           ],
           "osastot": [
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Makkarakeitto"
+                "Siskonmakkarakeitto"
               ]
             },
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Broilerin fileet"
+                "Kaalikääryleet"
               ]
             }
           ]
@@ -1096,8 +1096,29 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
+            "Nakkikeitto",
+            "Lyonin kanaa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Keitto",
+              "ruoat": [
+                "Nakkikeitto"
+              ]
+            },
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Lyonin kanaa"
+              ]
+            }
+          ]
+        },
+        {
+          "paiva": "Keskiviikko",
+          "ruoat": [
             "Lihakeitto",
-            "Jauhelihakastike"
+            "Lihapullat"
           ],
           "osastot": [
             {
@@ -1109,28 +1130,7 @@
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Jauhelihakastike"
-              ]
-            }
-          ]
-        },
-        {
-          "paiva": "Keskiviikko",
-          "ruoat": [
-            "Jauhelihakeitto",
-            "Läskisoosi"
-          ],
-          "osastot": [
-            {
-              "nimi": "Keitto",
-              "ruoat": [
-                "Jauhelihakeitto"
-              ]
-            },
-            {
-              "nimi": "Lounas",
-              "ruoat": [
-                "Läskisoosi"
+                "Lihapullat"
               ]
             }
           ]
@@ -1139,7 +1139,7 @@
           "paiva": "Torstai",
           "ruoat": [
             "Hernekeitto",
-            "Kinkku-pekonipasta |"
+            "Jauhelihapasta"
           ],
           "osastot": [
             {
@@ -1151,7 +1151,7 @@
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Kinkku-pekonipasta |"
+                "Jauhelihapasta"
               ]
             }
           ]
@@ -1159,26 +1159,26 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Kanakeitto",
-            "Porsaan sisäfile"
+            "Savuporokeitto |,G",
+            "Porsaanleike"
           ],
           "osastot": [
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Kanakeitto"
+                "Savuporokeitto |,G"
               ]
             },
             {
               "nimi": "Lounas",
               "ruoat": [
-                "Porsaan sisäfile"
+                "Porsaanleike"
               ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1342,7 +1342,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1393,7 +1393,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1585,7 +1585,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1710,7 +1710,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1805,7 +1805,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -2221,7 +2221,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2269,7 +2269,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2281,27 +2281,27 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Broileria cheddar-jalapenokastikkeella, basmatiriisi",
-            "Uuniperuna savulohitäytteellä",
+            "Kievinkanaa ja mango-chilimajoneesia, ranskalaiset",
+            "Kinkkukiusaus",
             "Speakeasyn original wingsejä eri kastikevahvuuksilla",
-            "Marjarahka"
+            "Puolukkarahka"
           ]
         },
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Uunimakkara, kermaperunat",
-            "Paneroitu kampela ja kermaviilikastike",
+            "Porsaanfilee pippurikastikkeella, lohkoperunat",
+            "Mustamakkara ja puolukkahillo",
             "Speakeasyn original wingsejä eri kastikevahvuuksilla",
-            "Suklaadonitsi",
-            "KESKIVIIKK0 9.12."
+            "Porkkanakakku",
+            "KESKIVIIKK0 16.12."
           ]
         },
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Uunilohta remouladella, pariisinperunat",
-            "Porsaanleike choronkastikkeella , ranskalaiset",
+            "Uunilohta hollandaisella, yrttiperunat",
+            "Porsaanleike maustevoilla , ranskalaiset",
             "Speakeasyn original wingsejä eri kastikevahvuuksilla",
             "Pannukakku ja mansikkahillo"
           ],
@@ -2309,8 +2309,8 @@
             {
               "nimi": "Speakeasyn lohibuffet",
               "ruoat": [
-                "Uunilohta remouladella, pariisinperunat",
-                "Porsaanleike choronkastikkeella , ranskalaiset",
+                "Uunilohta hollandaisella, yrttiperunat",
+                "Porsaanleike maustevoilla , ranskalaiset",
                 "Speakeasyn original wingsejä eri kastikevahvuuksilla",
                 "Pannukakku ja mansikkahillo"
               ]
@@ -2320,25 +2320,25 @@
         {
           "paiva": "Perjantai",
           "ruoat": [
-            "Talon naudanlihapihvejä ja paneroitua kanaa",
+            "Talon ribsejä, bratwurstia, grilattua broileria ja maissia.",
             "Maalaisranskalaisia ja paneroituja sipulirenkaita",
             "Speakeasyn original wingsejä eri kastikevahvuuksilla",
-            "Mansikkapirtelö"
+            "Hedelmäsalaatti"
           ],
           "osastot": [
             {
-              "nimi": "Speakeasyn burgerbuffet",
+              "nimi": "Speakeasyngrillibuffet",
               "ruoat": [
-                "Talon naudanlihapihvejä ja paneroitua kanaa",
+                "Talon ribsejä, bratwurstia, grilattua broileria ja maissia.",
                 "Maalaisranskalaisia ja paneroituja sipulirenkaita",
                 "Speakeasyn original wingsejä eri kastikevahvuuksilla",
-                "Mansikkapirtelö"
+                "Hedelmäsalaatti"
               ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-13T09:45:09.905388+00:00"
+      "paivitetty": "2026-12-13T13:46:36.090020+00:00"
     }
   ]
 }
