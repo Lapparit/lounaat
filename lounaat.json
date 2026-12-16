@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-16T09:56:47.560064+00:00",
+  "paivitetty": "2026-12-16T11:54:12.035717+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Farmi",
@@ -489,7 +489,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -649,7 +649,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -765,7 +765,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1085,7 +1085,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1249,7 +1249,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1300,7 +1300,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1360,8 +1360,7 @@
           "ruoat": [
             "Korealaista gochujang possua",
             "Mehevää kasvis-härkäpapu kaalipaistos",
-            "Pehmeä punajuurikeitto",
-            "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviilikastikkeella"
+            "Pehmeä punajuurikeitto"
           ],
           "osastot": [
             {
@@ -1375,12 +1374,6 @@
               "nimi": "Keitto",
               "ruoat": [
                 "Pehmeä punajuurikeitto"
-              ]
-            },
-            {
-              "nimi": "Chef-annos",
-              "ruoat": [
-                "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviilikastikkeella"
               ]
             }
           ]
@@ -1446,7 +1439,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1571,7 +1564,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1654,7 +1647,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1965,7 +1958,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2017,7 +2010,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2086,7 +2079,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
+      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
     }
   ]
 }
