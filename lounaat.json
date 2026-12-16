@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-16T11:54:12.035717+00:00",
+  "paivitetty": "2026-12-16T13:41:51.310339+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Farmi",
@@ -350,6 +350,9 @@
             "Pippurihärkää",
             "Härkis-tacopastaa",
             "Tomaatti-vuohenjuustokeittoa",
+            "Porkkanalaatikkoa",
+            "Lihapyöryköitä",
+            "Crispy chicken – rapeaa kanaa",
             "Paistettua riisiä",
             "Uunijuureksia",
             "Tzazikia",
@@ -366,7 +369,10 @@
                 "Rapeita kanansiipiä",
                 "Pippurihärkää",
                 "Härkis-tacopastaa",
-                "Tomaatti-vuohenjuustokeittoa"
+                "Tomaatti-vuohenjuustokeittoa",
+                "Porkkanalaatikkoa",
+                "Lihapyöryköitä",
+                "Crispy chicken – rapeaa kanaa"
               ]
             },
             {
@@ -489,7 +495,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -649,7 +655,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -765,7 +771,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1085,7 +1091,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1249,7 +1255,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1300,7 +1306,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1439,7 +1445,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1564,7 +1570,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1647,7 +1653,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1958,7 +1964,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2010,7 +2016,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2079,7 +2085,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-16T11:54:12.035717+00:00"
+      "paivitetty": "2026-12-16T13:41:51.310339+00:00"
     }
   ]
 }
