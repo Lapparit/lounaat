@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-15T22:02:00.730385+00:00",
+  "paivitetty": "2026-12-16T09:56:47.560064+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Farmi",
@@ -449,6 +449,7 @@
             "Kasvispyöryköitä",
             "Paahdettuja grilliperunoita",
             "Paahdettuja kaskijuureksia",
+            "Ruohosipuli-kermaviilikastiketta",
             "Perinteistä marjapiirakkaa",
             "Kahvi",
             "Smash-burger",
@@ -467,7 +468,8 @@
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
                 "Paahdettuja grilliperunoita",
-                "Paahdettuja kaskijuureksia"
+                "Paahdettuja kaskijuureksia",
+                "Ruohosipuli-kermaviilikastiketta"
               ]
             },
             {
@@ -487,7 +489,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -579,19 +581,18 @@
             "– Pikkelöityä punakaalia ja viikunasiirappia",
             "– Italiansalaattia",
             "– Rosollia & punajuurikermaa",
-            "– Sienisalaattia",
+            "– Sienisalaattia L,G,omena",
             "– Herneitä",
             "– Sinappi- ja sipulisilliä",
             "– Lohi-perunasalaattia",
             "– Yön yli haudutettua kinkkua",
-            "– Kasvisruokailijoille keittiöstä: Seitanpaistia",
+            "– Kasvisruokailijoille keittiöstä: Seitanpaistia M,V sis gluteenia",
             "Punajuuri-sinihomejuustovuokaa",
             "– Kanelibataattia",
             "– Talon joulusinappia L,G,kananmuna",
-            "– Linkosuon perunalaatikkoa",
-            "– Linkosuon lanttulaatikkoa",
+            "– Linkosuon perunalaatikkoa L – saatavana gluteenittomana",
+            "– Linkosuon lanttulaatikkoa L – saatavana gluteenittomana",
             "– Linkosuon porkkanalaatikkoa",
-            "Gluteenittomat vaihtoehdot huomioitu tarjonnassa, tervetuloa!",
             "Piparkakkua L ja luumurahkaa"
           ],
           "osastot": [
@@ -604,19 +605,18 @@
                 "– Pikkelöityä punakaalia ja viikunasiirappia",
                 "– Italiansalaattia",
                 "– Rosollia & punajuurikermaa",
-                "– Sienisalaattia",
+                "– Sienisalaattia L,G,omena",
                 "– Herneitä",
                 "– Sinappi- ja sipulisilliä",
                 "– Lohi-perunasalaattia",
                 "– Yön yli haudutettua kinkkua",
-                "– Kasvisruokailijoille keittiöstä: Seitanpaistia",
+                "– Kasvisruokailijoille keittiöstä: Seitanpaistia M,V sis gluteenia",
                 "Punajuuri-sinihomejuustovuokaa",
                 "– Kanelibataattia",
                 "– Talon joulusinappia L,G,kananmuna",
-                "– Linkosuon perunalaatikkoa",
-                "– Linkosuon lanttulaatikkoa",
-                "– Linkosuon porkkanalaatikkoa",
-                "Gluteenittomat vaihtoehdot huomioitu tarjonnassa, tervetuloa!"
+                "– Linkosuon perunalaatikkoa L – saatavana gluteenittomana",
+                "– Linkosuon lanttulaatikkoa L – saatavana gluteenittomana",
+                "– Linkosuon porkkanalaatikkoa"
               ]
             },
             {
@@ -649,7 +649,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -765,7 +765,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1085,7 +1085,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1249,7 +1249,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1300,7 +1300,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1361,7 +1361,7 @@
             "Korealaista gochujang possua",
             "Mehevää kasvis-härkäpapu kaalipaistos",
             "Pehmeä punajuurikeitto",
-            "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviikastikeella"
+            "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviilikastikkeella"
           ],
           "osastot": [
             {
@@ -1380,7 +1380,7 @@
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviikastikeella"
+                "Pariloitua lohta, paahdetuilla perunoilla sekä tillillä, kermaviilikastikkeella"
               ]
             }
           ]
@@ -1446,7 +1446,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1571,7 +1571,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1629,8 +1629,8 @@
             "– sitruunadippiä",
             "Thai-kookosbroileria",
             "– basmatiriisiä",
-            "Kasviskaalikeittoa",
-            "Kahvin kanssa Orvokin marjapiirakkaa"
+            "Kaurakermainen linssi-tomaattikeitto",
+            "Kahvin kanssa Orvokin kookos-marjapiirakkaa"
           ]
         },
         {
@@ -1654,7 +1654,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1781,21 +1781,22 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Kasvisbolognese-pastavuokaa",
+            "Kasvisbolognese-pastavuokaa (gluteeniton vaihtoehto porkkana-kvinoapyörykät)",
             "Puutarhurin juuressosekeittoa",
-            "Possua sinihomejuustokastikkeessa",
+            "Salaattijuustoa",
+            "Broileria ja possua sinihomejuustokastikkeessa",
             "Paahdettua perunaa",
             "Kalastajan kalapyöryköitä",
+            "Basilikamajoneesia",
             "Paahdettua perunaa",
-            "Yrttimajoneesia",
-            "Mangolassia",
+            "Luumurahkaa",
             "Ciabatta kimchiä & lime-inkivääripaahdettua tofua"
           ],
           "osastot": [
             {
               "nimi": "So Vegan",
               "ruoat": [
-                "Kasvisbolognese-pastavuokaa"
+                "Kasvisbolognese-pastavuokaa (gluteeniton vaihtoehto porkkana-kvinoapyörykät)"
               ]
             },
             {
@@ -1805,9 +1806,15 @@
               ]
             },
             {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Salaattijuustoa"
+              ]
+            },
+            {
               "nimi": "So Good",
               "ruoat": [
-                "Possua sinihomejuustokastikkeessa",
+                "Broileria ja possua sinihomejuustokastikkeessa",
                 "Paahdettua perunaa"
               ]
             },
@@ -1815,14 +1822,14 @@
               "nimi": "So Hungry",
               "ruoat": [
                 "Kalastajan kalapyöryköitä",
-                "Paahdettua perunaa",
-                "Yrttimajoneesia"
+                "Basilikamajoneesia",
+                "Paahdettua perunaa"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Mangolassia"
+                "Luumurahkaa"
               ]
             },
             {
@@ -1958,7 +1965,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2010,7 +2017,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2079,7 +2086,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-15T22:02:00.730385+00:00"
+      "paivitetty": "2026-12-16T09:56:47.560064+00:00"
     }
   ]
 }
