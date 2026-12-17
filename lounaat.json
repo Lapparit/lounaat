@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-17T06:27:31.212562+00:00",
+  "paivitetty": "2026-12-17T08:46:54.450293+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Farmi",
@@ -495,7 +495,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -637,11 +637,42 @@
           "paiva": "Torstai",
           "ruoat": [
             "Perinteistä hernekeittoa",
-            "Cornflakes paneroitua kanaa",
+            "Cornflakes paneroitua kanaa L – saatavana gluteeniton vaihtoehto",
             "– Curry-omenamajoneesi",
             "Kermainen maksa-pekonipata",
             "– Paahdetut uunijuurekset",
-            "Kasvis-nuudeliwok linsseillä"
+            "Kasvis-nuudeliwok linsseillä",
+            "pannukakkua, kermavaahtoa ja hilloa",
+            "Savulohta",
+            "Keitettyä kananmunaa",
+            "Leipäjuustoa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Perinteistä hernekeittoa",
+                "Cornflakes paneroitua kanaa L – saatavana gluteeniton vaihtoehto",
+                "– Curry-omenamajoneesi",
+                "Kermainen maksa-pekonipata",
+                "– Paahdetut uunijuurekset",
+                "Kasvis-nuudeliwok linsseillä"
+              ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "pannukakkua, kermavaahtoa ja hilloa"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Savulohta",
+                "Keitettyä kananmunaa",
+                "Leipäjuustoa"
+              ]
+            }
           ]
         },
         {
@@ -655,7 +686,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -738,7 +769,7 @@
           "ruoat": [
             "Kievinkanaa, riisiä ja currymajoneesia",
             "Kasvislasagnea ja kauden kasviksia",
-            "Bbq-kana-ananaspizza ja tomaatti-mozzarellapizza"
+            "Bbq-kana-ananaspizza L ja tomaatti-mozzarellapizza"
           ],
           "osastot": [
             {
@@ -751,7 +782,7 @@
             {
               "nimi": "Grilli",
               "ruoat": [
-                "Bbq-kana-ananaspizza ja tomaatti-mozzarellapizza"
+                "Bbq-kana-ananaspizza L ja tomaatti-mozzarellapizza"
               ]
             }
           ]
@@ -771,7 +802,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1091,7 +1122,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1255,7 +1286,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1306,7 +1337,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1445,7 +1476,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1570,7 +1601,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1653,7 +1684,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1842,21 +1873,21 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Kotijuustoa pinaattikastikkeessa - Palak Paneer",
+            "Fetajuustoa pinaattikastikkeessa",
             "Tummaa riisiä",
             "Maissikeittoa",
-            "Pestomarinoitua mozzarellaa",
+            "Jerk broileria",
             "Jauheliha-pastavuokaa",
             "Tandoorikanaa jogurttikastikkeessa",
             "Tummaa riisiä",
-            "Suklaamoussea, kinuskia ja pähkinää",
+            "Piparimunkki",
             "Chorizo focaccia"
           ],
           "osastot": [
             {
               "nimi": "So Green",
               "ruoat": [
-                "Kotijuustoa pinaattikastikkeessa - Palak Paneer",
+                "Fetajuustoa pinaattikastikkeessa",
                 "Tummaa riisiä"
               ]
             },
@@ -1869,7 +1900,7 @@
             {
               "nimi": "Salaattilounaan proteiini",
               "ruoat": [
-                "Pestomarinoitua mozzarellaa"
+                "Jerk broileria"
               ]
             },
             {
@@ -1888,7 +1919,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Suklaamoussea, kinuskia ja pähkinää"
+                "Piparimunkki"
               ]
             },
             {
@@ -1906,12 +1937,11 @@
             "Hillottua puolukkaa",
             "Perunamuusia",
             "Linssikeittoa Thai Style",
-            "Pestomarinoitua mozzarellaa",
             "Kebabia kiinalaisessa soijakastikkeessa",
             "Tummaa riisiä",
             "Pepperonipannupizzaa ja grillatua paprikaa",
             "Valkosipulia",
-            "Banaanirahkaa",
+            "Suklaamoussea, kinuskia ja pähkinää",
             "Chorizo focaccia"
           ],
           "osastot": [
@@ -1927,12 +1957,6 @@
               "nimi": "Keitto",
               "ruoat": [
                 "Linssikeittoa Thai Style"
-              ]
-            },
-            {
-              "nimi": "Salaattilounaan proteiini",
-              "ruoat": [
-                "Pestomarinoitua mozzarellaa"
               ]
             },
             {
@@ -1952,7 +1976,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Banaanirahkaa"
+                "Suklaamoussea, kinuskia ja pähkinää"
               ]
             },
             {
@@ -1964,7 +1988,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2016,7 +2040,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2085,7 +2109,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T06:27:31.212562+00:00"
+      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
     }
   ]
 }
