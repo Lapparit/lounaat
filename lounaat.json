@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-17T08:46:54.450293+00:00",
+  "paivitetty": "2026-12-18T01:43:01.578820+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Farmi",
@@ -409,9 +409,11 @@
             "Kanakeittoa",
             "Perunamuusia",
             "Paahdettua paprikaa ja munakoisoa",
+            "Kermaperunoita",
+            "Yrttiperunaa",
             "Mangorahkaa",
             "Kahvi",
-            "Lehtipihvi bataattiranskalaisilla",
+            "Lehtipihv iranskalaisilla",
             "Valkosipulivoita"
           ],
           "osastot": [
@@ -428,7 +430,9 @@
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
                 "Perunamuusia",
-                "Paahdettua paprikaa ja munakoisoa"
+                "Paahdettua paprikaa ja munakoisoa",
+                "Kermaperunoita",
+                "Yrttiperunaa"
               ]
             },
             {
@@ -441,7 +445,7 @@
             {
               "nimi": "Grilliannos",
               "ruoat": [
-                "Lehtipihvi bataattiranskalaisilla",
+                "Lehtipihv iranskalaisilla",
                 "Valkosipulivoita"
               ]
             }
@@ -495,7 +499,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -686,7 +690,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -802,7 +806,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1122,7 +1126,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1286,7 +1290,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1337,7 +1341,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1421,7 +1425,7 @@
             "Makean mausteista paholaisen broileria",
             "Peruna-kukkakaali Tikka masala",
             "Talon kalakeittoa",
-            "Mureaa Häränrintaa rosmariinikastikkeella & kermaperunoilla"
+            "Mureaa Häränrintaa punaviini-rosmariinikastikkeella & kermaperunoilla"
           ],
           "osastot": [
             {
@@ -1440,7 +1444,7 @@
             {
               "nimi": "Chef-annos",
               "ruoat": [
-                "Mureaa Häränrintaa rosmariinikastikkeella & kermaperunoilla"
+                "Mureaa Häränrintaa punaviini-rosmariinikastikkeella & kermaperunoilla"
               ]
             }
           ]
@@ -1476,7 +1480,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1601,7 +1605,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1684,7 +1688,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1988,7 +1992,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2040,7 +2044,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2109,7 +2113,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-17T08:46:54.450293+00:00"
+      "paivitetty": "2026-12-18T01:43:01.578820+00:00"
     }
   ]
 }
