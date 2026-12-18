@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-18T05:49:15.439273+00:00",
+  "paivitetty": "2026-12-18T08:41:27.294242+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -217,7 +217,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Farmi",
@@ -460,7 +460,7 @@
             "Paahdettuja grilliperunoita",
             "Paahdettuja kaskijuureksia",
             "Ruohosipuli-kermaviilikastiketta",
-            "Perinteistä marjapiirakkaa",
+            "Pientä makeaa",
             "Kahvi",
             "Smash-burger",
             "Lohkoperunoita"
@@ -485,7 +485,7 @@
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Perinteistä marjapiirakkaa",
+                "Pientä makeaa",
                 "Kahvi"
               ]
             },
@@ -499,7 +499,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -686,11 +686,34 @@
             "Tex Mex jauheliha-nachovuoka",
             "– Paahdetut satokauden kasvikset",
             "Fastellen pannulla paistetut kasvis-kaaliröstit",
-            "– Paprikamajoneesi"
+            "– Yrttidippi",
+            "Savulohta",
+            "Keitettyä kananmunaa",
+            "Leipäjuustoa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Kasvisborssi vegaanisilla nakeilla",
+                "Tex Mex jauheliha-nachovuoka",
+                "– Paahdetut satokauden kasvikset",
+                "Fastellen pannulla paistetut kasvis-kaaliröstit",
+                "– Yrttidippi"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Savulohta",
+                "Keitettyä kananmunaa",
+                "Leipäjuustoa"
+              ]
+            }
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -806,7 +829,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -1126,7 +1149,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1290,7 +1313,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1341,7 +1364,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1455,7 +1478,8 @@
             "Paneroitua hietakampelaa",
             "Juustoinen jauheliha-kesäkurpitsa melanzane",
             "Porkkana-myskikurpitsakeitto",
-            "BBQ -coleslaw kanaburgeri ranskalaisilla perunoilla"
+            "BBQ -coleslaw kanaburgeri ranskalaisilla perunoilla",
+            "New York cheese cake"
           ],
           "osastot": [
             {
@@ -1476,11 +1500,17 @@
               "ruoat": [
                 "BBQ -coleslaw kanaburgeri ranskalaisilla perunoilla"
               ]
+            },
+            {
+              "nimi": "Jälkiruoka",
+              "ruoat": [
+                "New York cheese cake"
+              ]
             }
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1605,7 +1635,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1681,6 +1711,7 @@
           "paiva": "Perjantai",
           "ruoat": [
             "Kananpojan luuttomat wingsit medium-siipikastikkeella",
+            "– sinihomejuustodippi L,G ja uuniranskalaiset",
             "Juustoinen pepperonipannupizza",
             "Lehtikaalikeitto",
             "– keitetyt kananmunat",
@@ -1688,7 +1719,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1940,12 +1971,12 @@
             "Pinaattiohukaisia",
             "Hillottua puolukkaa",
             "Perunamuusia",
-            "Linssikeittoa Thai Style",
+            "Tomaattista papukeittoa",
+            "Jerk broileria",
             "Kebabia kiinalaisessa soijakastikkeessa",
             "Tummaa riisiä",
             "Pepperonipannupizzaa ja grillatua paprikaa",
-            "Valkosipulia",
-            "Suklaamoussea, kinuskia ja pähkinää",
+            "Banaanirahkaa",
             "Chorizo focaccia"
           ],
           "osastot": [
@@ -1960,7 +1991,13 @@
             {
               "nimi": "Keitto",
               "ruoat": [
-                "Linssikeittoa Thai Style"
+                "Tomaattista papukeittoa"
+              ]
+            },
+            {
+              "nimi": "Salaattilounaan proteiini",
+              "ruoat": [
+                "Jerk broileria"
               ]
             },
             {
@@ -1973,14 +2010,13 @@
             {
               "nimi": "So Tasty",
               "ruoat": [
-                "Pepperonipannupizzaa ja grillatua paprikaa",
-                "Valkosipulia"
+                "Pepperonipannupizzaa ja grillatua paprikaa"
               ]
             },
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Suklaamoussea, kinuskia ja pähkinää"
+                "Banaanirahkaa"
               ]
             },
             {
@@ -1992,7 +2028,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Sisu",
@@ -2044,7 +2080,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -2113,7 +2149,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-18T05:49:15.439273+00:00"
+      "paivitetty": "2026-12-18T08:41:27.294242+00:00"
     }
   ]
 }
