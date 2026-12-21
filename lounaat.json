@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T01:31:20.053365+00:00",
+  "paivitetty": "2026-12-21T06:08:47.516908+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -507,7 +507,7 @@
         }
       ],
       "ongelmat": [
-        "päiviä vain 2 (edellisessä ajossa 5)"
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-21T01:31:20.053365+00:00",
       "vanhentunut": true,
@@ -528,7 +528,31 @@
             "Rapeaa kalaa",
             "– Yrttidippiä",
             "– Paahdetut uunijuurekset",
-            "Säkylän kasvispyörykät"
+            "Säkylän kasvispyörykät",
+            "Leipäjuustoa",
+            "Broileria (linjasta)",
+            "Sinihomejuustoa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Juustoinen punajuurisosekeitto",
+                "Kermaista curry-kookosbroileria",
+                "Rapeaa kalaa",
+                "– Yrttidippiä",
+                "– Paahdetut uunijuurekset",
+                "Säkylän kasvispyörykät"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Leipäjuustoa",
+                "Broileria (linjasta)",
+                "Sinihomejuustoa"
+              ]
+            }
           ]
         },
         {
@@ -564,7 +588,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -800,7 +824,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -901,7 +925,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1066,7 +1090,7 @@
         }
       ],
       "ongelmat": [
-        "päiviä vain 2 (edellisessä ajossa 5)"
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-19T01:37:46.149192+00:00",
       "vanhentunut": true,
@@ -1121,6 +1145,11 @@
           ]
         }
       ],
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+      ],
+      "rikki_alkaen": "2026-12-21T06:08:47.516908+00:00",
+      "vanhentunut": true,
       "paivitetty": "2026-12-21T01:31:20.053365+00:00"
     },
     {
@@ -1213,7 +1242,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1305,7 +1334,7 @@
           "paiva": "Maanantai",
           "ruoat": [
             "Kalaa talon tapaan",
-            "– kylmä ruohosipuli-kananmunakastike",
+            "– kylmä ruohosipuli-kananmunakastike L,G ja valkosipulikermaperunat",
             "Kinkku-ananaspasta sinihomejuustolla",
             "Inkivääri-porkkanasosekeitto"
           ]
@@ -1313,8 +1342,8 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Tandoorikana",
-            "– basmatiriisiä VEG,G ja jogurttikastiketta",
+            "Broileria Tikka masala",
+            "– basmatiriisiä VEG,G ja korianterijogurttia",
             "Paahdetut kasvisgyozat soijakastikkeella, limellä ja rapealla valkosipulilla",
             "Vihreä kasvissosekeitto",
             "Kahvin kanssa omena-kaurapaistos L ja vaniljakastike"
@@ -1344,7 +1373,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1690,7 +1719,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1734,6 +1763,11 @@
           ]
         }
       ],
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 4)"
+      ],
+      "rikki_alkaen": "2026-12-21T06:08:47.516908+00:00",
+      "vanhentunut": true,
       "paivitetty": "2026-12-21T01:31:20.053365+00:00"
     }
   ]
