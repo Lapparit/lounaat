@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T06:08:47.516908+00:00",
+  "paivitetty": "2026-12-21T09:32:02.661996+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -507,7 +507,7 @@
         }
       ],
       "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+        "päiviä vain 2 (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-21T01:31:20.053365+00:00",
       "vanhentunut": true,
@@ -525,7 +525,7 @@
           "ruoat": [
             "Juustoinen punajuurisosekeitto",
             "Kermaista curry-kookosbroileria",
-            "Rapeaa kalaa",
+            "Rapeaa kalaa VL – saatavana gluteeniton ja laktoositon vaihtoehto",
             "– Yrttidippiä",
             "– Paahdetut uunijuurekset",
             "Säkylän kasvispyörykät",
@@ -539,7 +539,7 @@
               "ruoat": [
                 "Juustoinen punajuurisosekeitto",
                 "Kermaista curry-kookosbroileria",
-                "Rapeaa kalaa",
+                "Rapeaa kalaa VL – saatavana gluteeniton ja laktoositon vaihtoehto",
                 "– Yrttidippiä",
                 "– Paahdetut uunijuurekset",
                 "Säkylän kasvispyörykät"
@@ -588,7 +588,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -722,18 +722,18 @@
         {
           "paiva": "Maanantai",
           "ruoat": [
-            "Miilunpolttajan pastaa ja parmesaania",
-            "Kikherne-kasvistagine -mausteinen kasvispata, paahdettuja perunoita, kukkakaalia ja haricot-papuja, yrttejä",
+            "Miilunpolttajan kastiketta L,G ja pastaa",
+            "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, joululaatikoita, kinkkua ja kalkkunaa",
             "Chicken naanbread",
-            "Kookoskanaa, soija-paistettua tofua, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Kookoskanaa M,G, soija-paistettua tofua M,G, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
             "Kookos-bataattisosekeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Miilunpolttajan pastaa ja parmesaania",
-                "Kikherne-kasvistagine -mausteinen kasvispata, paahdettuja perunoita, kukkakaalia ja haricot-papuja, yrttejä"
+                "Miilunpolttajan kastiketta L,G ja pastaa",
+                "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, joululaatikoita, kinkkua ja kalkkunaa"
               ]
             },
             {
@@ -745,7 +745,7 @@
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "Kookoskanaa, soija-paistettua tofua, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "Kookoskanaa M,G, soija-paistettua tofua M,G, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
@@ -824,7 +824,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -925,7 +925,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1090,7 +1090,7 @@
         }
       ],
       "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+        "päiviä vain 2 (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-19T01:37:46.149192+00:00",
       "vanhentunut": true,
@@ -1145,12 +1145,7 @@
           ]
         }
       ],
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-21T06:08:47.516908+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1242,7 +1237,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1373,7 +1368,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1690,11 +1685,18 @@
       "huom": "",
       "paivat": [
         {
+          "paiva": "Maanantai",
+          "ruoat": [
+            "Uunimakkaraa",
+            "Broileria curry"
+          ]
+        },
+        {
           "paiva": "Tiistai",
           "ruoat": [
             "LOHIKEITTO+SALAATTI",
             "KASSLERIA",
-            "JUUSTO-KALAPALA"
+            "Pangasius"
           ]
         },
         {
@@ -1719,7 +1721,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T06:08:47.516908+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1763,12 +1765,7 @@
           ]
         }
       ],
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 4)"
-      ],
-      "rikki_alkaen": "2026-12-21T06:08:47.516908+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-12-21T01:31:20.053365+00:00"
+      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     }
   ]
 }
