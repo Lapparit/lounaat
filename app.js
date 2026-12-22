@@ -206,8 +206,11 @@ function rendoiKortti(r, q) {
             aria-pressed="${suosikki}" aria-label="${suosikki ? "Poista suosikeista" : "Lisää suosikiksi"}: ${escapoi(r.nimi)}"
             title="${suosikki ? "Poista suosikeista" : "Lisää suosikiksi"}">${SVG_TAHTI}</button>`;
 
-  // Merkki vain kun näkyvissä on ruokia, joita ei saatu tarkistettua uudelleen
-  const vanhaMerkki = r.vanhentunut && ruoat
+  // Yksittäinen epäonnistunut haku on tavallinen eikä tee listasta väärää.
+  // Merkki näytetään vasta, kun edellisestä onnistuneesta on yli 1,5 vuorokautta.
+  const tarkistamatta = r.vanhentunut
+    && !(Date.now() - new Date(r.paivitetty || 0) < 36 * 3600 * 1000);
+  const vanhaMerkki = tarkistamatta && ruoat
     ? `<span class="vanha" title="Lista ei päivittynyt viimeisimmässä haussa — tarkista ravintolan sivu">
          Ei päivittynyt${r.paivitetty ? " " + paivamaara(r.paivitetty) : ""}</span>`
     : "";
@@ -241,6 +244,8 @@ function rendoiKortti(r, q) {
     sisalto = `<p class="huom suljettu">${escapoi(tiedot.suljettu)}</p>`;
   } else if (!onRuokaa(r) && !tila.ensiViikko && r.seuraava && r.seuraava.paivat.some(p => p.ruoat.length)) {
     sisalto = `<p class="huom">Tämän viikon lista ei ole saatavilla. Ravintola näyttää jo ensi viikon listaa.</p>`;
+  } else if (!onRuokaa(r) && r.vanhentunut) {
+    sisalto = `<p class="huom">Tämän viikon listaa ei saatu haettua. Katso lista ravintolan sivulta.</p>`;
   } else if (!onRuokaa(r)) {
     sisalto = `<p class="huom">${tila.ensiViikko ? "Ensi" : "Tämän"} viikon listaa ei ole vielä julkaistu.</p>`;
   } else {

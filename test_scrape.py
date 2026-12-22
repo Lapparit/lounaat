@@ -6,6 +6,7 @@ Testit eivät tee verkkoyhteyksiä — HTML/PDF-tekstit on upotettu tähän.
 """
 import json
 import sys
+import time
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -754,6 +755,18 @@ class JouluviikonRegressio(unittest.TestCase):
         self.assertEqual(tarkista_data.tarkista(kirjoita({"paivitetty": "x", "ravintolat": rivit})), [])
         rivit[0]["viikko"] = "2026-12-22"
         self.assertEqual(len(tarkista_data.tarkista(kirjoita({"paivitetty": "x", "ravintolat": rivit}))), 1)
+
+
+class Aikaraja(unittest.TestCase):
+    def test_jumittunut_haku_keskeytyy(self):
+        with self.assertRaises(TimeoutError):
+            with scrape.aikaraja(0.05):
+                time.sleep(5)
+
+    def test_nopea_haku_ei_keskeydy(self):
+        with scrape.aikaraja(0.05):
+            pass
+        time.sleep(0.1)   # hälytys ei saa laueta lohkon jälkeen
 
 
 class Ravintolalista(unittest.TestCase):

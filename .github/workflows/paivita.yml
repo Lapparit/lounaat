@@ -27,6 +27,8 @@ permissions:
 jobs:
   paivita:
     runs-on: ubuntu-latest
+    # Tavallinen ajo kestää 1–3 minuuttia. Jumittunut ajo ei saa jäädä roikkumaan.
+    timeout-minutes: 20
     steps:
       - name: Hae repo
         uses: actions/checkout@v7

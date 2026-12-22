@@ -13,7 +13,9 @@ Käyttö: python scrape.py
 import difflib
 import json
 import re
+import signal
 import time
+from contextlib import contextmanager
 from datetime import date, datetime, timezone
 from html import unescape
 from pathlib import Path
@@ -35,6 +37,10 @@ UUSINTAVIIVE_S = 20
 # lähtökohtaisesti luotettavia, mutta jos jokin niistä hajoaa tai joutuu
 # vääriin käsiin, se ei saa kaataa ajoa eikä täyttää levyä.
 MAKS_LATAUS_TAVUA = 10 * 1024 * 1024   # 10 Mt riittää kaikille lähteille
+# TIMEOUT rajaa vain yksittäisen odotuksen: palvelin joka lähettää sivua
+# tippa kerrallaan voisi silti jumittaa ajon. Siksi jokaisella ravintolalla on
+# myös kova aikaraja, jotta yhden jumi ei vie muiden ravintoloiden listoja.
+MAKS_RAVINTOLA_S = 120
 
 HEADERS = {
     "User-Agent": (
@@ -2104,6 +2110,28 @@ def lue_edellinen(polku: Path) -> dict[str, dict]:
     return {r["nimi"]: r for r in data.get("ravintolat", []) if r.get("nimi")}
 
 
+@contextmanager
+def aikaraja(sekunnit: float):
+    """
+    Keskeyttää lohkon TimeoutErrorilla. Hälytys toistuu, koska hakufunktiot
+    nappaavat ensimmäisen virheen ja saattaisivat jäädä odottamaan uudelleen.
+    """
+    if not hasattr(signal, "SIGALRM"):   # Windows
+        yield
+        return
+
+    def keskeyta(*_):
+        raise TimeoutError(f"haku kesti yli {sekunnit} s")
+
+    vanha = signal.signal(signal.SIGALRM, keskeyta)
+    signal.setitimer(signal.ITIMER_REAL, sekunnit, 15)
+    try:
+        yield
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, vanha)
+
+
 def hae_ja_siivoa(ravintola: dict) -> list[dict]:
     """
     Ajaa ravintolan scraperin, normalisoi päivät ja siivoaa ruokarivit.
@@ -2201,7 +2229,7 @@ def main():
 
     tulokset = []
     for ravintola in RAVINTOLAT:
-        print(f"Haetaan: {ravintola['nimi']}...")
+        print(f"Haetaan: {ravintola['nimi']}...", flush=True)
         rivi = {
             "nimi": ravintola["nimi"],
             "alue": ravintola["alue"],
@@ -2213,7 +2241,9 @@ def main():
         if ravintola["scraper"] is not None:
             try:
                 vanha = edellinen.get(rivi["nimi"])
-                rivi["viikot"] = jaa_viikoille(hae_paivat(ravintola, vanha), vanha, nyt)
+                with aikaraja(MAKS_RAVINTOLA_S):
+                    paivat = hae_paivat(ravintola, vanha)
+                rivi["viikot"] = jaa_viikoille(paivat, vanha, nyt)
                 for viikko, paivat in rivi["viikot"].items():
                     kiinni = sum(1 for p in paivat if p.get("suljettu"))
                     print(f"  -> viikko {viikko}: {len(paivat)} päivää"
@@ -2235,7 +2265,7 @@ def main():
                     print(f"  ! Laatuongelma: {o}")
                 if rivi.get("vanhentunut"):
                     print("  -> säilytetään edellisen ajon lista")
-            if rivi.get("viikko", "9") < viikot.kuluva_viikko(nyt):
+            if not rivi.get("ongelmat") and rivi.get("viikko", "9") < viikot.kuluva_viikko(nyt):
                 print(f"  ! Ravintola ei ole vielä julkaissut tämän viikon listaa "
                       f"(uusin viikko {rivi['viikko']})")
         tulokset.append(rivi)
