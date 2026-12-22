@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-21T09:32:02.661996+00:00",
+  "paivitetty": "2026-12-22T03:28:32.699417+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -558,9 +558,10 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Täyteläinen kasvissosekeitto",
+            "Täyteläinen bataattisosekeitto",
             "Maissipaneroitua broileria",
             "– Mango-chilimajoneesia",
+            "– Riisiä",
             "Mausteista pepperoni-pastavuokaa",
             "– Uunipaahdetut kasvikset"
           ]
@@ -588,7 +589,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -723,7 +724,7 @@
           "paiva": "Maanantai",
           "ruoat": [
             "Miilunpolttajan kastiketta L,G ja pastaa",
-            "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, joululaatikoita, kinkkua ja kalkkunaa",
+            "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, kinkkua M,G ja kalkkunaa",
             "Chicken naanbread",
             "Kookoskanaa M,G, soija-paistettua tofua M,G, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
             "Kookos-bataattisosekeittoa"
@@ -733,7 +734,7 @@
               "nimi": "Kitchen Buffet",
               "ruoat": [
                 "Miilunpolttajan kastiketta L,G ja pastaa",
-                "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, joululaatikoita, kinkkua ja kalkkunaa"
+                "Kikherne-kasvistagine -mausteinen kasvispata L,G, paahdettuja perunoita M,G, lämpimiä kasviksia M,G, kinkkua M,G ja kalkkunaa"
               ]
             },
             {
@@ -824,7 +825,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -925,7 +926,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1090,7 +1091,7 @@
         }
       ],
       "ongelmat": [
-        "päiviä vain 2 (edellisessä ajossa 5)"
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-19T01:37:46.149192+00:00",
       "vanhentunut": true,
@@ -1145,6 +1146,11 @@
           ]
         }
       ],
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+      ],
+      "rikki_alkaen": "2026-12-22T03:28:32.699417+00:00",
+      "vanhentunut": true,
       "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     },
     {
@@ -1237,7 +1243,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1368,7 +1374,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1721,7 +1727,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1765,6 +1771,11 @@
           ]
         }
       ],
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 4)"
+      ],
+      "rikki_alkaen": "2026-12-22T03:28:32.699417+00:00",
+      "vanhentunut": true,
       "paivitetty": "2026-12-21T09:32:02.661996+00:00"
     }
   ]
