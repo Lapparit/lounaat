@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-22T06:58:28.582933+00:00",
+  "paivitetty": "2026-12-22T09:27:11.911341+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -563,7 +563,31 @@
             "– Mango-chilimajoneesia",
             "– Riisiä",
             "Mausteista pepperoni-pastavuokaa",
-            "– Uunipaahdetut kasvikset"
+            "– Uunipaahdetut kasvikset",
+            "Leipäjuustoa",
+            "Broileria (linjasta)",
+            "Sinihomejuustoa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Täyteläinen bataattisosekeitto",
+                "Maissipaneroitua broileria",
+                "– Mango-chilimajoneesia",
+                "– Riisiä",
+                "Mausteista pepperoni-pastavuokaa",
+                "– Uunipaahdetut kasvikset"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Leipäjuustoa",
+                "Broileria (linjasta)",
+                "Sinihomejuustoa"
+              ]
+            }
           ]
         },
         {
@@ -589,7 +613,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -760,18 +784,18 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Wokattua valkosipulihärkää ja kasviksia, basmatiriisiä",
-            "Itse tehtyjä falafelpihvejä, jogurtti-kurkkukastiketta ja kauden kasviksia",
+            "Wokattua härkää ja kasviksia M,G, basmatiriisiä",
+            "Itse tehtyjä falafelpihvejä M,G, jogurtti-kurkkukastiketta L,G ja kauden kasviksia",
             "Beef-blue cheeseburger ja bataattiranskalaisia sekä talon dippiä",
-            "Kookoskanaa, soijapaistettua tofua, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
+            "Kookoskanaa M,G, soijapaistettua tofua M,G, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria",
             "Herkkusienikeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Wokattua valkosipulihärkää ja kasviksia, basmatiriisiä",
-                "Itse tehtyjä falafelpihvejä, jogurtti-kurkkukastiketta ja kauden kasviksia"
+                "Wokattua härkää ja kasviksia M,G, basmatiriisiä",
+                "Itse tehtyjä falafelpihvejä M,G, jogurtti-kurkkukastiketta L,G ja kauden kasviksia"
               ]
             },
             {
@@ -783,7 +807,7 @@
             {
               "nimi": "Bowl Factory",
               "ruoat": [
-                "Kookoskanaa, soijapaistettua tofua, basmatia, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
+                "Kookoskanaa M,G, soijapaistettua tofua M,G, basmatia M,G, erilaisia pikkelöityjä ja tuoreita, maustettuja kasviksia sekä erilaisia kastikkeita, pähkinää ja korianteria"
               ]
             },
             {
@@ -825,7 +849,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -926,7 +950,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1243,7 +1267,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1374,7 +1398,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1727,7 +1751,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1771,7 +1795,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
+      "paivitetty": "2026-12-22T09:27:11.911341+00:00"
     }
   ]
 }
