@@ -10,7 +10,9 @@ Tässä tiedostossa ei tehdä verkkopyyntöjä — kaikki on puhdasta tarkistust
 joten sen voi ajaa testeissä.
 """
 
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+
+import viikot
 
 # Kuinka kauan ravintolan pitää olla rikki ennen kuin siitä avataan issue.
 # Viikonloppu on normaali syy tyhjään listaan (esim. lounaat.info julkaisee
@@ -22,8 +24,14 @@ ILMOITUSRAJA = timedelta(hours=60)
 # (yhteystietoja, hinnastoa) eivätkä ruokia.
 ROSKASANAT = ("http", "www.", "puh.", "@", "€")
 
-MAKS_RIVIN_PITUUS = 220
-MAKS_RIVEJA_PAIVASSA = 20
+# Rajat ovat väljät tarkoituksella: joululounaissa on helposti 30 riviä ja
+# yli 200 merkin menukuvauksia. Liian tiukka raja hylkää oikean listan ja
+# jättää vanhan näkyviin.
+MAKS_RIVIN_PITUUS = 500
+MAKS_RIVEJA_PAIVASSA = 60
+
+# Jos ravintolan oma lista on näin vanha, haku lukee luultavasti väärää kohtaa
+MAKS_LISTAN_IKA = timedelta(days=28)
 
 
 def _paivien_ruoat(paivat: list[dict]) -> list[list[str]]:
@@ -53,7 +61,8 @@ def tarkista(uusi: dict, vanha: dict | None = None) -> list[str]:
             ongelmat.append("ei löytynyt yhtään päivää")
         return ongelmat
 
-    # Päivien määrä romahti — lähde on todennäköisesti muuttunut
+    # Päivien määrä romahti — lähde on todennäköisesti muuttunut. Verrataan
+    # vain saman viikon listoja: uusi viikko saa olla lyhyt (joulu, vappu).
     if len(vanhat_paivat) >= 4 and len(paivat) * 2 <= len(vanhat_paivat):
         ongelmat.append(
             f"päiviä vain {len(paivat)} (edellisessä ajossa {len(vanhat_paivat)})"
@@ -83,10 +92,32 @@ def tarkista(uusi: dict, vanha: dict | None = None) -> list[str]:
             break
 
     # Sama sisältö joka päivälle = ravintolan yleistekstiä, ei ruokalistaa
-    if len(paivat) >= 3 and len({tuple(r) for r in ruoat_per_paiva}) == 1:
+    # (suljetuilla päivillä ei ole ruokia, joten niitä ei lasketa)
+    ruokapaivat = [tuple(r) for r in ruoat_per_paiva if r]
+    if len(ruokapaivat) >= 3 and len(set(ruokapaivat)) == 1:
         ongelmat.append("kaikilla päivillä sama sisältö")
 
     return ongelmat
+
+
+def viikot_rivista(rivi: dict | None) -> dict[str, list[dict]]:
+    """Tallennetun ravintolarivin listat viikoittain: {maanantai: paivat}."""
+    tulos: dict[str, list[dict]] = {}
+    if not rivi:
+        return tulos
+    if rivi.get("paivat"):
+        viikko = rivi.get("viikko")
+        if not viikko:
+            # Ennen viikkotietoa tallennettu rivi: viikko hakuajan mukaan
+            try:
+                viikko = viikot.kuluva_viikko(datetime.fromisoformat(rivi["paivitetty"]))
+            except (KeyError, ValueError):
+                viikko = ""
+        tulos[viikko] = rivi["paivat"]
+    seuraava = rivi.get("seuraava") or {}
+    if seuraava.get("viikko") and seuraava.get("paivat"):
+        tulos[seuraava["viikko"]] = seuraava["paivat"]
+    return tulos
 
 
 def yhdista(uusi: dict, vanha: dict | None, nyt: datetime) -> dict:
@@ -94,37 +125,77 @@ def yhdista(uusi: dict, vanha: dict | None, nyt: datetime) -> dict:
     Päättää mitä ravintolasta julkaistaan.
 
     Kelvollinen tulos julkaistaan sellaisenaan. Rikkinäisen tilalla pidetään
-    edellinen onnistunut lista ja rivi merkitään vanhentuneeksi, jotta sivusto
-    ei mene tyhjäksi yhden lähteen muuttuessa.
+    edellinen onnistunut lista, jotta sivusto ei mene tyhjäksi yhden lähteen
+    muuttuessa. Jokaisella listalla on viikko, joten sivusto osaa jättää
+    vanhan viikon ruoat näyttämättä.
+
+    uusi["viikot"] = {maanantai: paivat} (tai pelkkä uusi["paivat"], jolloin
+    lista tulkitaan kuluvan viikon listaksi).
 
     Kentät:
+      viikko        — maanantai, jonka viikolle "paivat" kuuluu
+      seuraava      — {viikko, paivat}: ensi viikon lista, jos jo julkaistu
       paivitetty    — milloin lista viimeksi haettiin onnistuneesti
       vanhentunut   — true jos näytetään edellisen ajon lista
       ongelmat      — tämän ajon havainnot
       rikki_alkaen  — milloin ongelmat alkoivat (tyhjä kun kunnossa)
     """
-    rivi = dict(uusi)
-    ongelmat = tarkista(uusi, vanha)
-    aika = nyt.isoformat()
+    rivi = {k: v for k, v in uusi.items() if k not in ("viikot", "seuraava", "viikko")}
+    tama, ensi = viikot.kuluva_viikko(nyt), viikot.seuraava_viikko(nyt)
+    uudet = uusi.get("viikot")
+    if uudet is None:
+        uudet = {tama: uusi["paivat"]} if uusi.get("paivat") else {}
+    vanhat = viikot_rivista(vanha)
 
+    ongelmat: list[str] = []
+    kelpaavat: dict[str, list[dict]] = {}
+    if uusi.get("virhe") or not any(uudet.values()):
+        ongelmat = tarkista({"virhe": uusi.get("virhe"), "paivat": []}, vanha)
+    else:
+        for viikko, paivat in uudet.items():
+            # Menneelle viikolle ei enää lisätä sulkupäiviä, joten sen pituutta ei verrata
+            vertailu = vanhat.get(viikko, []) if viikko >= tama else []
+            havainnot = tarkista({"paivat": paivat}, {"paivat": vertailu})
+            if havainnot:
+                ongelmat += [h for h in havainnot if h not in ongelmat]
+            else:
+                kelpaavat[viikko] = paivat
+
+    # Vanhan, viikottoman rivin viikko on arvaus: tuore tieto syrjäyttää sen
+    if kelpaavat and not (vanha or {}).get("viikko"):
+        vanhat = {}
+    kaikki = {**vanhat, **kelpaavat}
+
+    # Kuluva viikko, tai sen puuttuessa viimeisin vanha (sivusto ei näytä sen
+    # ruokia, mutta tietää mille viikolle lista jäi)
+    vanhemmat = [v for v in kaikki if v < tama]
+    nakyva = tama if tama in kaikki else max(vanhemmat, default=None)
+    rivi["paivat"] = kaikki.get(nakyva, [])
+    if nakyva:
+        rivi["viikko"] = nakyva
+    if ensi in kaikki:
+        rivi["seuraava"] = {"viikko": ensi, "paivat": kaikki[ensi]}
+
+    if not ongelmat and nakyva and nakyva < tama and ensi not in kaikki:
+        ika = viikot.tanaan(nyt) - date.fromisoformat(nakyva)
+        if ika > MAKS_LISTAN_IKA:
+            ongelmat.append(f"ravintolan lista on {ika.days // 7} viikkoa vanha")
+
+    aika = nyt.isoformat()
     if not ongelmat:
         rivi["paivitetty"] = aika
-        rivi.pop("vanhentunut", None)
-        rivi.pop("ongelmat", None)
-        rivi.pop("rikki_alkaen", None)
+        for k in ("vanhentunut", "ongelmat", "rikki_alkaen"):
+            rivi.pop(k, None)
         return rivi
 
     rivi["ongelmat"] = ongelmat
     rivi["rikki_alkaen"] = (vanha or {}).get("rikki_alkaen") or aika
-
-    vanhat_paivat = (vanha or {}).get("paivat") or []
-    if vanhat_paivat:
-        rivi["paivat"] = vanhat_paivat
-        rivi["vanhentunut"] = True
-        rivi["paivitetty"] = (vanha or {}).get("paivitetty", "")
+    if nakyva in kelpaavat:
+        rivi["paivitetty"] = aika
     else:
         rivi["paivitetty"] = (vanha or {}).get("paivitetty", "")
-        rivi.pop("vanhentunut", None)
+        if rivi["paivat"]:
+            rivi["vanhentunut"] = True
     return rivi
 
 

@@ -10,6 +10,7 @@ Palauttaa 0 kun kaikki on kunnossa, 1 kun jotain on vialla.
 
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 PAIVAT = {"Maanantai", "Tiistai", "Keskiviikko", "Torstai",
@@ -18,6 +19,13 @@ PAIVAT = {"Maanantai", "Tiistai", "Keskiviikko", "Torstai",
 # Vähintään näin monella ravintolalla pitää olla lista, muuten jokin on
 # mennyt pahasti rikki (normaalisti listallisia on yli kymmenen).
 VAHIMMAIS_LISTALLISET = 6
+
+
+def _on_maanantai(teksti) -> bool:
+    try:
+        return date.fromisoformat(teksti).weekday() == 0
+    except (TypeError, ValueError):
+        return False
 
 
 def tarkista(polku: Path) -> list[str]:
@@ -52,11 +60,21 @@ def tarkista(polku: Path) -> list[str]:
             continue
         if paivat:
             listallisia += 1
+        if "viikko" in r and not _on_maanantai(r["viikko"]):
+            virheet.append(f"{tunniste}: viikko ei ole maanantain päivämäärä")
+        seuraava = r.get("seuraava")
+        if seuraava is not None:
+            if not _on_maanantai(seuraava.get("viikko")) or not seuraava.get("paivat"):
+                virheet.append(f"{tunniste}: ensi viikon lista on kelvoton")
+            else:
+                paivat = paivat + seuraava["paivat"]
         for p in paivat:
             nimi = p.get("paiva")
             if nimi not in PAIVAT:
                 virheet.append(f"{tunniste}: tuntematon päivä {nimi!r}")
             ruoat = p.get("ruoat")
+            if p.get("suljettu") and ruoat == []:
+                continue   # suljettu päivä: ruokia ei kuulukaan olla
             if not isinstance(ruoat, list) or not ruoat:
                 virheet.append(f"{tunniste} / {nimi}: ruoat puuttuu tai on tyhjä")
                 continue

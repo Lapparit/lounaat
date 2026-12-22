@@ -6,6 +6,7 @@ Testit eivät tee verkkoyhteyksiä — HTML/PDF-tekstit on upotettu tähän.
 """
 import json
 import sys
+import time
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,6 +15,7 @@ from unittest import mock
 import laatu
 import scrape
 import tarkista_data
+import viikot
 
 sys.path.insert(0, str(Path(__file__).parent / ".github" / "scripts"))
 import issuet  # noqa: E402
@@ -47,7 +49,7 @@ class SiivoaRuoka(unittest.TestCase):
         self.assertEqual(scrape.siivoa_ruoka("Riisiä A, G, L, M, Veg"), "Riisiä")
         # Oikea ruokasana koodien perässä ei saa kadota
         self.assertEqual(scrape.siivoa_ruoka("lämpimiä kasviksia M, G, riisiä"),
-                         "lämpimiä kasviksia M, G, riisiä")
+                         "lämpimiä kasviksia, riisiä")
         self.assertEqual(scrape.siivoa_ruoka("Salaatti, kurkku"), "Salaatti, kurkku")
 
     def test_useampi_kierros(self):
@@ -233,7 +235,8 @@ class Kontukeittio(unittest.TestCase):
              mock.patch.object(scrape.requests, "get", side_effect=feikki_get):
             paivat = scrape.scrape_kontukeittio()
         self.assertIn("11111111-2222-3333-4444-555555555555", kutsut[0])
-        self.assertEqual(len(paivat), 1)
+        # Suljettu lauantai tulee mukaan ilmoituksena, piilotettu sunnuntai ei
+        self.assertEqual([p["ruoat"] for p in paivat][1:], [["Suljettu"]])
 
     def test_tyhja_vastaus_palaa_lounaat_infoon(self):
         with mock.patch.object(scrape, "hae_sivu", return_value="<h3>Maanantai 14.9.</h3><ul><li>Kaalikeittoa</li></ul>"), \
@@ -258,7 +261,7 @@ Hoisin glaseerattua possua M</dd></dl>"""
                       scrape.normalisoi_paivat(scrape.scrape_linkosuo("https://linkosuo.fi/toimipaikka/hertta/"))]
         self.assertEqual([(o["nimi"], o["ruoat"]) for o in paivat[0]["osastot"]], [
             ("Buffet", ["Naudanliha kebabia ranskalaisilla perunoilla",
-                        "Punajuuripihvejä M, G, VEG & raikas piparjuuridippi"]),
+                        "Punajuuripihvejä & raikas piparjuuridippi"]),
             ("Keitto", ["Kermainen basilika-tomaattikeitto"]),
             ("Chef-annos", ["Paistettua puna-ahventa & beurre blanc- kastiketta"]),
             ("Jälkiruoka", ["pähkinäistä snickers rahkaa"]),
@@ -410,8 +413,8 @@ class Speakeasy(unittest.TestCase):
         with mock.patch.object(scrape, "hae_sivu", return_value=self.HTML):
             paivat = scrape.scrape_speakeasy()
         self.assertEqual(paivat, [
-            {"paiva": "MAANANTAI", "ruoat": ["Kanaa cheddar-jalapenokastikkeessa, riisi", "Puolukkarahka"]},
-            {"paiva": "TIISTAI", "ruoat": ["Spagetti bolognese"]},
+            {"paiva": "Maanantai", "ruoat": ["Kanaa cheddar-jalapenokastikkeessa, riisi", "Puolukkarahka"]},
+            {"paiva": "Tiistai", "ruoat": ["Spagetti bolognese"]},
         ])
 
 
@@ -422,7 +425,7 @@ class Munkki(unittest.TestCase):
         self.assertEqual(paivat[0]["ruoat"], ["Jauhelihakeitto", "Uunimakkara"])
         self.assertEqual([(o["nimi"], o["ruoat"]) for o in paivat[0]["osastot"]],
                          [("Keitto", ["Jauhelihakeitto"]), ("Lounas", ["Uunimakkara"])])
-        self.assertEqual(paivat[1], {"paiva": "Tiistai", "ruoat": ["Siskonmakkarakeitto"]})
+        self.assertEqual((paivat[1]["paiva"], paivat[1]["ruoat"]), ("Tiistai", ["Siskonmakkarakeitto"]))
 
 
 class Osastot(unittest.TestCase):
@@ -566,6 +569,206 @@ class Uusintahaku(unittest.TestCase):
         self.assertEqual(paivat[0]["ruoat"], ["Kalaa"])
 
 
+JOULU_TI = datetime(2026, 12, 22, 9, 0, tzinfo=timezone.utc)   # tiistai, viikko 52
+VKO51, VKO52, VKO53 = "2026-12-14", "2026-12-21", "2026-12-28"
+
+
+class ViikotJaSulkuajat(unittest.TestCase):
+    """Tekstit ovat ravintoloiden sivuilta jouluviikolta 2026."""
+    VIITE = JOULU_TI.date()
+
+    def ajat(self, teksti):
+        return [(a.isoformat(), b.isoformat()) for a, b in viikot.sulkuajat(teksti, self.VIITE)]
+
+    def test_yoajo_kuuluu_suomen_paivaan(self):
+        su_ilta_utc = datetime(2026, 12, 20, 22, 37, tzinfo=timezone.utc)   # ma 00:37 Suomessa
+        self.assertEqual(viikot.kuluva_viikko(su_ilta_utc), VKO52)
+
+    def test_viikko_otsikosta(self):
+        for teksti, odotus in (("21. – 25.12.2026 Lounas – viikko 52", VKO52),
+                               ("Päivämäärä: 21.-23.12 klo 10.30-14 Viikkonumero: 52", VKO52),
+                               ("21.12. - 27.12.", VKO52), ("VIIKKO 53", VKO53),
+                               ("viikko 1", "2027-01-04"),
+                               ("VIIKKO 25", None), ("Viikon lounaslista", None)):
+            self.assertEqual(viikot.viikko_otsikosta(teksti, self.VIITE), odotus, teksti)
+
+    def test_sulkuajat(self):
+        for teksti, odotus in (
+            ("Olemme lomalla 21.12.-6.1.2027. Palaamme 7.1.2027.", [("2026-12-21", "2027-01-06")]),
+            ("on Joululomalla 19.12. 2026- 10.1.2027", [("2026-12-19", "2027-01-10")]),
+            ("ravintolaväki lomailee 21.12.2026-6.1.2027, jonka ajan", [("2026-12-21", "2027-01-06")]),
+            ("Suljettu 23.-27.12.2026 ja 1.1.-3.1.2027\nAvoinna 28.12.-31.12.2026 (supistettu lounas, deli suljettu)",
+             [("2026-12-23", "2026-12-27"), ("2027-01-01", "2027-01-03")]),
+            ("Suljettuna 24.12-6.1", [("2026-12-24", "2027-01-06")]),
+            # Vuosi kirjoitettu sivulle väärin
+            ("Suljettu 24.12.-6.1.2026", [("2026-12-24", "2027-01-06")]),
+            ("TO-LA 24.-26.12.\nEi lounasbuffetia", [("2026-12-24", "2026-12-26")]),
+            ("23.12.2026 – 3.1.2027\nravintola suljettu, market 24/7", [("2026-12-23", "2027-01-03")]),
+        ):
+            self.assertEqual(self.ajat(teksti), odotus, teksti)
+
+    def test_mika_ei_ole_sulkuaika(self):
+        for teksti in ("Supistetut aukioloajat 24.12-6.1 ravintola auki klo 8-14, lounas klo 10.30-13.00.",
+                       "Avoinna 21.-22.12.", "Keittiö menee kiinni 14.30-15.00", "Lounas 10.30-13.00"):
+            self.assertEqual(self.ajat(teksti), [], teksti)
+
+    def test_ilmoitukset(self):
+        for teksti in ("SULJETTU!", "KIINNi //// MAANANTAINA 28.12 AVOINNA NORMAALISTI 10-15",
+                       "suljettu yksityistilaisuuden vuoksi", "Ravintolamme on tänään suljettu.",
+                       "Olemme lomalla 21.12-6.1.2027, palaamme patojen ääreen 7.1.2027"):
+            self.assertEqual(viikot.ilmoitus(teksti), "Suljettu", teksti)
+        for teksti in ("HYVÄÄ JOULUA!", "HYVÄÄ JA RAUHALLISTA JOULUA   !!!!!!", "– Merry Christmas!",
+                       "..Sekä hyvää uutta vuotta! Nähdään jälleen torstaina 7.1.2027.",
+                       "Jouluaatto", "Joulupäivä", "Ei lounasbuffetia"):
+            self.assertEqual(viikot.ilmoitus(teksti), "Ei lounasta", teksti)
+        for teksti in ("Joululounas: mm. salaatteja, porkkanalaatikko", "Joulukinkkua", "Hyvää kanaa",
+                       "Vappulounas: nakit ja perunasalaatti", "Uunilohta"):
+            self.assertIsNone(viikot.ilmoitus(teksti), teksti)
+
+    def test_kaksi_viikkoa_samalla_sivulla(self):
+        # Hertan sivulla oli viikon 52 lisäksi "Perjantai 01.01"
+        paivat = scrape.normalisoi_paivat([
+            {"paiva": "Maanantai 21.12.", "ruoat": ["Lohta"]},
+            {"paiva": "Perjantai 01.01", "ruoat": ["HYVÄÄ UUTTA VUOTTA!"]}], self.VIITE)
+        self.assertEqual([(p["paiva"], p["viikko"]) for p in paivat],
+                         [("Maanantai", VKO52), ("Perjantai", VKO53)])
+
+    def test_paivamaaran_kirjoitusvirhe_ja_puuttuva_paivamaara(self):
+        paivat = scrape.normalisoi_paivat([
+            {"paiva": "Maanantai 21.12.", "ruoat": ["A"]}, {"paiva": "Tiistai 15.12.", "ruoat": ["B"]},
+            {"paiva": "Keskiviikko 23.12.", "ruoat": ["C"]}, {"paiva": "Torstai", "ruoat": ["D"]}],
+            self.VIITE)
+        self.assertEqual({p["viikko"] for p in paivat}, {VKO52})
+
+    def test_paivaotsikon_kirjoitusvirheet(self):
+        self.assertEqual(scrape.paivaotsikko("KESKIVIIKK0 23 .12."), "Keskiviikko 23 .12.")
+        self.assertEqual(scrape.paivaotsikko("TORSATI"), "Torstai")
+        self.assertIsNone(scrape.paivaotsikko("Tortillat"))
+        self.assertIsNone(scrape.paivaotsikko("Uunilohta ja perunoita"))
+
+
+class JouluviikonRegressio(unittest.TestCase):
+    """Virheet, joiden takia sivusto näytti väärän viikon ruokia."""
+
+    def lista(self, *nimet, ruoka="Vanhaa ruokaa"):
+        return [{"paiva": n, "ruoat": [f"{ruoka} {n}"]} for n in nimet]
+
+    def vanha(self, viikko=VKO51, **muut):
+        return {"nimi": "X", "viikko": viikko, "paivitetty": "2026-12-20T08:00:00+00:00",
+                "paivat": self.lista(*viikot.ARKIPAIVAT), **muut}
+
+    def test_lyhyt_uusi_viikko_kelpaa(self):
+        uusi = self.lista("Maanantai", "Tiistai", ruoka="Uutta")
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO52: uusi}}, self.vanha(), JOULU_TI)
+        self.assertEqual((rivi["viikko"], rivi["paivat"]), (VKO52, uusi))
+        self.assertNotIn("vanhentunut", rivi)
+        self.assertNotIn("ongelmat", rivi)
+
+    def test_saman_viikon_romahdus_on_yha_ongelma(self):
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO52: self.lista("Maanantai")}},
+                             self.vanha(VKO52), JOULU_TI)
+        self.assertEqual(len(rivi["paivat"]), 5)
+        self.assertTrue(rivi["vanhentunut"])
+
+    def test_ensi_viikon_lista_ei_syrjayta_kuluvaa(self):
+        ensi = self.lista(*viikot.ARKIPAIVAT, ruoka="Ensi viikon")
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO53: ensi}}, self.vanha(VKO52), JOULU_TI)
+        self.assertEqual(rivi["viikko"], VKO52)
+        self.assertIn("Vanhaa", rivi["paivat"][0]["ruoat"][0])
+        self.assertEqual(rivi["seuraava"], {"viikko": VKO53, "paivat": ensi})
+        # Viikon vaihtuessa ensi viikon lista siirtyy näkyviin vaikka haku epäonnistuisi
+        maanantai = JOULU_TI + timedelta(days=6)
+        rivi = laatu.yhdista({"nimi": "X", "paivat": []}, rivi, maanantai)
+        self.assertEqual((rivi["viikko"], rivi["paivat"]), (VKO53, ensi))
+
+    def test_viikoton_vanha_rivi_ei_jaa_vaaralle_viikolle(self):
+        vanha = self.vanha(); del vanha["viikko"]; vanha["paivitetty"] = "2026-12-22T06:00:00+00:00"
+        ensi = self.lista(*viikot.ARKIPAIVAT, ruoka="Ensi viikon")
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO53: ensi}}, vanha, JOULU_TI)
+        self.assertEqual(rivi["paivat"], [])
+        self.assertEqual(rivi["seuraava"]["viikko"], VKO53)
+
+    def test_ravintolan_oma_vanha_lista_ei_ole_haun_vika(self):
+        # Aito kotilounas näytti vielä tiistaina viikon 51 listaa
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO51: self.lista(*viikot.ARKIPAIVAT)}},
+                             self.vanha(), JOULU_TI)
+        self.assertEqual(rivi["viikko"], VKO51)
+        self.assertNotIn("ongelmat", rivi)
+        rivi = laatu.yhdista({"nimi": "X", "viikot": {VKO51: self.lista(*viikot.ARKIPAIVAT)}},
+                             self.vanha(), JOULU_TI + timedelta(days=30))
+        self.assertIn("viikkoa vanha", rivi["ongelmat"][0])
+
+    def test_pitka_joulumenu_kelpaa(self):
+        paivat = [{"paiva": "Maanantai", "ruoat": [f"Ruoka {i}" for i in range(30)]},
+                  {"paiva": "Tiistai", "ruoat": ["Asian Christmas: " + "possua, " * 30]}]
+        self.assertEqual(laatu.tarkista({"paivat": paivat}), [])
+
+    def test_mainosrivi_ei_hylkaa_listaa(self):
+        self.assertEqual(scrape.siivoa_ruoat(["Black fridayn tarjouksena buffetlounas 10€!", "Lohta 12,20€"]),
+                         ["Lohta"])
+
+    def test_suljettu_paiva(self):
+        self.assertEqual(scrape.siivoa_paiva({"paiva": "Perjantai", "ruoat": ["SULJETTU!", "Hyvää Uutta vuotta!"]}),
+                         {"paiva": "Perjantai", "ruoat": [], "suljettu": "Suljettu"})
+        # Ilmoitus ruokien seassa jää pois, ruoat jäävät
+        self.assertEqual(scrape.siivoa_paiva({"paiva": "Perjantai", "ruoat": ["Lohikiusaus", "Hyvää joulua!"]}),
+                         {"paiva": "Perjantai", "ruoat": ["Lohikiusaus"]})
+
+    def test_puuttuvat_paivat_suljetuiksi_sivun_tekstista(self):
+        ravintola = {"nimi": "X", "url": "https://x.fi"}
+        paivat = [{"paiva": "Maanantai", "ruoat": ["Lohta"], "viikko": VKO52},
+                  {"paiva": "Torstai", "ruoat": ["Joululounas"], "viikko": VKO52}]
+        with mock.patch.object(scrape, "hae_sivu", return_value="<p>Suljettu 23.12.-27.12.</p>"):
+            tulos = scrape.lisaa_sulkupaivat(ravintola, paivat, JOULU_TI)
+        viikko = scrape.jaa_viikoille(tulos, None, JOULU_TI)[VKO52]
+        self.assertEqual([(p["paiva"], p.get("suljettu")) for p in viikko],
+                         [("Maanantai", None), ("Keskiviikko", "Suljettu 23.12.–27.12."),
+                          ("Torstai", None), ("Perjantai", "Suljettu 23.12.–27.12.")])
+
+    def test_oskun_sulkuaika_vain_ruskosta(self):
+        osku = next(r for r in scrape.RAVINTOLAT if r["nimi"] == "Ravintola Osku")
+        teksti = osku["sulkuteksti"]("Osku Rusko\nSuljettu 23.-27.12.2026\nOsku Next\nSuljettu 23.12.2026-3.1.2027\n"
+                                     "Osku Linnavuori\nSuljettu 24.12.2026 – 6.1.2027")
+        ajat = viikot.sulkuajat(teksti, JOULU_TI.date())
+        self.assertEqual([(a.day, b.day) for a, b in ajat], [(23, 27)])
+
+    def test_sodexon_tyhja_vastaus_ei_kaada(self):
+        vastaus = mock.Mock(); vastaus.json.return_value = []
+        with mock.patch.object(scrape.requests, "get", return_value=vastaus):
+            self.assertEqual(scrape.scrape_sodexo(107), [])
+
+    def test_paivamaarattoman_listan_viikko(self):
+        paivat = self.lista(*viikot.ARKIPAIVAT)
+        vanha = self.vanha(VKO51)
+        self.assertEqual(scrape.arvaa_viikko(paivat, vanha, JOULU_TI), VKO51)     # ei muuttunut
+        uudet = self.lista(*viikot.ARKIPAIVAT, ruoka="Uutta")
+        self.assertEqual(scrape.arvaa_viikko(uudet, vanha, JOULU_TI), VKO52)      # vaihtui tiistaina
+        lauantai = JOULU_TI + timedelta(days=4)
+        self.assertEqual(scrape.arvaa_viikko(uudet, vanha, lauantai), VKO53)      # vaihtui viikonloppuna
+
+    def test_datatarkistus_hyvaksyy_suljetun_ja_vaatii_maanantain(self):
+        perus = {"alue": "A", "kategoria": 1, "url": "https://x.fi"}
+        rivit = [{**perus, "nimi": f"R{i}", "viikko": VKO52,
+                  "paivat": [{"paiva": "Maanantai", "ruoat": [], "suljettu": "Suljettu"}]}
+                 for i in range(tarkista_data.VAHIMMAIS_LISTALLISET)]
+        kirjoita = DataTarkistus().kirjoita
+        self.assertEqual(tarkista_data.tarkista(kirjoita({"paivitetty": "x", "ravintolat": rivit})), [])
+        rivit[0]["viikko"] = "2026-12-22"
+        self.assertEqual(len(tarkista_data.tarkista(kirjoita({"paivitetty": "x", "ravintolat": rivit}))), 1)
+
+
+class Aikaraja(unittest.TestCase):
+    def test_jumittunut_haku_keskeytyy(self):
+        with self.assertRaises(TimeoutError):
+            with scrape.aikaraja(0.05):
+                time.sleep(5)
+
+    def test_nopea_haku_ei_keskeydy(self):
+        with scrape.aikaraja(0.05):
+            pass
+        time.sleep(0.1)   # hälytys ei saa laueta lohkon jälkeen
+
+
 class Ravintolalista(unittest.TestCase):
     def test_idaho_poistettu(self):
         self.assertNotIn("Ravintola Idaho", [r["nimi"] for r in scrape.RAVINTOLAT])
@@ -600,7 +803,7 @@ class Laatutarkistus(unittest.TestCase):
     def test_roskarivit_ja_pituus(self):
         self.assertIn("rivi ei näytä ruoalta: Lounas 12,20 €",
                       laatu.tarkista({"paivat": [self.paiva(["Lounas 12,20 €"])]}, None))
-        pitka = "a" * 300
+        pitka = "a" * 600
         ongelmat = laatu.tarkista({"paivat": [self.paiva([pitka])]}, None)
         self.assertTrue(any("liian pitkä rivi" in o for o in ongelmat), ongelmat)
 
