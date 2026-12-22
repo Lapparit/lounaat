@@ -1,7 +1,7 @@
 name: Päivitä lounaat
 
 on:
-  # Kolme cron-ajoa eri yöajoilla. GitHub Actionsin cron viivästyy joskus
+  # Viisi cron-ajoa yöstä aamuun. GitHub Actionsin cron viivästyy joskus
   # tunteja ruuhka-aikana, varsinkin tasatuntien kohdalla — siksi käytetään
   # parittomia minuutteja ja useampaa ajoa, niin yksi yleensä onnistuu
   # nopeasti. Lounaat.json päivittyy vain kerran (myöhemmät ajot näkevät
@@ -11,6 +11,11 @@ on:
     - cron: "37 22 * * *"   # ~01:37 / 00:37 Suomen aikaa
     - cron: "37 0 * * *"    # ~03:37 / 02:37 Suomen aikaa
     - cron: "37 2 * * *"    # ~05:37 / 04:37 Suomen aikaa
+    # Arkiaamut: osa ravintoloista julkaisee listan vasta aamulla, ja osa
+    # palvelimista antaa välillä GitHubin koneille tyhjän sivun. Uusi ajo
+    # toiselta koneelta korjaa tilanteen ennen lounasta.
+    - cron: "13 4 * * 1-5"  # ~07:13 / 06:13 Suomen aikaa
+    - cron: "43 5 * * 1-5"  # ~08:43 / 07:43 Suomen aikaa
   # Voi myös ajaa käsin GitHubin web-käyttöliittymästä
   workflow_dispatch:
 

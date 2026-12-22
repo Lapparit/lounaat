@@ -4,6 +4,7 @@
 const PAIVAT = ["maanantai", "tiistai", "keskiviikko", "torstai", "perjantai", "lauantai", "sunnuntai"];
 const PAIVAT_LYHYT = ["Ma", "Ti", "Ke", "To", "Pe", "La", "Su"];
 const PAIVAT_NIMI = ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"];
+const PAIVALLE = ["maanantaille", "tiistaille", "keskiviikolle", "torstaille", "perjantaille", "lauantaille", "sunnuntaille"];
 // Ryhmien nimet — muokkaa vapaasti (kategoria-numero → otsikko)
 const RYHMAT = { 1: "Ryhmä 1", 2: "Ryhmä 2", 3: "Ryhmä 3" };
 const RYHMA_JARJESTYS = [1, 2, 3];
@@ -15,6 +16,8 @@ const SVG_TAHTI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.
 // ---------- Tila ----------
 const tila = {
   data: null,
+  ladattu: 0,        // milloin data haettiin (ms)
+  ensiViikko: false, // sunnuntaina näytetään jo ensi viikon listat
   paiva: null,       // 0-6
   alue: lueTallenne("alue", "kaikki"),
   haku: "",
@@ -39,8 +42,14 @@ function tanaanIndeksi() {
 function viikonMaanantai() {
   const d = new Date();
   d.setHours(0, 0, 0, 0);
-  d.setDate(d.getDate() - tanaanIndeksi());
+  d.setDate(d.getDate() - tanaanIndeksi() + (tila.ensiViikko ? 7 : 0));
   return d;
+}
+// Näytettävä viikko samassa muodossa kuin datassa: "2026-12-21"
+function viikkoTunnus() {
+  const d = viikonMaanantai();
+  const kaksi = n => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${kaksi(d.getMonth() + 1)}-${kaksi(d.getDate())}`;
 }
 function paivanPvm(idx) {
   const d = viikonMaanantai();
@@ -84,18 +93,28 @@ function turvallinenUrl(url) {
   const u = String(url || "").trim();
   return /^https?:\/\//i.test(u) ? u : "";
 }
-function onMenu(r) { return r.paivat && r.paivat.length > 0; }
+// Onko ravintolalla ylipäätään haettavaa listaa (muuten pelkkä linkki)?
+function onMenu(r) { return Boolean((r.paivat && r.paivat.length) || r.seuraava); }
+// Ravintolan päivät näytettävältä viikolta. Muun viikon ruokia ei näytetä
+// koskaan, koska ne olisivat väärän päivän kohdalla.
+function viikonPaivat(r) {
+  const viikko = viikkoTunnus();
+  if (r.paivat && r.paivat.length && (!r.viikko || r.viikko === viikko)) return r.paivat;
+  if (r.seuraava && r.seuraava.viikko === viikko) return r.seuraava.paivat;
+  return [];
+}
 function paivanTiedot(r, idx) {
-  return (r.paivat || []).find(p => paivanIndeksi(p.paiva) === idx) || null;
+  return viikonPaivat(r).find(p => paivanIndeksi(p.paiva) === idx) || null;
 }
 function paivanRuoat(r, idx) {
   const p = paivanTiedot(r, idx);
-  return p ? p.ruoat : null;
+  return p && p.ruoat.length ? p.ruoat : null;
 }
+function onRuokaa(r) { return viikonPaivat(r).some(p => p.ruoat.length); }
 
 // ---------- Renderöinti ----------
 function rendoiPaivaSirut() {
-  const idx = tanaanIndeksi();
+  const idx = tila.ensiViikko ? -1 : tanaanIndeksi();
   const onLauantai = tila.data.ravintolat.some(r => paivanRuoat(r, 5));
   const nakyvat = onLauantai ? [0, 1, 2, 3, 4, 5] : [0, 1, 2, 3, 4];
   document.getElementById("paivat").innerHTML = nakyvat.map(i => `
@@ -124,7 +143,9 @@ function rendoiIlmoitus() {
   const el = document.getElementById("ilmoitus");
   const idx = tanaanIndeksi();
   const viestit = [];
-  if (idx >= 5) {
+  if (tila.ensiViikko) {
+    viestit.push("Näytetään ensi viikon listat. Loput listat päivittyvät maanantaiaamuna.");
+  } else if (idx >= 5) {
     viestit.push("Viikonloppu: näytetään kuluneen viikon listat. Uudet listat päivittyvät maanantaiaamuna.");
   }
   const paivitetty = new Date(tila.data.paivitetty);
@@ -178,13 +199,15 @@ function rendoiKortti(r, q) {
   const suosikki = tila.suosikit.has(r.nimi);
   const ruoat = paivanRuoat(r, tila.paiva);
   const linkkiVain = !onMenu(r);
+  const tiedot = paivanTiedot(r, tila.paiva);
 
   const tahti = `
     <button type="button" class="tahti" data-suosikki="${escapoi(r.nimi)}"
             aria-pressed="${suosikki}" aria-label="${suosikki ? "Poista suosikeista" : "Lisää suosikiksi"}: ${escapoi(r.nimi)}"
             title="${suosikki ? "Poista suosikeista" : "Lisää suosikiksi"}">${SVG_TAHTI}</button>`;
 
-  const vanhaMerkki = r.vanhentunut
+  // Merkki vain kun näkyvissä on ruokia, joita ei saatu tarkistettua uudelleen
+  const vanhaMerkki = r.vanhentunut && ruoat
     ? `<span class="vanha" title="Lista ei päivittynyt viimeisimmässä haussa — tarkista ravintolan sivu">
          Ei päivittynyt${r.paivitetty ? " " + paivamaara(r.paivitetty) : ""}</span>`
     : "";
@@ -210,17 +233,22 @@ function rendoiKortti(r, q) {
       ? `<a class="linkkinappi" href="${escapoi(url)}" target="_blank" rel="noopener noreferrer">Avaa lounaslista ${SVG_ULOS}</a>`
       : "");
   } else if (ruoat) {
-    const tiedot = paivanTiedot(r, tila.paiva);
     const sisus = tiedot.osastot && tiedot.osastot.length
       ? rendoiOsastot(tiedot.osastot, q)
       : rendoiRuoat(ruoat, q);
     sisalto = `<ul class="ruoat">${sisus}</ul>`;
+  } else if (tiedot && tiedot.suljettu) {
+    sisalto = `<p class="huom suljettu">${escapoi(tiedot.suljettu)}</p>`;
+  } else if (!onRuokaa(r) && !tila.ensiViikko && r.seuraava && r.seuraava.paivat.some(p => p.ruoat.length)) {
+    sisalto = `<p class="huom">Tämän viikon lista ei ole saatavilla. Ravintola näyttää jo ensi viikon listaa.</p>`;
+  } else if (!onRuokaa(r)) {
+    sisalto = `<p class="huom">${tila.ensiViikko ? "Ensi" : "Tämän"} viikon listaa ei ole vielä julkaistu.</p>`;
   } else {
-    sisalto = `<p class="huom">Ei listaa ${PAIVAT_NIMI[tila.paiva].toLowerCase().replace(/i$/, "ille").replace(/o$/, "olle")}.</p>`;
+    sisalto = `<p class="huom">Ei listaa ${PAIVALLE[tila.paiva]}.</p>`;
   }
 
   return `
-    <article class="kortti${linkkiVain ? " tiivis" : ""}" data-nimi="${escapoi(r.nimi)}">
+    <article class="kortti${ruoat ? "" : " tiivis"}" data-nimi="${escapoi(r.nimi)}">
       <div class="kortti-ylä">
         <h3>${url
           ? `<a href="${escapoi(url)}" target="_blank" rel="noopener noreferrer">${korosta(r.nimi, q)}</a>`
@@ -245,8 +273,10 @@ function suodata(ravintolat) {
 }
 
 function jarjesta(lista) {
-  // Suosikit ensin, sitten listalliset, sitten linkkiravintolat; aakkosissa
-  const arvo = r => (tila.suosikit.has(r.nimi) ? 0 : 2) + (onMenu(r) ? 0 : 1);
+  // Suosikit ensin; sen jälkeen ne joilla on valitun päivän ruokalista,
+  // sitten suljetut ja listattomat, viimeisenä pelkät linkit; aakkosissa
+  const arvo = r => (tila.suosikit.has(r.nimi) ? 0 : 3)
+    + (paivanRuoat(r, tila.paiva) ? 0 : onMenu(r) ? 1 : 2);
   return [...lista].sort((a, b) => arvo(a) - arvo(b) || a.nimi.localeCompare(b.nimi, "fi"));
 }
 
@@ -370,22 +400,48 @@ function asetaYlosNappi() {
 }
 
 // ---------- Käynnistys ----------
+async function haeData() {
+  const r = await fetch("lounaat.json?t=" + Date.now());
+  if (!r.ok) throw new Error("Ei löytynyt: " + r.status);
+  tila.data = await r.json();
+  tila.ladattu = Date.now();
+  document.getElementById("paivitetty").textContent = muotoileAika(tila.data.paivitetty);
+}
+
+function valitseOletuspaiva() {
+  // Arkena tämä päivä. Lauantaina lauantai, jos jollain on lista. Muuten
+  // viikonloppuna ensi viikon maanantai, kun ensi viikon listoja on jo tullut.
+  const idx = tanaanIndeksi();
+  tila.ensiViikko = false;
+  tila.paiva = idx;
+  if (idx <= 4) return;
+  if (idx === 5 && tila.data.ravintolat.some(x => paivanRuoat(x, 5))) return;
+  tila.ensiViikko = true;
+  const listoja = tila.data.ravintolat.filter(onRuokaa).length;
+  if (listoja < 3) tila.ensiViikko = false;
+  tila.paiva = 0;
+}
+
+// Puhelimessa sivu jää usein auki taustalle. Kun siihen palataan, haetaan
+// tuore data, jos päivä on vaihtunut tai edellisestä hausta on yli puoli tuntia.
+async function virkista() {
+  if (document.visibilityState !== "visible" || !tila.data) return;
+  const uusiPaiva = new Date(tila.ladattu).toDateString() !== new Date().toDateString();
+  if (!uusiPaiva && Date.now() - tila.ladattu < 30 * 60 * 1000) return;
+  try { await haeData(); } catch (e) { if (!uusiPaiva) return; }
+  if (uusiPaiva) valitseOletuspaiva();
+  rendoiKaikki();
+}
+
 async function lataa() {
   try {
-    const r = await fetch("lounaat.json?t=" + Date.now());
-    if (!r.ok) throw new Error("Ei löytynyt: " + r.status);
-    tila.data = await r.json();
-
-    document.getElementById("paivitetty").textContent = muotoileAika(tila.data.paivitetty);
-
-    // Oletuspäivä: tänään arkena; lauantaina la jos listaa, muuten maanantai
-    const idx = tanaanIndeksi();
-    const onLauantai = tila.data.ravintolat.some(x => paivanRuoat(x, 5));
-    tila.paiva = idx <= 4 ? idx : (idx === 5 && onLauantai ? 5 : 0);
-
+    await haeData();
+    valitseOletuspaiva();
     asetaTapahtumat();
     asetaYlosNappi();
     rendoiKaikki();
+    document.addEventListener("visibilitychange", virkista);
+    window.addEventListener("pageshow", virkista);
   } catch (e) {
     document.getElementById("lista").innerHTML =
       `<p class="tyhja">Virhe ladattaessa: ${escapoi(e.message)}<br>

@@ -6,6 +6,7 @@ Automaattisesti päivittyvä HTML-sivu joka näyttää Hervannan ravintoloiden l
 
 - `scrape.py` — Python-scripti joka käy hakemassa lounaslistat
 - `laatu.py` — Tarkistaa haetun datan ja päättää julkaistaanko se
+- `viikot.py` — Päättelee mille viikolle lista kuuluu ja milloin ravintola on suljettu
 - `tarkista_data.py` — Varmistaa että `lounaat.json` on rakenteeltaan ehjä
 - `test_scrape.py` — Testit, jotka ajetaan jokaisesta muutoksesta
 - `lounaat.json` — Tallennettu data (luodaan ensimmäisen ajon jälkeen)
@@ -91,7 +92,7 @@ Voi mennä 5-10 minuuttia ennen kuin sivu on saatavilla ensimmäisen kerran.
 
 ## Mitä jatkossa?
 
-- **Joka yö** GitHub Actions ajaa scriptin automaattisesti ja päivittää lounaat
+- **Joka yö ja arkiaamu** GitHub Actions ajaa scriptin automaattisesti ja päivittää lounaat
 - Sivu päivittyy itsestään
 - **Et joudu tekemään mitään** ellei jonkin ravintolan sivu muutu — ja silloinkin
   saat siitä automaattisen ilmoituksen (katso "Automaattinen laadunvalvonta")
@@ -101,15 +102,21 @@ Voi mennä 5-10 minuuttia ennen kuin sivu on saatavilla ensimmäisen kerran.
 Ravintoloiden sivut muuttuvat aika ajoin, ja silloin jokin scraperi lakkaa
 toimimasta. Tämä hoituu ilman että sinun tarvitsee seurata mitään:
 
-1. **Sivusto ei mene tyhjäksi.** Jos ravintolan lista näyttää rikkinäiseltä
+1. **Väärän viikon ruokia ei näytetä.** Jokaisella listalla on tieto siitä,
+   mille viikolle se kuuluu. Jos ravintola ei ole vielä julkaissut tämän viikon
+   listaa, kortissa lukee niin. Jos ravintola julkaisee ensi viikon listan
+   etukäteen, se tulee näkyviin vasta viikon vaihtuessa.
+2. **Sulkuajat tunnistetaan.** "Suljettu 23.12.–6.1." ja "Hyvää joulua!" näkyvät
+   ilmoituksina, eivät ruokina. Lyhyt pyhäviikon lista ei ole virhe.
+3. **Sivusto ei mene tyhjäksi.** Jos ravintolan lista näyttää rikkinäiseltä
    (tyhjä, sama teksti joka päivälle, hintoja tai yhteystietoja ruokien
    seassa, poikkeuksellisen pitkiä rivejä), edellisen onnistuneen haun lista
-   jää näkyviin. Kortissa lukee silloin "Ei päivittynyt" ja päivämäärä.
-2. **Saat ilmoituksen.** Jos sama ravintola on rikki yli 60 tuntia, GitHub
+   jää näkyviin saman viikon loppuun. Kortissa lukee silloin "Ei päivittynyt" ja päivämäärä.
+4. **Saat ilmoituksen.** Jos sama ravintola on rikki yli 60 tuntia, GitHub
    avaa automaattisesti issuen "Scraper rikki: <ravintola>". Sähköposti tulee
    GitHubin omista ilmoituksista. Yksi issue per ravintola — samasta viasta ei
    tule uutta viestiä joka aamu. Kun lista toimii taas, issue sulkeutuu itse.
-3. **Rikkinäinen muutos ei pääse sivustolle.** Jokaisesta pull requestista ja
+5. **Rikkinäinen muutos ei pääse sivustolle.** Jokaisesta pull requestista ja
    main-haaran pushista ajetaan testit ja `lounaat.json`:n rakennetarkistus.
 
 Viikonloppu ei laukaise hälytystä: osa lähteistä julkaisee uuden viikon listan
@@ -190,7 +197,7 @@ Tämä on melko todennäköistä — jokainen ravintolasivu on erilainen ja niid
 
 ## Tämän hetkinen tila ravintoloittain
 
-Tila tarkistettu 13.9.2026 GitHub Actions -lokeista ja tallennetusta datasta:
+Tila tarkistettu 22.12.2026 vertaamalla dataa ravintoloiden omiin sivuihin:
 
 | Ravintola | Tila | Lähde |
 |-----------|------|-------|

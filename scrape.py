@@ -10,10 +10,12 @@ ennen tallennusta — sivun JavaScript hoitaa loput.
 Käyttö: python scrape.py
 """
 
+import difflib
 import json
 import re
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+from html import unescape
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
@@ -21,6 +23,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import laatu
+import viikot
 
 TIMEOUT = 25
 # Jos ravintolan haku tuottaa tyhjän tuloksen vaikka edellisessä ajossa oli
@@ -203,20 +206,63 @@ def normalisoi_paiva(teksti: str) -> str:
     return teksti.strip()
 
 
-def normalisoi_paivat(paivat: list[dict]) -> list[dict]:
-    """Normalisoi listan päivien nimet ja järjestä ma-pe."""
-    tulos = []
-    nahdyt = set()
+def paivaotsikko(rivi: str) -> str | None:
+    """
+    Onko rivi päiväotsikko ("MAANANTAI", "TIISTAI 22 .12.")? Sietää
+    kirjoitusvirheet kuten "KESKIVIIKK0" (nolla) ja "TORSATI".
+    Palauttaa otsikon oikein kirjoitettuna päivämäärineen, muuten None.
+    """
+    m = re.fullmatch(r"([A-Za-zÄÖäö0-9]{6,13})\s*((?:\d{1,2}\s*\.\s*\d{1,2}\s*\.?\s*(?:\d{4})?)?):?",
+                     rivi.strip())
+    if not m:
+        return None
+    osuma = difflib.get_close_matches(m[1].lower().replace("0", "o"),
+                                      [n.lower() for n in PAIVA_NIMET], n=1, cutoff=0.85)
+    return f"{osuma[0].capitalize()} {m[2]}".strip() if osuma else None
+
+
+def normalisoi_paivat(paivat: list[dict], viite: date | None = None) -> list[dict]:
+    """
+    Normalisoi päivien nimet, selvittää mille viikolle kukin päivä kuuluu ja
+    järjestää ne. Viikko saadaan päivän omasta päivämäärästä ("Maanantai
+    21.12.") tai scraperin listan otsikosta lukemasta "viikko"-kentästä.
+    Päivämäärätön päivä kuuluu samalle viikolle kuin listan muut päivät.
+    """
+    viite = viite or viikot.tanaan(datetime.now(timezone.utc))
+    rivit = []
     for p in paivat:
         nimi = normalisoi_paiva(p.get("paiva", ""))
-        if nimi and nimi in PAIVA_NIMET and nimi not in nahdyt:
-            nahdyt.add(nimi)
-            uusi = {"paiva": nimi, "ruoat": p.get("ruoat", [])}
-            if p.get("osastot"):
-                uusi["osastot"] = p["osastot"]
-            tulos.append(uusi)
-    # Järjestä ma-pe
-    tulos.sort(key=lambda p: PAIVA_NIMET.index(p["paiva"]))
+        if nimi not in PAIVA_NIMET:
+            continue
+        pv = viikot.tulkitse_pvm(p["paiva"], viite)
+        varma = bool(pv) and pv.weekday() == PAIVA_NIMET.index(nimi)
+        viikko = viikot.maanantai(pv).isoformat() if pv else p.get("viikko")
+        rivit.append((nimi, viikko, varma, p))
+
+    # Jos päivämäärä ja viikonpäivä ovat ristiriidassa (kirjoitusvirhe) tai
+    # päivämäärä puuttuu, luotetaan viikkoon jota useimmat päivät osoittavat.
+    varmat = [v for _, v, varma, _ in rivit if varma] or [v for _, v, _, _ in rivit if v]
+    yleisin = max(varmat, key=varmat.count) if varmat else None
+
+    yleisimman_paivat = {n for n, v, _, _ in rivit if v == yleisin}
+
+    tulos = []
+    nahdyt = set()
+    for nimi, viikko, varma, p in rivit:
+        # Yksittäinen vanha päivämäärä on jäänyt ravintolalta päivittämättä
+        unohtunut = viikko and yleisin and viikko < yleisin and nimi not in yleisimman_paivat
+        if not varma or unohtunut:
+            viikko = yleisin
+        if (nimi, viikko) in nahdyt:
+            continue
+        nahdyt.add((nimi, viikko))
+        uusi = {"paiva": nimi, "ruoat": p.get("ruoat", [])}
+        if p.get("osastot"):
+            uusi["osastot"] = p["osastot"]
+        if viikko:
+            uusi["viikko"] = viikko
+        tulos.append(uusi)
+    tulos.sort(key=lambda p: (p.get("viikko", ""), PAIVA_NIMET.index(p["paiva"])))
     return tulos
 
 
@@ -280,9 +326,25 @@ def _siivoa_ruoka_kerran(rivi: str) -> str | None:
     # Huomautukset ("HUOM! Lounas tänään klo 10.30-13.00!") eivät ole ruokia
     if re.match(r"^huom\b", s, flags=re.I):
         return None
-    # Pelkkä päivämäärä ("21.9.") on otsikon jäänne
-    if re.fullmatch(r"\d{1,2}\.\d{1,2}\.?(\d{2,4})?", s):
+    # Samat selitteet toisin päin: "Gluteeniton=G"
+    if re.fullmatch(r"\w+\s*=\s*[A-Za-z]{1,3}", s):
         return None
+    # Pelkkä päivämäärä tai viikko on otsikon jäänne ("21.9.", "VKO 51",
+    # "TO-LA 24.-26.12."), samoin rivi jossa ei ole yhtään kirjainta ("____")
+    if re.fullmatch(r"(?:(?:ma|ti|ke|to|pe|la|su)\b[\s–-]*)*[\d.\s–-]+", s, flags=re.I):
+        return None
+    if re.fullmatch(r"(?:vko|viikko)\s*\d+\W*", s, flags=re.I) or re.fullmatch(r"[\W_]+", s):
+        return None
+    # Hinnat, linkit ja yhteystiedot (kampanja- ja infotekstiä, ei ruokaa).
+    # Hinta rivin lopussa on tavallinen, se poistetaan alempana.
+    if re.search(r"https?:|www\.|\bpuh\.|@|€\s*!", s, flags=re.I):
+        return None
+
+    # Roikkuva kaksoispiste etuliitteen jäljiltä: ": Uuniomenarahkaa"
+    s = re.sub(r"^:\s*", "", s)
+    # "kalaa VL – saatavana gluteeniton vaihtoehto", "*niin kauan kuin tuotetta riittää"
+    s = re.sub(r"\s*[–-]\s*saatavana\b.*$", "", s, flags=re.I)
+    s = re.sub(r"\s*\*\s*niin kauan kuin\b.*$", "", s, flags=re.I)
 
     # 1) Poista hinnat: "á 2,30 €", "8,90e", "1,50€/kpl", "12,20€", "10€"
     # Numero (mahdollisella desimaalilla) + e/E/€ + mahdollinen suffiksi.
@@ -315,6 +377,9 @@ def _siivoa_ruoka_kerran(rivi: str) -> str | None:
         # "(SAA VEG dippi keittiöstä)" = saatavuustieto, ei ruokaa
         if re.match(r"^saa\b", sisus, flags=re.I):
             return " "
+        # "Delisalaatti (kala)": sulut kertovat mitä salaatissa on
+        if re.search(r"salaatti\s*$", m.string[:m.start()], re.I) and re.fullmatch(r"[a-zäö]{4,}", sisus):
+            return m.group(0)
         # Jaa pilkuilla ja välilyönneillä
         osat = re.split(r"[,\s/]+", sisus.lower())
         osat = [o.strip().rstrip(".") for o in osat if o.strip()]
@@ -365,16 +430,19 @@ def _siivoa_ruoka_kerran(rivi: str) -> str | None:
     # 4b) Välilyönnillä erotetut LYHYET (1-3 merkkiä), vähintään 2 peräkkäin
     #     Esim. "l g k", "M G", "A, L M G" (loppupätkä)
     s = re.sub(
-        r"\s+[A-Za-zÄÖäö]{1,3}(?:\s+[A-Za-zÄÖäö]{1,3}){1,}\s*$",
+        r"\s+(?!BBQ\b)[A-Za-zÄÖäö]{1,3}(?:\s+[A-Za-zÄÖäö]{1,3}){1,}\s*$",
         "",
         s,
     )
     # 4c) Yksittäinen isokirjaiminen koodi tai "Veg"/"Kasvis" lopussa
-    s = re.sub(r"\s+[A-ZÄÖ]{1,4}\s*$", "", s)
+    s = re.sub(r"\s+(?!BBQ\s*$)[A-ZÄÖ]{1,4}\s*$", "", s)
     # Pienellä kirjoitettu yksittäinen koodi lopussa: "Muikkuja l", "Pangasius g"
     s = re.sub(r"\s+[lgmv]\s*$", "", s)
     s = re.sub(r"\s+[Vv]eg\.?\s*$", "", s)
     s = re.sub(r"(?:\s+KASVIS|,\s*[Kk]asvis)\s*$", "", s)
+    # 4d) Koodit keskellä riviä: "pastaa L,G ja kasviksia M,G, riisiä"
+    koodi = r"(?:VEG|Veg|VL|V|L|G|M)"
+    s = re.sub(rf"(?<=[\w)])\s+{koodi}(?:\s*,\s*{koodi}\b)*(?=\s|,(?!\s*{koodi}\b))", "", s)
 
     # Siisti välilyönnit
     s = re.sub(r"\s+", " ", s).strip()
@@ -543,23 +611,43 @@ def osastot_etuliitteista(rivit: list[str], oletus: str = "Lounas") -> list[dict
 
 
 def siivoa_paiva(p: dict) -> dict | None:
-    """Siivoaa päivän ruoat (ja osastot). Palauttaa None jos mitään ei jää."""
+    """
+    Siivoaa päivän ruoat (ja osastot). Ilmoitukset ("Suljettu", "Hyvää
+    joulua!") erotetaan ruoista: jos päivällä ei ole muuta, se merkitään
+    suljetuksi. Palauttaa None jos mitään ei jää.
+    """
+    ilmoitukset: list[str] = []
+
+    def ruokarivit(rivit: list[str]) -> list[str]:
+        tulos = []
+        for r in rivit:
+            teksti = viikot.ilmoitus(r)
+            if teksti:
+                ilmoitukset.append(teksti)
+            else:
+                tulos.append(r)
+        return siivoa_ruoat(tulos)
+
+    pohja = {"paiva": p["paiva"]}
+    loppu = {"viikko": p["viikko"]} if p.get("viikko") else {}
+    osastot = []
     if p.get("osastot"):
-        osastot = []
         for o in p["osastot"]:
-            puhtaat = siivoa_ruoat(o.get("ruoat", []))
+            puhtaat = ruokarivit(o.get("ruoat", []))
             if puhtaat:
                 osastot.append({"nimi": o.get("nimi", ""), "ruoat": puhtaat})
-        if not osastot:
-            return None
         ruoat = [r for o in osastot for r in o["ruoat"]]
-        if len(osastot) == 1 and not osastot[0]["nimi"]:
-            return {"paiva": p["paiva"], "ruoat": ruoat}
-        return {"paiva": p["paiva"], "ruoat": ruoat, "osastot": osastot}
-    puhtaat = siivoa_ruoat(p.get("ruoat", []))
-    if not puhtaat:
-        return None
-    return {"paiva": p["paiva"], "ruoat": puhtaat}
+    else:
+        ruoat = ruokarivit(p.get("ruoat", []))
+
+    if not ruoat:
+        if not ilmoitukset:
+            return None
+        teksti = "Suljettu" if "Suljettu" in ilmoitukset else ilmoitukset[0]
+        return {**pohja, "ruoat": [], "suljettu": teksti, **loppu}
+    if osastot and not (len(osastot) == 1 and not osastot[0]["nimi"]):
+        return {**pohja, "ruoat": ruoat, "osastot": osastot, **loppu}
+    return {**pohja, "ruoat": ruoat, **loppu}
 
 
 # =====================================================
@@ -585,38 +673,46 @@ def scrape_speakeasy() -> list[dict]:
     # joten rivit kootaan <br>- ja lohkorajojen mukaan, ei span-rajojen.
     teksti = teksti_riveina(soup.body or soup)
 
-    paivat_nimet = ["MAANANTAI", "TIISTAI", "KESKIVIIKKO", "TORSTAI", "PERJANTAI"]
-    palat = re.split(r"(" + "|".join(paivat_nimet) + r")", teksti)
-
     paivat = []
-    nykyinen = None
-    for pala in palat:
-        pala = pala.strip()
-        if pala in paivat_nimet:
-            nykyinen = pala
-        elif nykyinen:
-            rivit = [siivoa(r) for r in pala.split("\n") if r.strip()]
-            ruoat = []
-            otsikko = ""
-            for rivi in rivit:
-                # Allergeeniselite ("L = laktoositon", "G=gluteeniton")
-                # tai à la carte -osio päättää päivän listan
-                if re.match(r"^[A-Za-zÄÖäö]{1,4}\s*=", rivi) or rivi == "Texas Pete Burger":
-                    break
-                if len(rivi) < 4:
-                    continue
-                # "SPEAKEASYN LOHIBUFFET (L)" → päivän buffetin nimi väliotsikoksi
-                if "BUFFET" in rivi.upper() and rivi.upper() == rivi.upper() and len(rivi) < 40 \
-                        and re.sub(r"[^A-Za-zÄÖÅäöå]", "", rivi).isupper():
-                    otsikko = re.sub(r"\s*\(.*$", "", rivi).strip().capitalize()
-                    continue
-                ruoat.append(rivi)
-            if ruoat:
-                if otsikko:
-                    paivat.append(paiva_osastoista(nykyinen, [osasto(otsikko, ruoat[:6])]))
-                else:
-                    paivat.append({"paiva": nykyinen, "ruoat": ruoat[:6]})
-            nykyinen = None
+    nykyinen: str | None = None
+    ruoat: list[str] = []
+    otsikko = ""
+
+    def lopeta_paiva():
+        nonlocal nykyinen, ruoat, otsikko
+        if nykyinen and ruoat:
+            if otsikko:
+                paivat.append(paiva_osastoista(nykyinen, [osasto(otsikko, ruoat[:6])]))
+            else:
+                paivat.append({"paiva": nykyinen, "ruoat": ruoat[:6]})
+        nykyinen, ruoat, otsikko = None, [], ""
+
+    for raaka in teksti.split("\n"):
+        rivi = siivoa(raaka)
+        paiva = paivaotsikko(rivi)
+        if paiva:
+            lopeta_paiva()
+            nykyinen = paiva
+            continue
+        if not nykyinen or len(rivi) < 4:
+            continue
+        # Päivämäärä voi olla omalla rivillään päivän nimen alla
+        if not ruoat and re.fullmatch(r"\d{1,2}\s*\.\s*\d{1,2}\s*\.?", rivi):
+            nykyinen = f"{nykyinen} {rivi}"
+            continue
+        # Allergeeniselite ("L = laktoositon", "Gluteeniton=G"), erotinviiva
+        # tai à la carte -osio päättää viikon listan
+        if re.match(r"^[A-Za-zÄÖäö]{1,12}\s*=", rivi) or rivi.startswith("___") \
+                or rivi == "Texas Pete Burger":
+            lopeta_paiva()
+            continue
+        # "SPEAKEASYN LOHIBUFFET (L)" → päivän buffetin nimi väliotsikoksi
+        if "BUFFET" in rivi.upper() and len(rivi) < 40 \
+                and re.sub(r"\(.*$|[^A-Za-zÄÖÅäöå]", "", rivi).isupper():
+            otsikko = re.sub(r"\s*\(.*$", "", rivi).strip().capitalize()
+            continue
+        ruoat.append(rivi)
+    lopeta_paiva()
     return paivat
 
 
@@ -649,7 +745,11 @@ def _parsi_lounastaja(data: dict) -> list[dict]:
     viikko = ((data or {}).get("data") or {}).get("week") or {}
     paivat = []
     for day in viikko.get("days", []):
-        if day.get("isHidden") or day.get("isClosed"):
+        if day.get("isHidden"):
+            continue
+        if day.get("isClosed"):
+            paivat.append({"paiva": day.get("dateString") or (day.get("dayName") or {}).get("fi", ""),
+                           "ruoat": ["Suljettu"]})
             continue
         keitto, lounas_, kasvis = [], [], []
         for lounas in day.get("lunches", []):
@@ -987,7 +1087,13 @@ def scrape_sodexo(rajapinta_id: int) -> list[dict]:
     except Exception as e:
         print(f"  ! Sodexo {rajapinta_id} virhe: {e}")
         return []
+    if not isinstance(data, dict):
+        # Loman aikana rajapinta palauttaa tyhjän listan "[]"
+        print(f"  [Sodexo {rajapinta_id}] Ei listaa tälle viikolle")
+        return []
 
+    viikko = viikot.viikko_otsikosta(data.get("timeperiod") or "",
+                                     viikot.tanaan(datetime.now(timezone.utc)))
     paivat = []
     for paiva in data.get("mealdates", []):
         osastot: list[dict] = []
@@ -1005,7 +1111,7 @@ def scrape_sodexo(rajapinta_id: int) -> list[dict]:
                 osastot.append(kohde)
             kohde["ruoat"].append(nimi)
         if osastot:
-            paivat.append(paiva_osastoista(paiva.get("date", ""), osastot))
+            paivat.append({**paiva_osastoista(paiva.get("date", ""), osastot), "viikko": viikko})
     return paivat
 
 
@@ -1079,10 +1185,19 @@ def scrape_hermian_farmi() -> list[dict]:
         "Miltä maistui",
     )
 
+    # Listan otsikko: "21. – 25.12.2026 Lounas – viikko 52"
+    otsikko = re.search(r"(?:[\d.\s–-]{8,30})?\bLounas\s*[–-]\s*viikko\s+\d+",
+                        siivoa(soup.get_text(" ")), re.I)
+    viikko = viikot.viikko_otsikosta(otsikko.group(0) if otsikko else "",
+                                     viikot.tanaan(datetime.now(timezone.utc)))
+
     paivat = []
     for eng, fi in paivat_kaannos.items():
         panel = soup.find(id=f"panel-{eng}")
         if not panel:
+            continue
+        if "tabpanel--closed" in (panel.get("class") or []):
+            paivat.append({"paiva": fi, "ruoat": ["Suljettu"], "viikko": viikko})
             continue
         osastot: list[dict] = []
         for h5 in panel.find_all("h5"):
@@ -1126,7 +1241,7 @@ def scrape_hermian_farmi() -> list[dict]:
                 osastot.append(osasto(ryhma_nimi, ruoat[:8]))
 
         if osastot:
-            paivat.append(paiva_osastoista(fi, osastot))
+            paivat.append({**paiva_osastoista(fi, osastot), "viikko": viikko})
 
     return paivat
 
@@ -1243,6 +1358,11 @@ def _parsi_munkki_teksti(teksti: str) -> list[dict]:
                       "PERJANTAI")
     NIMET_NORM = {p: p.capitalize() for p in PAIVA_NIMET_TR}
 
+    # Kuvan otsikko "VIIKKO 53" — lista vaihtuu usein jo edellisen viikon lopulla
+    viikko = viikot.viikko_otsikosta(
+        " ".join(re.findall(r"viikko\s*\d{1,2}\b", teksti, re.I)[:1]),
+        viikot.tanaan(datetime.now(timezone.utc)))
+
     paivat_dict: dict[str, list[str]] = {}
     nykyinen: str | None = None
 
@@ -1274,7 +1394,9 @@ def _parsi_munkki_teksti(teksti: str) -> list[dict]:
         # Esim. ". Lihakeitto" → "Lihakeitto", "L. SULJETTU!" → "SULJETTU!"
         import re as _re
         rivi = _re.sub(r"^[^A-Za-zÄÖÅäöå0-9]+", "", rivi)
-        rivi = _re.sub(r"^[A-Za-zÄÖÅäöå]\.\s+", "", rivi)
+        rivi = _re.sub(r"^[A-Za-zÄÖÅäöå]\.?\s+(?=[A-ZÄÖÅ])", "", rivi)
+        # Epäonnistuneesti luettu "L,G" ja muut irtomerkit rivin lopussa
+        rivi = _re.sub(r"\s+(?:[|\[\]{}]\S{0,3}|\W+)\s*$", "", rivi)
         rivi = rivi.strip()
 
         # Suodatetaan roskat: lyhyet (<5 merkkiä) tai erikoismerkkejä täynnä
@@ -1303,6 +1425,8 @@ def _parsi_munkki_teksti(teksti: str) -> list[dict]:
                 paivat.append(paiva_osastoista(p, [osasto("Keitto", keitot), osasto("Lounas", muut)]))
             else:
                 paivat.append({"paiva": p, "ruoat": rivit})
+            if viikko:
+                paivat[-1]["viikko"] = viikko
     return paivat
 
 
@@ -1338,7 +1462,7 @@ def scrape_ruskon_helmi() -> list[dict]:
         if nykyinen_paiva and len(teksti) > 3 and len(teksti) < 150:
             ohita = ["lounasruokien", "tilaa", "munkit", "kotiruoka", "lounas:",
                      "keittolounas", "puh.", "ruskon helmi", "vapuksi",
-                     "tervetuloa", "take away"]
+                     "tervetuloa", "take away", "sopimusasiakka"]
             if any(o in teksti.lower() for o in ohita):
                 continue
             if teksti not in nykyiset_ruoat:
@@ -1556,7 +1680,12 @@ def _parsi_aito_html(soup: BeautifulSoup) -> list[dict]:
             paivat.append(paiva_osastoista(nykyinen, osastot_etuliitteista(ruoat[:8])))
         nykyinen, ruoat = None, []
 
-    for el in soup.find_all(["p", "li", "h2", "h3", "h4"]):
+    def on_rivi(tag) -> bool:
+        # Keittiön salaatti on omassa laatikossaan: <div class="salad">Keittiöstä: …
+        return tag.name in ("p", "li", "h2", "h3", "h4") or (
+            tag.name == "div" and "salad" in (tag.get("class") or []))
+
+    for el in soup.find_all(on_rivi):
         # Sisäkkäiset elementit (li > p) tuottaisivat duplikaatteja
         if el.find(["p", "li"]):
             continue
@@ -1751,9 +1880,17 @@ def scrape_caffitella() -> list[dict]:
             if rivi:
                 rivit.append(rivi)
 
+    # Otsikko "Päivämäärä: 21.-23.12 ... Viikkonumero: 52" ennen ensimmäistä päivää
+    alku = next((i for i, t in enumerate(rivit) if t.lower().startswith("maanantai")), len(rivit))
+    viikko = viikot.viikko_otsikosta(" ".join(rivit[:alku]),
+                                     viikot.tanaan(datetime.now(timezone.utc)))
+
     for teksti in rivit:
         if len(teksti) > 200:
             continue
+        # "TO-LA 24.-26.12." + "Ei lounasbuffetia": usean päivän ilmoitus päättää listan
+        if nykyinen_paiva and re.match(r"^(ma|ti|ke|to|pe)\s*[–-]\s*(ti|ke|to|pe|la|su)\b", teksti, re.I):
+            break
         on_paiva = False
         valmis = False
         for paiva in paivat_nimet:
@@ -1789,7 +1926,7 @@ def scrape_caffitella() -> list[dict]:
     if nykyinen_paiva and nykyiset_ruoat:
         paivat.append({"paiva": nykyinen_paiva, "ruoat": nykyiset_ruoat[:6]})
 
-    return [_caffitella_osastot(p) for p in paivat]
+    return [{**_caffitella_osastot(p), "viikko": viikko} for p in paivat]
 
 
 def _caffitella_osastot(paiva: dict) -> dict:
@@ -1872,6 +2009,8 @@ RAVINTOLAT = [
         "kategoria": 1,
         "url": "https://ravintolaosku.fi/",
         "scraper": lambda: scrape_osku(),
+        # Samalla sivulla on kolmen toimipaikan aukioloajat — vain Rusko koskee tätä
+        "sulkuteksti": lambda t: " ".join(re.findall(r"Osku Rusko\s(.*?)(?=Osku (?:Next|Linnavuori)\s|$)", t, re.S)[:1]),
     },
     {
         "nimi": "Ruskon Helmi",
@@ -1966,14 +2105,46 @@ def lue_edellinen(polku: Path) -> dict[str, dict]:
 
 
 def hae_ja_siivoa(ravintola: dict) -> list[dict]:
-    """Ajaa ravintolan scraperin, normalisoi päivät ja siivoaa ruokarivit."""
+    """
+    Ajaa ravintolan scraperin, normalisoi päivät ja siivoaa ruokarivit.
+    Jos kuluvalta viikolta puuttuu päiviä, syytä etsitään ravintolan sivulta
+    ("Suljettu 23.12.–6.1.") ja puuttuvat päivät merkitään suljetuiksi.
+    """
     raakapaivat = ravintola["scraper"]()
     siivotut = []
     for p in normalisoi_paivat(raakapaivat):
         puhdas = siivoa_paiva(p)
         if puhdas:
             siivotut.append(puhdas)
-    return siivotut
+    return lisaa_sulkupaivat(ravintola, siivotut, datetime.now(timezone.utc))
+
+
+def lisaa_sulkupaivat(ravintola: dict, paivat: list[dict], nyt: datetime) -> list[dict]:
+    tama = viikot.kuluva_viikko(nyt)
+    ruokapaivat = {(p.get("viikko"), p["paiva"]) for p in paivat if p["ruoat"]}
+    if not ravintola.get("url") or all((tama, n) in ruokapaivat for n in viikot.ARKIPAIVAT):
+        return paivat
+    html = hae_sivu(ravintola["url"])
+    if not html:
+        return paivat
+    viite = viikot.tanaan(nyt)
+    rajaa = ravintola.get("sulkuteksti")
+    teksti = BeautifulSoup(html, "html.parser").get_text("\n")
+    ajat = viikot.sulkuajat(rajaa(teksti) if rajaa else teksti, viite)
+    if not ajat and not rajaa:
+        # Reaktorin aukioloajat ovat sivun lähdekoodissa, eivät näkyvässä tekstissä
+        ajat = viikot.sulkuajat(unescape(html), viite)
+    if not ajat:
+        return paivat
+
+    tulos = list(paivat)
+    for viikko in (tama, viikot.seuraava_viikko(nyt)):
+        for sulku in viikot.sulkupaivat(ajat, viikko):
+            if (viikko, sulku["paiva"]) in ruokapaivat:
+                continue   # ruokalista voittaa ilmoituksen
+            tulos = [p for p in tulos if (p.get("viikko"), p["paiva"]) != (viikko, sulku["paiva"])]
+            tulos.append({**sulku, "viikko": viikko})
+    return tulos
 
 
 def hae_paivat(ravintola: dict, edellinen_rivi: dict | None) -> list[dict]:
@@ -1987,6 +2158,40 @@ def hae_paivat(ravintola: dict, edellinen_rivi: dict | None) -> list[dict]:
         time.sleep(UUSINTAVIIVE_S)
         paivat = hae_ja_siivoa(ravintola)
     return paivat
+
+
+def jaa_viikoille(paivat: list[dict], edellinen_rivi: dict | None, nyt: datetime) -> dict[str, list[dict]]:
+    """
+    Ryhmittelee päivät viikoittain: {maanantai: paivat}. Viikottomat päivät
+    (sivulla ei ole päivämääriä) sijoitetaan sisällön perusteella.
+    """
+    viikottomat = [p for p in paivat if not p.get("viikko")]
+    oletus = arvaa_viikko(viikottomat, edellinen_rivi, nyt) if viikottomat else None
+    tulos: dict[str, dict[str, dict]] = {}
+    for p in paivat:
+        ryhma = tulos.setdefault(p.get("viikko") or oletus, {})
+        vanha = ryhma.get(p["paiva"])
+        if vanha is None or (p["ruoat"] and not vanha["ruoat"]):
+            ryhma[p["paiva"]] = {k: v for k, v in p.items() if k != "viikko"}
+    return {v: sorted(ryhma.values(), key=lambda p: PAIVA_NIMET.index(p["paiva"]))
+            for v, ryhma in tulos.items()}
+
+
+def arvaa_viikko(paivat: list[dict], edellinen_rivi: dict | None, nyt: datetime) -> str:
+    """
+    Päivämäärättömän listan viikko. Jos lista on (lähes) sama kuin ennen, se
+    kuuluu samalle viikolle kuin ennenkin. Muuttunut lista on uusi: perjantaina
+    ja viikonloppuna se on ensi viikon, muulloin kuluvan viikon lista.
+    """
+    if (edellinen_rivi or {}).get("viikko"):
+        for viikko, vanhat in laatu.viikot_rivista(edellinen_rivi).items():
+            vanhat_ruoat = {p["paiva"]: p["ruoat"] for p in vanhat}
+            samat = sum(vanhat_ruoat.get(p["paiva"]) == p["ruoat"] for p in paivat)
+            if samat * 2 >= len(paivat):
+                return viikko
+        if viikot.tanaan(nyt).weekday() >= 4:
+            return viikot.seuraava_viikko(nyt)
+    return viikot.kuluva_viikko(nyt)
 
 
 def main():
@@ -2007,8 +2212,14 @@ def main():
         }
         if ravintola["scraper"] is not None:
             try:
-                rivi["paivat"] = hae_paivat(ravintola, edellinen.get(rivi["nimi"]))
-                print(f"  -> {len(rivi['paivat'])} päivää löytyi")
+                vanha = edellinen.get(rivi["nimi"])
+                rivi["viikot"] = jaa_viikoille(hae_paivat(ravintola, vanha), vanha, nyt)
+                for viikko, paivat in rivi["viikot"].items():
+                    kiinni = sum(1 for p in paivat if p.get("suljettu"))
+                    print(f"  -> viikko {viikko}: {len(paivat)} päivää"
+                          + (f", joista suljettu {kiinni}" if kiinni else ""))
+                if not rivi["viikot"]:
+                    print("  -> 0 päivää löytyi")
             except Exception as e:
                 print(f"  ! Virhe: {e}")
                 rivi["virhe"] = str(e)
@@ -2024,6 +2235,9 @@ def main():
                     print(f"  ! Laatuongelma: {o}")
                 if rivi.get("vanhentunut"):
                     print("  -> säilytetään edellisen ajon lista")
+            if rivi.get("viikko", "9") < viikot.kuluva_viikko(nyt):
+                print(f"  ! Ravintola ei ole vielä julkaissut tämän viikon listaa "
+                      f"(uusin viikko {rivi['viikko']})")
         tulokset.append(rivi)
 
     ulos = {
