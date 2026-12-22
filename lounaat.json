@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-22T03:28:32.699417+00:00",
+  "paivitetty": "2026-12-22T06:58:28.582933+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -56,7 +56,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -589,7 +589,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -825,7 +825,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -926,7 +926,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1091,7 +1091,7 @@
         }
       ],
       "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+        "päiviä vain 2 (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-19T01:37:46.149192+00:00",
       "vanhentunut": true,
@@ -1243,7 +1243,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1374,7 +1374,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1727,7 +1727,7 @@
           ]
         }
       ],
-      "paivitetty": "2026-12-22T03:28:32.699417+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1771,12 +1771,7 @@
           ]
         }
       ],
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 4)"
-      ],
-      "rikki_alkaen": "2026-12-22T03:28:32.699417+00:00",
-      "vanhentunut": true,
-      "paivitetty": "2026-12-21T09:32:02.661996+00:00"
+      "paivitetty": "2026-12-22T06:58:28.582933+00:00"
     }
   ]
 }
