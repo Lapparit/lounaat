@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-23T06:26:23.814394+00:00",
+  "paivitetty": "2026-12-23T09:00:59.236493+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -257,7 +257,7 @@
         }
       ],
       "viikko": "2026-12-21",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Farmi",
@@ -375,7 +375,7 @@
         }
       ],
       "viikko": "2026-12-21",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -459,10 +459,36 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "Juustoinen chili-tomaattikeitto",
-            "Korean bbq possun niskaa",
+            "Juustoinen tomaattikeitto",
+            "Korean bbq ribs",
             "– Paahdetut uunikasvikset",
-            "Chili sin vege"
+            "– Uunipaahdetut perunat",
+            "Kasvispihviä",
+            "– Mango-chilidippi",
+            "Leipäjuustoa",
+            "Marinoitua broileria",
+            "Sinihomejuustoa"
+          ],
+          "osastot": [
+            {
+              "nimi": "Lounas",
+              "ruoat": [
+                "Juustoinen tomaattikeitto",
+                "Korean bbq ribs",
+                "– Paahdetut uunikasvikset",
+                "– Uunipaahdetut perunat",
+                "Kasvispihviä",
+                "– Mango-chilidippi"
+              ]
+            },
+            {
+              "nimi": "Proteiinit punnittavaan salaattiin",
+              "ruoat": [
+                "Leipäjuustoa",
+                "Marinoitua broileria",
+                "Sinihomejuustoa"
+              ]
+            }
           ]
         },
         {
@@ -507,7 +533,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -573,7 +599,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -688,7 +714,7 @@
         }
       ],
       "viikko": "2026-12-21",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -791,7 +817,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -887,7 +913,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -953,7 +979,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1054,7 +1080,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1120,7 +1146,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1225,7 +1251,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1331,7 +1357,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1375,7 +1401,7 @@
         }
       ],
       "viikko": "2026-12-21",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1423,7 +1449,7 @@
         }
       ],
       "viikko": "2026-12-21",
-      "paivitetty": "2026-12-23T06:26:23.814394+00:00"
+      "paivitetty": "2026-12-23T09:00:59.236493+00:00"
     }
   ]
 }
