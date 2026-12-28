@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-28T07:17:15.585484+00:00",
+  "paivitetty": "2026-12-28T10:15:17.834788+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Farmi",
@@ -304,7 +304,7 @@
             "Yrttiperunaa",
             "Paahdettua porkkanaa",
             "Mango-chilimajoneesia",
-            "Banaanismoothieta",
+            "Banaani-mustikkasmoothie",
             "Kahvi",
             "Lehtipihvi maustevoilla",
             "Maalaisranskalaisia"
@@ -329,7 +329,7 @@
             {
               "nimi": "Jälkiruoaksi",
               "ruoat": [
-                "Banaanismoothieta",
+                "Banaani-mustikkasmoothie",
                 "Kahvi"
               ]
             },
@@ -477,7 +477,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -533,7 +533,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -599,7 +599,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -612,7 +612,7 @@
           "paiva": "Maanantai",
           "ruoat": [
             "Butter chicken ja basmatia",
-            "Kreikkalaista kasvispataa mifusta, paahdettuja juureksia ja balsamicoa sekä kevyesti kypsennettyä parsakaalia",
+            "Kreikkalaista kasvispataa mifusta, paahdettuja kasviksia ja balsamicoa",
             "Suosion saaneet Hermian pitaleivät: Ylikypsää possua, bbq-broileria, falafelia, tzatzikia, salaattia, pikkelisipulia",
             "Tomaatti-vuohenjuustokeittoa"
           ],
@@ -621,7 +621,7 @@
               "nimi": "Kitchen Buffet",
               "ruoat": [
                 "Butter chicken ja basmatia",
-                "Kreikkalaista kasvispataa mifusta, paahdettuja juureksia ja balsamicoa sekä kevyesti kypsennettyä parsakaalia"
+                "Kreikkalaista kasvispataa mifusta, paahdettuja kasviksia ja balsamicoa"
               ]
             },
             {
@@ -714,7 +714,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -814,7 +814,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -924,7 +924,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -980,7 +980,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1120,7 +1120,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1176,7 +1176,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1256,7 +1256,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1302,7 +1302,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1329,7 +1329,7 @@
         {
           "paiva": "Keskiviikko",
           "ruoat": [
-            "P+izzaa",
+            "Pizzaa",
             "Pariloitua maksaa",
             "Broileripataa"
           ]
@@ -1349,7 +1349,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1412,7 +1412,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
+      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
     }
   ]
 }
