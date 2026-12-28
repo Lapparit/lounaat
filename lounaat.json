@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-28T02:20:23.366636+00:00",
+  "paivitetty": "2026-12-28T07:17:15.585484+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Farmi",
@@ -477,7 +477,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -533,7 +533,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -599,7 +599,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -714,7 +714,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -814,7 +814,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -924,7 +924,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -980,7 +980,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Hertta",
@@ -994,7 +994,7 @@
           "ruoat": [
             "Marry Me broileria aurinkokuivattu tomaatti-parmesaanikastikkeessa",
             "Täyteläistä feta-kesäkurpitsapastaa",
-            "Kurkumalla maustettua riisiä",
+            "– kurkumalla maustettua riisiä",
             "Inkiväärinen bataatti-linssikeitto"
           ],
           "osastot": [
@@ -1003,7 +1003,7 @@
               "ruoat": [
                 "Marry Me broileria aurinkokuivattu tomaatti-parmesaanikastikkeessa",
                 "Täyteläistä feta-kesäkurpitsapastaa",
-                "Kurkumalla maustettua riisiä"
+                "– kurkumalla maustettua riisiä"
               ]
             },
             {
@@ -1019,9 +1019,9 @@
           "ruoat": [
             "Kiinalaista hapanimelä possunniskaa",
             "Mausteinen härkäpapu-kasvis stir fry",
-            "Pilau riisiä",
+            "– pilau riisiä",
             "Umaminen kana-nuudelikeitto",
-            "Persikka paistosta ja vaniljakastiketta"
+            "persikka paistosta ja vaniljakastiketta"
           ],
           "osastot": [
             {
@@ -1029,7 +1029,7 @@
               "ruoat": [
                 "Kiinalaista hapanimelä possunniskaa",
                 "Mausteinen härkäpapu-kasvis stir fry",
-                "Pilau riisiä"
+                "– pilau riisiä"
               ]
             },
             {
@@ -1041,7 +1041,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Persikka paistosta ja vaniljakastiketta"
+                "persikka paistosta ja vaniljakastiketta"
               ]
             }
           ]
@@ -1050,7 +1050,7 @@
           "paiva": "Keskiviikko",
           "ruoat": [
             "Paneroitua broilerin paistileikettä",
-            "Jalapeno dippiä",
+            "– Jalapeno dippiä",
             "Halloumi-kikherne paneer",
             "Mausteinen lihapyörykkäkeitto"
           ],
@@ -1059,7 +1059,7 @@
               "nimi": "Buffet",
               "ruoat": [
                 "Paneroitua broilerin paistileikettä",
-                "Jalapeno dippiä",
+                "– Jalapeno dippiä",
                 "Halloumi-kikherne paneer"
               ]
             },
@@ -1076,9 +1076,9 @@
           "ruoat": [
             "Rapeaa turskaa & remouladekastiketta",
             "Paprikaista broileri-pekonivuokaa",
-            "yrttiperunoita",
+            "– yrttiperunoita",
             "Juustoinen kukkakaalikeitto",
-            "Omena chiavanukas"
+            "omena chiavanukasta"
           ],
           "osastot": [
             {
@@ -1086,7 +1086,7 @@
               "ruoat": [
                 "Rapeaa turskaa & remouladekastiketta",
                 "Paprikaista broileri-pekonivuokaa",
-                "yrttiperunoita"
+                "– yrttiperunoita"
               ]
             },
             {
@@ -1098,7 +1098,7 @@
             {
               "nimi": "Jälkiruoka",
               "ruoat": [
-                "Omena chiavanukas"
+                "omena chiavanukasta"
               ]
             }
           ]
@@ -1120,7 +1120,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1176,7 +1176,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1256,7 +1256,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1302,7 +1302,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1349,7 +1349,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1412,7 +1412,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T02:20:23.366636+00:00"
+      "paivitetty": "2026-12-28T07:17:15.585484+00:00"
     }
   ]
 }
