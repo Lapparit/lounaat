@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-28T10:15:17.834788+00:00",
+  "paivitetty": "2026-12-28T13:03:59.798740+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -188,7 +188,7 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Paneroitua kanaa & hunaja-sinappidippi (suomalaista broileria)",
+            "Crisby chicken & hunaja-sinappidippi (suomalaista broileria)",
             "Juustoista uunimakkaraa (suomalaista possua)",
             "Mausteista grilliperunaa",
             "Salaattibuffet",
@@ -198,7 +198,7 @@
             {
               "nimi": "Lounasbuffet",
               "ruoat": [
-                "Paneroitua kanaa & hunaja-sinappidippi (suomalaista broileria)",
+                "Crisby chicken & hunaja-sinappidippi (suomalaista broileria)",
                 "Juustoista uunimakkaraa (suomalaista possua)",
                 "Mausteista grilliperunaa",
                 "Salaattibuffet"
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Farmi",
@@ -477,7 +477,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -533,7 +533,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -599,7 +599,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -714,7 +714,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -814,7 +814,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -924,7 +924,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -980,7 +980,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1120,7 +1120,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1176,7 +1176,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1256,7 +1256,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1302,7 +1302,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1349,7 +1349,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1412,7 +1412,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-28T10:15:17.834788+00:00"
+      "paivitetty": "2026-12-28T13:03:59.798740+00:00"
     }
   ]
 }
