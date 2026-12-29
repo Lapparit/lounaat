@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-29T07:36:28.165838+00:00",
+  "paivitetty": "2026-12-29T09:56:14.007902+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Farmi",
@@ -348,8 +348,8 @@
             "Koskenlaskija-uunimakkaraa",
             "Antellin lasagnea",
             "Linssidahl – linssimuhennosta",
-            "Maalaislohkoperunoita",
-            "Paahdettuja juureksia",
+            "Maustepaahdettuja perunoita",
+            "Kukka- ja parsakaalia",
             "Churroja",
             "Kahvi",
             "Lehtipihvi ranskalaisilla"
@@ -366,8 +366,8 @@
             {
               "nimi": "Pääruoan kaveriksi",
               "ruoat": [
-                "Maalaislohkoperunoita",
-                "Paahdettuja juureksia"
+                "Maustepaahdettuja perunoita",
+                "Kukka- ja parsakaalia"
               ]
             },
             {
@@ -477,12 +477,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-29T07:36:28.165838+00:00",
-      "paivitetty": "2026-12-29T04:23:31.319734+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -535,10 +530,87 @@
             "paiva": "Keskiviikko",
             "ruoat": [],
             "suljettu": "Suljettu 24.12.–6.1."
+          },
+          {
+            "paiva": "Torstai",
+            "ruoat": [
+              "Perinteistä hernekeittoa",
+              "Lindströmin pihviä, paistettua sipulia ja ruskeaa kastiketta",
+              "Toscanalaista kanapataa",
+              "– Paahdettua perunaa",
+              "– Uunipaahdetut kasvikset",
+              "Tomaattinen pastapaistos soijasuikaleilla",
+              "pannukakkua, kermavaahtoa ja hilloa",
+              "Currybroileria",
+              "Leipäjuustoa",
+              "Bbq-tofua"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Perinteistä hernekeittoa",
+                  "Lindströmin pihviä, paistettua sipulia ja ruskeaa kastiketta",
+                  "Toscanalaista kanapataa",
+                  "– Paahdettua perunaa",
+                  "– Uunipaahdetut kasvikset",
+                  "Tomaattinen pastapaistos soijasuikaleilla"
+                ]
+              },
+              {
+                "nimi": "Jälkiruoka",
+                "ruoat": [
+                  "pannukakkua, kermavaahtoa ja hilloa"
+                ]
+              },
+              {
+                "nimi": "Proteiinit punnittavaan salaattiin",
+                "ruoat": [
+                  "Currybroileria",
+                  "Leipäjuustoa",
+                  "Bbq-tofua"
+                ]
+              }
+            ]
+          },
+          {
+            "paiva": "Perjantai",
+            "ruoat": [
+              "Kermainen kasvissosekeitto",
+              "Tuplapaneroidut kananpojan siivet",
+              "– Hunajainen srirachadippi",
+              "– Parmesaani & persilja ‑lohkoperunat",
+              "– Uunipaahdetut kasvikset",
+              "Kolmen juuston kasvispizzaa",
+              "Currybroileria",
+              "Leipäjuustoa",
+              "Bbq-tofua"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Kermainen kasvissosekeitto",
+                  "Tuplapaneroidut kananpojan siivet",
+                  "– Hunajainen srirachadippi",
+                  "– Parmesaani & persilja ‑lohkoperunat",
+                  "– Uunipaahdetut kasvikset",
+                  "Kolmen juuston kasvispizzaa"
+                ]
+              },
+              {
+                "nimi": "Proteiinit punnittavaan salaattiin",
+                "ruoat": [
+                  "Currybroileria",
+                  "Leipäjuustoa",
+                  "Bbq-tofua"
+                ]
+              }
+            ]
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -604,7 +676,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -646,17 +718,15 @@
         {
           "paiva": "Tiistai",
           "ruoat": [
-            "Tampereen omaa mustaamakkaraa, juures-perunamuusia ja puolukkaa, voissa pyöräytettyjä herneitä",
-            "talon feta-kasvispihvejä, paahdettua kukkakaalia ja parsakaalia",
+            "Tampereen omaa mustaamakkaraa, juures-perunamuusia ja puolukkaa, voissa pyöräytettyjä herneitä L,G/ talon feta-kasvispihvejä, paahdettua kukkakaalia ja parsakaalia",
             "Mozzarella-tomaattipizza ja bbq-kana-ananaspizza",
-            "Massaman-porkkanakeittoa"
+            "Yrttistä kasvis-tomaattikeittoa"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Tampereen omaa mustaamakkaraa, juures-perunamuusia ja puolukkaa, voissa pyöräytettyjä herneitä",
-                "talon feta-kasvispihvejä, paahdettua kukkakaalia ja parsakaalia"
+                "Tampereen omaa mustaamakkaraa, juures-perunamuusia ja puolukkaa, voissa pyöräytettyjä herneitä L,G/ talon feta-kasvispihvejä, paahdettua kukkakaalia ja parsakaalia"
               ]
             },
             {
@@ -668,7 +738,7 @@
             {
               "nimi": "Päivän keitto",
               "ruoat": [
-                "Massaman-porkkanakeittoa"
+                "Yrttistä kasvis-tomaattikeittoa"
               ]
             }
           ]
@@ -719,7 +789,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -819,7 +889,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -929,12 +999,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-29T07:36:28.165838+00:00",
-      "paivitetty": "2026-12-29T04:23:31.319734+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -990,12 +1055,7 @@
           }
         ]
       },
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-29T07:36:28.165838+00:00",
-      "paivitetty": "2026-12-29T04:23:31.319734+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1135,7 +1195,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1191,7 +1251,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1271,7 +1331,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1317,7 +1377,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1364,7 +1424,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-29T07:36:28.165838+00:00"
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     },
     {
       "nimi": "Speakeasy",
@@ -1427,12 +1487,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-29T07:36:28.165838+00:00",
-      "paivitetty": "2026-12-29T04:23:31.319734+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-29T09:56:14.007902+00:00"
     }
   ]
 }
