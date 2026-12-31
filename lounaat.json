@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-31T07:09:20.511373+00:00",
+  "paivitetty": "2026-12-31T09:47:20.096077+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Farmi",
@@ -481,7 +481,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -614,7 +614,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -680,7 +680,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -780,20 +780,20 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Hermia goes New Year 2027!: Hot dogeja erilaisilla lisukkeilla ja täytevaihtoehdoilla, Hot Wingsejä klassisilla lisukkeilla, ranuja, dippejä. Keittiö kiittää vuodesta 2026 ja toivottaa mitä parhainta vuoden vaihdetta!"
+            "Hermia goes New Year 2027!: Hot dogeja erilaisilla lisukkeilla ja täytevaihtoehdoilla, Hot Wingsejä klassisilla lisukkeilla, kermaperunoita, dippejä. Keittiö kiittää vuodesta 2026 ja toivottaa mitä parhainta vuoden vaihdetta!"
           ],
           "osastot": [
             {
               "nimi": "Kitchen Buffet",
               "ruoat": [
-                "Hermia goes New Year 2027!: Hot dogeja erilaisilla lisukkeilla ja täytevaihtoehdoilla, Hot Wingsejä klassisilla lisukkeilla, ranuja, dippejä. Keittiö kiittää vuodesta 2026 ja toivottaa mitä parhainta vuoden vaihdetta!"
+                "Hermia goes New Year 2027!: Hot dogeja erilaisilla lisukkeilla ja täytevaihtoehdoilla, Hot Wingsejä klassisilla lisukkeilla, kermaperunoita, dippejä. Keittiö kiittää vuodesta 2026 ja toivottaa mitä parhainta vuoden vaihdetta!"
               ]
             }
           ]
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -893,7 +893,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1003,7 +1003,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1059,7 +1059,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1153,26 +1153,31 @@
         {
           "paiva": "Torstai",
           "ruoat": [
-            "Rapeaa turskaa & remouladekastiketta",
+            "Rapeaa kalaa & remouladekastiketta",
             "Paprikaista broileri-pekonivuokaa",
             "– yrttiperunoita",
-            "Kahvin kanssa joulutorttuja",
-            "Juustoinen kukkakaalikeitto"
+            "Juustoinen kukkakaalikeitto",
+            "Kasvis-vöner paistos"
           ],
           "osastot": [
             {
               "nimi": "Buffet",
               "ruoat": [
-                "Rapeaa turskaa & remouladekastiketta",
+                "Rapeaa kalaa & remouladekastiketta",
                 "Paprikaista broileri-pekonivuokaa",
-                "– yrttiperunoita",
-                "Kahvin kanssa joulutorttuja"
+                "– yrttiperunoita"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
                 "Juustoinen kukkakaalikeitto"
+              ]
+            },
+            {
+              "nimi": "Vegaaninen keittiöstä",
+              "ruoat": [
+                "Kasvis-vöner paistos"
               ]
             }
           ]
@@ -1194,7 +1199,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1250,7 +1255,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1330,7 +1335,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1376,7 +1381,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1491,7 +1496,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
     }
   ]
 }
