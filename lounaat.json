@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-31T03:00:44.007801+00:00",
+  "paivitetty": "2026-12-31T07:09:20.511373+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Farmi",
@@ -481,12 +481,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-30T13:11:03.406063+00:00",
-      "paivitetty": "2026-12-30T11:52:17.321483+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -619,7 +614,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -685,7 +680,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -798,7 +793,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -898,7 +893,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1008,12 +1003,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-30T13:11:03.406063+00:00",
-      "paivitetty": "2026-12-30T11:52:17.321483+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1069,12 +1059,7 @@
           }
         ]
       },
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-30T13:11:03.406063+00:00",
-      "paivitetty": "2026-12-30T11:52:17.321483+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1171,8 +1156,8 @@
             "Rapeaa turskaa & remouladekastiketta",
             "Paprikaista broileri-pekonivuokaa",
             "– yrttiperunoita",
-            "Juustoinen kukkakaalikeitto",
-            "omena chiavanukasta"
+            "Kahvin kanssa joulutorttuja",
+            "Juustoinen kukkakaalikeitto"
           ],
           "osastot": [
             {
@@ -1180,19 +1165,14 @@
               "ruoat": [
                 "Rapeaa turskaa & remouladekastiketta",
                 "Paprikaista broileri-pekonivuokaa",
-                "– yrttiperunoita"
+                "– yrttiperunoita",
+                "Kahvin kanssa joulutorttuja"
               ]
             },
             {
               "nimi": "Keitto",
               "ruoat": [
                 "Juustoinen kukkakaalikeitto"
-              ]
-            },
-            {
-              "nimi": "Jälkiruoka",
-              "ruoat": [
-                "omena chiavanukasta"
               ]
             }
           ]
@@ -1214,7 +1194,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1270,7 +1250,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1350,7 +1330,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1396,7 +1376,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T03:00:44.007801+00:00"
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1511,12 +1491,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "ongelmat": [
-        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
-      ],
-      "rikki_alkaen": "2026-12-30T13:11:03.406063+00:00",
-      "paivitetty": "2026-12-30T11:52:17.321483+00:00",
-      "vanhentunut": true
+      "paivitetty": "2026-12-31T07:09:20.511373+00:00"
     }
   ]
 }
