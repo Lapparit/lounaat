@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2026-12-31T09:47:20.096077+00:00",
+  "paivitetty": "2026-12-31T12:19:57.491136+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Farmi",
@@ -441,8 +441,11 @@
             "Crispy chicken – rapeaa kanaa",
             "Makkaramix",
             "Kasvispyöryköitä",
+            "Porsaanleikkeitä",
             "Maalaisranskalaisia",
             "Timjamipunajuuria",
+            "Pinaattiriisiä",
+            "Tilliperunoita",
             "Kermaviilikastiketta",
             "piparkakkuja",
             "Kahvi"
@@ -454,7 +457,8 @@
                 "Nachopelti cheddarkastikkeella",
                 "Crispy chicken – rapeaa kanaa",
                 "Makkaramix",
-                "Kasvispyöryköitä"
+                "Kasvispyöryköitä",
+                "Porsaanleikkeitä"
               ]
             },
             {
@@ -462,6 +466,8 @@
               "ruoat": [
                 "Maalaisranskalaisia",
                 "Timjamipunajuuria",
+                "Pinaattiriisiä",
+                "Tilliperunoita",
                 "Kermaviilikastiketta"
               ]
             },
@@ -481,7 +487,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -614,7 +620,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -680,7 +686,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -793,7 +799,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -893,7 +899,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1003,7 +1009,144 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "seuraava": {
+        "viikko": "2027-01-04",
+        "paivat": [
+          {
+            "paiva": "Maanantai",
+            "ruoat": [
+              "Broileria curry-ananaskastikkeessa, riisi & lämmin kasvis",
+              "Kasvis-tofu pyttipannu & paistettu kananmuna",
+              "Delisalaatti (Vietnamilainen possu) ja Thai red curry kasviskeitto",
+              "Sitruuna-lakurahka tai hedelmä"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Broileria curry-ananaskastikkeessa, riisi & lämmin kasvis",
+                  "Kasvis-tofu pyttipannu & paistettu kananmuna"
+                ]
+              },
+              {
+                "nimi": "Delisalaatti & keitto",
+                "ruoat": [
+                  "Delisalaatti (Vietnamilainen possu) ja Thai red curry kasviskeitto"
+                ]
+              },
+              {
+                "nimi": "Jälkiruoka",
+                "ruoat": [
+                  "Sitruuna-lakurahka tai hedelmä"
+                ]
+              }
+            ]
+          },
+          {
+            "paiva": "Tiistai",
+            "ruoat": [
+              "Lammaskofta, kookoskastike, kurkumariisi & grillattua kukkakaalia",
+              "Butter kasvis & inkiväärijogurtti, kurkumariisi",
+              "Delisalaatti (paneroitu kana) & kasvis-savujuustokeitto",
+              "Paahtokiisseli tai hedelmä"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Lammaskofta, kookoskastike, kurkumariisi & grillattua kukkakaalia",
+                  "Butter kasvis & inkiväärijogurtti, kurkumariisi"
+                ]
+              },
+              {
+                "nimi": "Delisalaatti & keitto",
+                "ruoat": [
+                  "Delisalaatti (paneroitu kana) & kasvis-savujuustokeitto"
+                ]
+              },
+              {
+                "nimi": "Jälkiruoka",
+                "ruoat": [
+                  "Paahtokiisseli tai hedelmä"
+                ]
+              }
+            ]
+          },
+          {
+            "paiva": "Keskiviikko",
+            "ruoat": [],
+            "suljettu": "Suljettu"
+          },
+          {
+            "paiva": "Torstai",
+            "ruoat": [
+              "Päivän kala & sitruunainen pinaattikastike, perunat, höyrytetty kasvis",
+              "Hernekeitto",
+              "Kasvispihvi, sitruunainen pinaattikastike, perunat, höyrytetty kasvis",
+              "Delisalaatti (makkara), kevyt tomaattikeitto & ranskankerma",
+              "Ohukainen & hillo tai hedelmä"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Päivän kala & sitruunainen pinaattikastike, perunat, höyrytetty kasvis",
+                  "Hernekeitto",
+                  "Kasvispihvi, sitruunainen pinaattikastike, perunat, höyrytetty kasvis"
+                ]
+              },
+              {
+                "nimi": "Delisalaatti & keitto",
+                "ruoat": [
+                  "Delisalaatti (makkara), kevyt tomaattikeitto & ranskankerma"
+                ]
+              },
+              {
+                "nimi": "Jälkiruoka",
+                "ruoat": [
+                  "Ohukainen & hillo tai hedelmä"
+                ]
+              }
+            ]
+          },
+          {
+            "paiva": "Perjantai",
+            "ruoat": [
+              "Possunpihviä kermaisessa yrtti-tomaattikastikkeessa, lohkoperunat, kasviksia",
+              "Kurpitsa-parmesanrisotto & kasviksia",
+              "Delisalaatti (juusto) & samettinen kukkakaalikeitto",
+              "Donitsi tai hedelmä"
+            ],
+            "osastot": [
+              {
+                "nimi": "Lounas",
+                "ruoat": [
+                  "Possunpihviä kermaisessa yrtti-tomaattikastikkeessa, lohkoperunat, kasviksia",
+                  "Kurpitsa-parmesanrisotto & kasviksia"
+                ]
+              },
+              {
+                "nimi": "Delisalaatti & keitto",
+                "ruoat": [
+                  "Delisalaatti (juusto) & samettinen kukkakaalikeitto"
+                ]
+              },
+              {
+                "nimi": "Jälkiruoka",
+                "ruoat": [
+                  "Donitsi tai hedelmä"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ongelmat": [
+        "päiviä vain 1 (edellisessä ajossa 5)"
+      ],
+      "rikki_alkaen": "2026-12-31T12:19:57.491136+00:00",
+      "paivitetty": "2026-12-31T09:47:20.096077+00:00",
+      "vanhentunut": true
     },
     {
       "nimi": "Ruskon Helmi",
@@ -1059,7 +1202,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Hertta",
@@ -1199,7 +1342,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1255,7 +1398,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1335,7 +1478,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1381,7 +1524,7 @@
           }
         ]
       },
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1496,7 +1639,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2026-12-31T09:47:20.096077+00:00"
+      "paivitetty": "2026-12-31T12:19:57.491136+00:00"
     }
   ]
 }
