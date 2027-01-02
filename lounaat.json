@@ -1,5 +1,5 @@
 {
-  "paivitetty": "2027-01-01T13:57:32.646290+00:00",
+  "paivitetty": "2027-01-02T02:53:49.982239+00:00",
   "ravintolat": [
     {
       "nimi": "Aito kotilounas Sääksjärvi",
@@ -149,7 +149,7 @@
         }
       ],
       "viikko": "2026-12-14",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Caffitella",
@@ -286,7 +286,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Farmi",
@@ -482,7 +482,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Fastelle",
@@ -615,7 +615,7 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Hermia 5",
@@ -681,7 +681,7 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Hermia 6",
@@ -794,7 +794,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Munkkimiehet",
@@ -894,7 +894,7 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Ravintola Osku",
@@ -1137,7 +1137,7 @@
         ]
       },
       "ongelmat": [
-        "päiviä vain 1 (edellisessä ajossa 5)"
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
       ],
       "rikki_alkaen": "2026-12-31T12:19:57.491136+00:00",
       "paivitetty": "2026-12-31T09:47:20.096077+00:00",
@@ -1197,7 +1197,12 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+      ],
+      "rikki_alkaen": "2027-01-02T02:53:49.982239+00:00",
+      "paivitetty": "2027-01-01T13:57:32.646290+00:00",
+      "vanhentunut": true
     },
     {
       "nimi": "Hertta",
@@ -1452,7 +1457,7 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Kontukeittiö",
@@ -1505,10 +1510,56 @@
             "paiva": "Keskiviikko",
             "ruoat": [],
             "suljettu": "Suljettu 21.12.–6.1."
+          },
+          {
+            "paiva": "Torstai",
+            "ruoat": [
+              "Koskenlaskijan kasvissosekeittoa",
+              "Lihapullia kermapippurikastikkeessa",
+              "Hernepihvejä ja kylmäkastiketta (kasvisvaihtoehto)"
+            ],
+            "osastot": [
+              {
+                "nimi": "Keitto",
+                "ruoat": [
+                  "Koskenlaskijan kasvissosekeittoa"
+                ]
+              },
+              {
+                "nimi": "Lounasbuffet",
+                "ruoat": [
+                  "Lihapullia kermapippurikastikkeessa",
+                  "Hernepihvejä ja kylmäkastiketta (kasvisvaihtoehto)"
+                ]
+              }
+            ]
+          },
+          {
+            "paiva": "Perjantai",
+            "ruoat": [
+              "Borssikeittoa ja hunajasmetanaa",
+              "Miilunpolttajan kinkkukastiketta",
+              "Miilunpolttajan kasviskastiketta (kasvisvaihtoehto)"
+            ],
+            "osastot": [
+              {
+                "nimi": "Keitto",
+                "ruoat": [
+                  "Borssikeittoa ja hunajasmetanaa"
+                ]
+              },
+              {
+                "nimi": "Lounasbuffet",
+                "ruoat": [
+                  "Miilunpolttajan kinkkukastiketta",
+                  "Miilunpolttajan kasviskastiketta (kasvisvaihtoehto)"
+                ]
+              }
+            ]
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Malabadi",
@@ -1588,7 +1639,7 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Reaktori",
@@ -1634,7 +1685,7 @@
           }
         ]
       },
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "paivitetty": "2027-01-02T02:53:49.982239+00:00"
     },
     {
       "nimi": "Sisu",
@@ -1749,7 +1800,12 @@
         }
       ],
       "viikko": "2026-12-28",
-      "paivitetty": "2027-01-01T13:57:32.646290+00:00"
+      "ongelmat": [
+        "ei löytynyt yhtään päivää (edellisessä ajossa 5)"
+      ],
+      "rikki_alkaen": "2027-01-02T02:53:49.982239+00:00",
+      "paivitetty": "2027-01-01T13:57:32.646290+00:00",
+      "vanhentunut": true
     }
   ]
 }
